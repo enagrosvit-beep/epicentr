@@ -5774,7 +5774,7 @@
 <price>199</price>
 </offer>
 <offer id="PLX-440" available="true">
-<price>339</price>
+<price>309</price>
 </offer>
 <offer id="PLX-3214" available="true">
 <price>419</price>
@@ -25789,9 +25789,6 @@
 <offer id="nabir-tov-myshi-dacha" available="true">
 <price>729</price>
 </offer>
-<offer id="amt-163190" available="false">
-<price>269</price>
-</offer>
 <offer id="PLX-11-325" available="true">
 <price>709</price>
 </offer>
@@ -29729,7 +29726,7 @@
 <price>279</price>
 </offer>
 <offer id="vt-AR3838" available="true">
-<price>919</price>
+<price>959</price>
 </offer>
 <offer id="vt-AR3832" available="true">
 <price>849</price>
@@ -36983,13 +36980,13 @@
 <price>2169</price>
 </offer>
 <offer id="vt-88-222-108" available="true">
-<price>1019</price>
+<price>1149</price>
 </offer>
 <offer id="vt-88-222-106" available="true">
 <price>1179</price>
 </offer>
 <offer id="vt-88-222-107" available="true">
-<price>1559</price>
+<price>1339</price>
 </offer>
 <offer id="vt-25-305-244" available="true">
 <price>1469</price>
@@ -37013,7 +37010,7 @@
 <price>3169</price>
 </offer>
 <offer id="vt-50422" available="true">
-<price>2009</price>
+<price>2029</price>
 </offer>
 <offer id="vt-25-305-213" available="true">
 <price>2549</price>
@@ -38221,12 +38218,6 @@
 <offer id="xt-1485033802" available="true">
 <price>4259</price>
 </offer>
-<offer id="xt-1485033805" available="false">
-<price>2889</price>
-</offer>
-<offer id="xt-1485033807" available="false">
-<price>2509</price>
-</offer>
 <offer id="xt-1485033808" available="true">
 <price>4899</price>
 </offer>
@@ -39079,16 +39070,13 @@
 <offer id="lg-500L50MGW" available="true">
 <price>479</price>
 </offer>
-<offer id="lg-500L50MGY" available="true">
+<offer id="lg-500L50MGY" available="false">
 <price>479</price>
 </offer>
 <offer id="lg-500L50MWBL" available="true">
 <price>479</price>
 </offer>
 <offer id="lg-500L50MWML" available="true">
-<price>479</price>
-</offer>
-<offer id="lg-500L50MWW" available="false">
 <price>479</price>
 </offer>
 <offer id="lg-500L50MWY" available="true">
@@ -39433,9 +39421,6 @@
 <offer id="lg-USB100L10MWW" available="true">
 <price>189</price>
 </offer>
-<offer id="lg-USB173304Y" available="false">
-<price>539</price>
-</offer>
 <offer id="lg-USB173308Y" available="true">
 <price>589</price>
 </offer>
@@ -39555,9 +39540,6 @@
 </offer>
 <offer id="lg-CR-2-13" available="true">
 <price>1109</price>
-</offer>
-<offer id="lg-CR-2-15" available="false">
-<price>649</price>
 </offer>
 <offer id="lg-CR-2-17" available="true">
 <price>1109</price>
@@ -41821,9 +41803,6 @@
 <offer id="amt-244168" available="true">
 <price>1719</price>
 </offer>
-<offer id="amt-241129" available="false">
-<price>3479</price>
-</offer>
 <offer id="amt-256617" available="true">
 <price>9289</price>
 </offer>
@@ -43402,9 +43381,6 @@
 <offer id="lg-SK-758-4" available="true">
 <price>2689</price>
 </offer>
-<offer id="lg-SK-809" available="false">
-<price>1299</price>
-</offer>
 <offer id="lg-SK-855" available="true">
 <price>699</price>
 </offer>
@@ -43513,7 +43489,7 @@
 <offer id="lg-SK5208" available="true">
 <price>1579</price>
 </offer>
-<offer id="lg-SK520M" available="true">
+<offer id="lg-SK520M" available="false">
 <price>3019</price>
 </offer>
 <offer id="lg-SK8013" available="true">
@@ -44191,7 +44167,7 @@
 <offer id="lg-HP-35015-31" available="true">
 <price>269</price>
 </offer>
-<offer id="lg-HP-35015-34M" available="true">
+<offer id="lg-HP-35015-34M" available="false">
 <price>109</price>
 </offer>
 <offer id="lg-HP-35015-34V" available="true">
@@ -46056,9 +46032,6 @@
 </offer>
 <offer id="lg-HP23395" available="true">
 <price>429</price>
-</offer>
-<offer id="lg-HP23405" available="false">
-<price>5699</price>
 </offer>
 <offer id="lg-HP23414" available="true">
 <price>11239</price>
@@ -51418,9 +51391,6 @@
 <offer id="lg-2026-CR-2-12" available="true">
 <price>519</price>
 </offer>
-<offer id="lg-2026-CR-2-13" available="false">
-<price>1809</price>
-</offer>
 <offer id="lg-2026-CR-2-14" available="true">
 <price>1589</price>
 </offer>
@@ -51640,7 +51610,7 @@
 <offer id="lg-WDL-24073B" available="true">
 <price>2639</price>
 </offer>
-<offer id="lg-WDL-25005" available="true">
+<offer id="lg-WDL-25005" available="false">
 <price>4469</price>
 </offer>
 <offer id="lg-LUGIBL" available="true">
@@ -53773,9 +53743,6 @@
 <offer id="i24-9467" available="true">
 <price>469</price>
 </offer>
-<offer id="i24-9484" available="false">
-<price>779</price>
-</offer>
 <offer id="i24-9486" available="true">
 <price>289</price>
 </offer>
@@ -54363,9 +54330,6 @@
 </offer>
 <offer id="i24-14242" available="true">
 <price>309</price>
-</offer>
-<offer id="i24-14247" available="false">
-<price>3109</price>
 </offer>
 <offer id="i24-14249" available="true">
 <price>909</price>
@@ -83197,9 +83161,6 @@
 <offer id="imx-53941" available="true">
 <price>719</price>
 </offer>
-<offer id="imx-53942" available="false">
-<price>999</price>
-</offer>
 <offer id="imx-53943" available="true">
 <price>929</price>
 </offer>
@@ -85378,7 +85339,7 @@
 <offer id="imx-50577" available="true">
 <price>1569</price>
 </offer>
-<offer id="imx-50691" available="true">
+<offer id="imx-50691" available="false">
 <price>1499</price>
 </offer>
 <offer id="imx-50069" available="true">
