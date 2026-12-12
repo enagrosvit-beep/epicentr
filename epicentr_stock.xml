@@ -304,9 +304,6 @@
 <offer id="PLX-10-688" available="true">
 <price>35</price>
 </offer>
-<offer id="PLX-10-689" available="false">
-<price>35</price>
-</offer>
 <offer id="PLX-10-691" available="true">
 <price>45</price>
 </offer>
@@ -323,7 +320,7 @@
 <price>1709</price>
 </offer>
 <offer id="PLX-33348" available="true">
-<price>1699</price>
+<price>1709</price>
 </offer>
 <offer id="PLX-33349" available="true">
 <price>2059</price>
@@ -332,7 +329,7 @@
 <price>2059</price>
 </offer>
 <offer id="PLX-33352" available="true">
-<price>2219</price>
+<price>2349</price>
 </offer>
 <offer id="PLX-34746" available="true">
 <price>2389</price>
@@ -398,7 +395,7 @@
 <price>839</price>
 </offer>
 <offer id="PLX-33353" available="true">
-<price>799</price>
+<price>899</price>
 </offer>
 <offer id="PLX-33298" available="true">
 <price>119</price>
@@ -448,9 +445,6 @@
 <offer id="PLX-33320" available="true">
 <price>509</price>
 </offer>
-<offer id="PLX-35452" available="false">
-<price>359</price>
-</offer>
 <offer id="PLX-35453" available="true">
 <price>259</price>
 </offer>
@@ -459,9 +453,6 @@
 </offer>
 <offer id="PLX-10895" available="true">
 <price>749</price>
-</offer>
-<offer id="PLX-9636" available="false">
-<price>719</price>
 </offer>
 <offer id="PLX-33179" available="true">
 <price>959</price>
@@ -497,7 +488,7 @@
 <price>449</price>
 </offer>
 <offer id="PLX-33199" available="true">
-<price>459</price>
+<price>469</price>
 </offer>
 <offer id="PLX-33200" available="true">
 <price>649</price>
@@ -551,7 +542,7 @@
 <price>229</price>
 </offer>
 <offer id="PLX-20251" available="true">
-<price>209</price>
+<price>229</price>
 </offer>
 <offer id="PLX-20252" available="true">
 <price>179</price>
@@ -575,7 +566,7 @@
 <price>179</price>
 </offer>
 <offer id="PLX-24879" available="true">
-<price>189</price>
+<price>179</price>
 </offer>
 <offer id="PLX-30176" available="true">
 <price>129</price>
@@ -612,9 +603,6 @@
 </offer>
 <offer id="PLX-33416" available="true">
 <price>339</price>
-</offer>
-<offer id="PLX-90016293" available="false">
-<price>429</price>
 </offer>
 <offer id="PLX-90016296" available="true">
 <price>509</price>
@@ -775,9 +763,6 @@
 <offer id="PLX-33330" available="true">
 <price>349</price>
 </offer>
-<offer id="PLX-20563" available="false">
-<price>359</price>
-</offer>
 <offer id="PLX-31106" available="true">
 <price>419</price>
 </offer>
@@ -809,7 +794,7 @@
 <price>549</price>
 </offer>
 <offer id="PLX-20526" available="true">
-<price>529</price>
+<price>569</price>
 </offer>
 <offer id="PLX-20170" available="true">
 <price>649</price>
@@ -824,7 +809,7 @@
 <price>579</price>
 </offer>
 <offer id="PLX-20524" available="true">
-<price>529</price>
+<price>569</price>
 </offer>
 <offer id="PLX-20173" available="true">
 <price>609</price>
@@ -905,13 +890,13 @@
 <price>329</price>
 </offer>
 <offer id="PLX-35030" available="true">
-<price>399</price>
+<price>419</price>
 </offer>
 <offer id="PLX-33274" available="true">
 <price>319</price>
 </offer>
 <offer id="PLX-33278" available="true">
-<price>409</price>
+<price>399</price>
 </offer>
 <offer id="PLX-33280" available="true">
 <price>429</price>
@@ -953,13 +938,10 @@
 <price>299</price>
 </offer>
 <offer id="PLX-33284" available="true">
-<price>359</price>
+<price>369</price>
 </offer>
 <offer id="PLX-33286" available="true">
-<price>359</price>
-</offer>
-<offer id="PLX-33282" available="false">
-<price>479</price>
+<price>399</price>
 </offer>
 <offer id="PLX-33818" available="true">
 <price>579</price>
@@ -1031,7 +1013,7 @@
 <price>739</price>
 </offer>
 <offer id="PLX-90026879" available="true">
-<price>729</price>
+<price>589</price>
 </offer>
 <offer id="PLX-90016587" available="true">
 <price>429</price>
@@ -1064,7 +1046,7 @@
 <price>349</price>
 </offer>
 <offer id="PLX-90025952" available="true">
-<price>349</price>
+<price>329</price>
 </offer>
 <offer id="PLX-90016578" available="true">
 <price>339</price>
@@ -1108,9 +1090,6 @@
 <offer id="PLX-03-08-001" available="true">
 <price>35</price>
 </offer>
-<offer id="PLX-03-08-004" available="false">
-<price>25</price>
-</offer>
 <offer id="PLX-03-09-009" available="true">
 <price>89</price>
 </offer>
@@ -1124,9 +1103,6 @@
 <price>89</price>
 </offer>
 <offer id="PLX-03-103-003" available="true">
-<price>209</price>
-</offer>
-<offer id="PLX-03-103-001" available="false">
 <price>209</price>
 </offer>
 <offer id="PLX-03-103-002" available="true">
@@ -1198,9 +1174,6 @@
 <offer id="PLX-03-47-002" available="true">
 <price>69</price>
 </offer>
-<offer id="PLX-03-47-003" available="false">
-<price>99</price>
-</offer>
 <offer id="PLX-03-49-001" available="true">
 <price>139</price>
 </offer>
@@ -1240,16 +1213,7 @@
 <offer id="PLX-15-182-006" available="true">
 <price>679</price>
 </offer>
-<offer id="PLX-15-182-SN/PB" available="false">
-<price>679</price>
-</offer>
-<offer id="PLX-15-180-003" available="false">
-<price>679</price>
-</offer>
 <offer id="PLX-15-182-003" available="true">
-<price>679</price>
-</offer>
-<offer id="PLX-15-183-003" available="false">
 <price>679</price>
 </offer>
 <offer id="PLX-15-183-002" available="true">
@@ -1284,9 +1248,6 @@
 </offer>
 <offer id="PLX-15-185-006" available="true">
 <price>759</price>
-</offer>
-<offer id="PLX-15-08-001" available="false">
-<price>679</price>
 </offer>
 <offer id="PLX-15-184-003" available="true">
 <price>759</price>
@@ -1411,9 +1372,6 @@
 <offer id="PLX-10-33-012" available="true">
 <price>439</price>
 </offer>
-<offer id="PLX-10-33-004" available="false">
-<price>399</price>
-</offer>
 <offer id="PLX-10-33-011" available="true">
 <price>399</price>
 </offer>
@@ -1424,9 +1382,6 @@
 <price>149</price>
 </offer>
 <offer id="PLX-10-15-006-ORB(SB)" available="true">
-<price>149</price>
-</offer>
-<offer id="PLX-10-15-003-AB" available="false">
 <price>149</price>
 </offer>
 <offer id="PLX-15-59-001" available="true">
@@ -1464,9 +1419,6 @@
 </offer>
 <offer id="PLX-18-03-002" available="true">
 <price>119</price>
-</offer>
-<offer id="PLX-18-03-003" available="false">
-<price>139</price>
 </offer>
 <offer id="PLX-18-03-004" available="true">
 <price>169</price>
@@ -1667,9 +1619,6 @@
 <price>35</price>
 </offer>
 <offer id="PLX-09-350" available="true">
-<price>25</price>
-</offer>
-<offer id="PLX-12-274" available="false">
 <price>25</price>
 </offer>
 <offer id="PLX-12-275" available="true">
@@ -1927,9 +1876,6 @@
 <offer id="PLX-А0025664" available="true">
 <price>219</price>
 </offer>
-<offer id="PLX-А0025360" available="false">
-<price>849</price>
-</offer>
 <offer id="PLX-А0025361" available="true">
 <price>839</price>
 </offer>
@@ -2013,9 +1959,6 @@
 </offer>
 <offer id="PLX-А0024173" available="true">
 <price>369</price>
-</offer>
-<offer id="PLX-А0024144" available="false">
-<price>319</price>
 </offer>
 <offer id="PLX-А0024145" available="true">
 <price>329</price>
@@ -2239,9 +2182,6 @@
 <offer id="PLX-1022" available="true">
 <price>659</price>
 </offer>
-<offer id="PLX-1020" available="false">
-<price>659</price>
-</offer>
 <offer id="PLX-85-0423-SN/CP" available="true">
 <price>819</price>
 </offer>
@@ -2274,9 +2214,6 @@
 </offer>
 <offer id="PLX-965081" available="true">
 <price>559</price>
-</offer>
-<offer id="PLX-965080" available="false">
-<price>719</price>
 </offer>
 <offer id="PLX-664" available="true">
 <price>449</price>
@@ -2470,17 +2407,8 @@
 <offer id="PLX-11-576" available="true">
 <price>489</price>
 </offer>
-<offer id="PLX-10-661" available="false">
-<price>449</price>
-</offer>
-<offer id="PLX-7311" available="false">
-<price>649</price>
-</offer>
 <offer id="PLX-7321" available="true">
 <price>679</price>
-</offer>
-<offer id="PLX-7412" available="false">
-<price>689</price>
 </offer>
 <offer id="PLX-7413" available="true">
 <price>529</price>
@@ -2741,7 +2669,7 @@
 <price>429</price>
 </offer>
 <offer id="PLX-А0025115" available="true">
-<price>179</price>
+<price>209</price>
 </offer>
 <offer id="PLX-967" available="true">
 <price>409</price>
@@ -2799,9 +2727,6 @@
 </offer>
 <offer id="PLX-497" available="true">
 <price>739</price>
-</offer>
-<offer id="PLX-707" available="false">
-<price>859</price>
 </offer>
 <offer id="PLX-708" available="true">
 <price>859</price>
@@ -3016,9 +2941,6 @@
 <offer id="PLX-SRF2760" available="true">
 <price>529</price>
 </offer>
-<offer id="PLX-SRF2770" available="false">
-<price>589</price>
-</offer>
 <offer id="PLX-ST9250" available="true">
 <price>299</price>
 </offer>
@@ -3067,9 +2989,6 @@
 <offer id="PLX-16-02-003" available="true">
 <price>189</price>
 </offer>
-<offer id="PLX-16-02-004" available="false">
-<price>229</price>
-</offer>
 <offer id="PLX-К90148" available="true">
 <price>679</price>
 </offer>
@@ -3112,12 +3031,6 @@
 <offer id="PLX-128855" available="true">
 <price>89</price>
 </offer>
-<offer id="PLX-149191" available="false">
-<price>119</price>
-</offer>
-<offer id="PLX-149190" available="false">
-<price>109</price>
-</offer>
 <offer id="PLX-149199" available="true">
 <price>169</price>
 </offer>
@@ -3151,12 +3064,6 @@
 <offer id="PLX-122104" available="true">
 <price>45</price>
 </offer>
-<offer id="PLX-116461" available="false">
-<price>59</price>
-</offer>
-<offer id="PLX-18418" available="false">
-<price>109</price>
-</offer>
 <offer id="PLX-18426" available="true">
 <price>99</price>
 </offer>
@@ -3172,17 +3079,11 @@
 <offer id="PLX-18481" available="true">
 <price>89</price>
 </offer>
-<offer id="PLX-18060" available="false">
-<price>89</price>
-</offer>
 <offer id="PLX-19483" available="true">
 <price>45</price>
 </offer>
 <offer id="PLX-19487" available="true">
 <price>45</price>
-</offer>
-<offer id="PLX-СК-01-01" available="false">
-<price>89</price>
 </offer>
 <offer id="PLX-СК-01-03" available="true">
 <price>79</price>
@@ -3733,9 +3634,6 @@
 <offer id="PLX-СК-05-26" available="true">
 <price>199</price>
 </offer>
-<offer id="PLX-R-0066" available="false">
-<price>169</price>
-</offer>
 <offer id="PLX-R-0222" available="true">
 <price>169</price>
 </offer>
@@ -3979,9 +3877,6 @@
 <offer id="PLX-HT-42-305" available="true">
 <price>1459</price>
 </offer>
-<offer id="PLX-HT-42-306" available="false">
-<price>1459</price>
-</offer>
 <offer id="PLX-HT-42-301" available="true">
 <price>1259</price>
 </offer>
@@ -4048,9 +3943,6 @@
 <offer id="PLX-257" available="true">
 <price>649</price>
 </offer>
-<offer id="PLX-04.03" available="false">
-<price>609</price>
-</offer>
 <offer id="PLX-B2W, RAL8019" available="true">
 <price>1149</price>
 </offer>
@@ -4072,17 +3964,8 @@
 <offer id="PLX-B4W, RAL9006" available="true">
 <price>2119</price>
 </offer>
-<offer id="PLX-B5W, RAL9016" available="false">
-<price>2439</price>
-</offer>
-<offer id="PLX-B5W, RAL8019" available="false">
-<price>2439</price>
-</offer>
 <offer id="PLX-B5W, RAL9006" available="true">
 <price>2439</price>
-</offer>
-<offer id="PLX-B3D, RAL8019" available="false">
-<price>1719</price>
 </offer>
 <offer id="PLX-ЗКП2-40" available="true">
 <price>1999</price>
@@ -4163,7 +4046,7 @@
 <price>69</price>
 </offer>
 <offer id="PLX-356047" available="true">
-<price>40</price>
+<price>69</price>
 </offer>
 <offer id="PLX-356029" available="true">
 <price>89</price>
@@ -4209,9 +4092,6 @@
 </offer>
 <offer id="PLX-118800" available="true">
 <price>279</price>
-</offer>
-<offer id="PLX-357001" available="false">
-<price>109</price>
 </offer>
 <offer id="PLX-341002" available="true">
 <price>45</price>
@@ -4766,7 +4646,7 @@
 <price>499</price>
 </offer>
 <offer id="PLX-27-800" available="true">
-<price>759</price>
+<price>609</price>
 </offer>
 <offer id="PLX-151-100" available="true">
 <price>79</price>
@@ -5103,9 +4983,6 @@
 </offer>
 <offer id="PLX-3059" available="true">
 <price>249</price>
-</offer>
-<offer id="PLX-3259" available="false">
-<price>1089</price>
 </offer>
 <offer id="PLX-1954" available="true">
 <price>45</price>
@@ -6118,9 +5995,6 @@
 <offer id="PLX-51-001" available="true">
 <price>99</price>
 </offer>
-<offer id="PLX-51-003" available="false">
-<price>134</price>
-</offer>
 <offer id="PLX-51-002" available="true">
 <price>79</price>
 </offer>
@@ -6150,9 +6024,6 @@
 </offer>
 <offer id="PLX-51-027" available="true">
 <price>123</price>
-</offer>
-<offer id="PLX-51-034" available="false">
-<price>291</price>
 </offer>
 <offer id="PLX-51-047" available="true">
 <price>419</price>
@@ -6499,9 +6370,6 @@
 <offer id="PLX-70-065" available="true">
 <price>45</price>
 </offer>
-<offer id="PLX-36-012" available="false">
-<price>239</price>
-</offer>
 <offer id="PLX-25-005" available="true">
 <price>219</price>
 </offer>
@@ -6655,9 +6523,6 @@
 <offer id="PLX-31-004" available="true">
 <price>529</price>
 </offer>
-<offer id="PLX-31-009" available="false">
-<price>199</price>
-</offer>
 <offer id="PLX-31-010" available="true">
 <price>219</price>
 </offer>
@@ -6782,7 +6647,7 @@
 <price>79</price>
 </offer>
 <offer id="PLX-53-051" available="true">
-<price>289</price>
+<price>279</price>
 </offer>
 <offer id="PLX-53-055" available="true">
 <price>129</price>
@@ -6963,9 +6828,6 @@
 </offer>
 <offer id="PLX-70-132" available="true">
 <price>889</price>
-</offer>
-<offer id="PLX-70-135" available="false">
-<price>839</price>
 </offer>
 <offer id="PLX-70-134" available="true">
 <price>889</price>
@@ -7360,9 +7222,6 @@
 <offer id="PLX-НФ-00002823" available="true">
 <price>1039</price>
 </offer>
-<offer id="PLX-НФ-00002825" available="false">
-<price>1659</price>
-</offer>
 <offer id="PLX-НФ-00002821" available="true">
 <price>1659</price>
 </offer>
@@ -7513,9 +7372,6 @@
 <offer id="PLX-НФ-00002337" available="true">
 <price>259</price>
 </offer>
-<offer id="PLX-НФ-00001749" available="false">
-<price>439</price>
-</offer>
 <offer id="PLX-НФ-00002338" available="true">
 <price>259</price>
 </offer>
@@ -7525,20 +7381,11 @@
 <offer id="PLX-НФ-00002339" available="true">
 <price>259</price>
 </offer>
-<offer id="PLX-НФ-00002067" available="false">
-<price>129</price>
-</offer>
 <offer id="PLX-НФ-00002066" available="true">
 <price>109</price>
 </offer>
 <offer id="PLX-НФ-00002946" available="true">
 <price>189</price>
-</offer>
-<offer id="PLX-НФ-00002080" available="false">
-<price>1439</price>
-</offer>
-<offer id="PLX-НФ-00002077" available="false">
-<price>649</price>
 </offer>
 <offer id="PLX-НФ-00002078" available="true">
 <price>839</price>
@@ -7599,9 +7446,6 @@
 </offer>
 <offer id="PLX-НФ-00001720" available="true">
 <price>579</price>
-</offer>
-<offer id="PLX-НФ-00001722" available="false">
-<price>599</price>
 </offer>
 <offer id="PLX-НФ-00000390" available="true">
 <price>579</price>
@@ -8182,9 +8026,6 @@
 <offer id="PLX-НФ-00001404" available="true">
 <price>449</price>
 </offer>
-<offer id="PLX-НФ-00001406" available="false">
-<price>549</price>
-</offer>
 <offer id="PLX-НФ-00003204" available="true">
 <price>679</price>
 </offer>
@@ -8244,9 +8085,6 @@
 </offer>
 <offer id="PLX-НФ-00001417" available="true">
 <price>859</price>
-</offer>
-<offer id="PLX-НФ-00001419" available="false">
-<price>989</price>
 </offer>
 <offer id="PLX-НФ-00001422" available="true">
 <price>1009</price>
@@ -8395,12 +8233,6 @@
 <offer id="PLX-НФ-00001083" available="true">
 <price>379</price>
 </offer>
-<offer id="PLX-НФ-00001073" available="false">
-<price>269</price>
-</offer>
-<offer id="PLX-НФ-00001084" available="false">
-<price>419</price>
-</offer>
 <offer id="PLX-НФ-00001074" available="true">
 <price>319</price>
 </offer>
@@ -8442,12 +8274,6 @@
 </offer>
 <offer id="PLX-НФ-00002622" available="true">
 <price>119</price>
-</offer>
-<offer id="PLX-НФ-00002621" available="false">
-<price>109</price>
-</offer>
-<offer id="PLX-НФ-00002623" available="false">
-<price>149</price>
 </offer>
 <offer id="PLX-НФ-00000439" available="true">
 <price>719</price>
@@ -8563,9 +8389,6 @@
 <offer id="PLX-НФ-00000850" available="true">
 <price>559</price>
 </offer>
-<offer id="PLX-НФ-00001431" available="false">
-<price>649</price>
-</offer>
 <offer id="PLX-НФ-00000870" available="true">
 <price>199</price>
 </offer>
@@ -8625,9 +8448,6 @@
 </offer>
 <offer id="PLX-НФ-00002924" available="true">
 <price>319</price>
-</offer>
-<offer id="PLX-НФ-00000898" available="false">
-<price>149</price>
 </offer>
 <offer id="PLX-НФ-00000900" available="true">
 <price>269</price>
@@ -8811,9 +8631,6 @@
 </offer>
 <offer id="PLX-НФ-00001684" available="true">
 <price>469</price>
-</offer>
-<offer id="PLX-НФ-00001831" available="false">
-<price>449</price>
 </offer>
 <offer id="PLX-НФ-00001686" available="true">
 <price>439</price>
@@ -9067,9 +8884,6 @@
 <offer id="PLX-НФ-00001533" available="true">
 <price>669</price>
 </offer>
-<offer id="PLX-НФ-00001881" available="false">
-<price>659</price>
-</offer>
 <offer id="PLX-НФ-00001769" available="true">
 <price>669</price>
 </offer>
@@ -9078,9 +8892,6 @@
 </offer>
 <offer id="PLX-НФ-00001539" available="true">
 <price>659</price>
-</offer>
-<offer id="PLX-НФ-00002224" available="false">
-<price>639</price>
 </offer>
 <offer id="PLX-НФ-00001540" available="true">
 <price>539</price>
@@ -9157,26 +8968,14 @@
 <offer id="PLX-НФ-00002398" available="true">
 <price>319</price>
 </offer>
-<offer id="PLX-НФ-00000796" available="false">
-<price>319</price>
-</offer>
 <offer id="PLX-НФ-00000797" available="true">
 <price>339</price>
 </offer>
 <offer id="PLX-НФ-00001668" available="true">
 <price>399</price>
 </offer>
-<offer id="PLX-НФ-00000798" available="false">
-<price>399</price>
-</offer>
-<offer id="PLX-НФ-00001131" available="false">
-<price>439</price>
-</offer>
 <offer id="PLX-НФ-00002399" available="true">
 <price>449</price>
-</offer>
-<offer id="PLX-НФ-00000799" available="false">
-<price>479</price>
 </offer>
 <offer id="PLX-НФ-00001132" available="true">
 <price>519</price>
@@ -9188,9 +8987,6 @@
 <price>599</price>
 </offer>
 <offer id="PLX-НФ-00001673" available="true">
-<price>689</price>
-</offer>
-<offer id="PLX-НФ-00000995" available="false">
 <price>689</price>
 </offer>
 <offer id="PLX-НФ-00000802" available="true">
@@ -9247,17 +9043,11 @@
 <offer id="PLX-НФ-00000985" available="true">
 <price>469</price>
 </offer>
-<offer id="PLX-НФ-00000685" available="false">
-<price>479</price>
-</offer>
 <offer id="PLX-НФ-00000686" available="true">
 <price>509</price>
 </offer>
 <offer id="PLX-НФ-00000687" available="true">
 <price>549</price>
-</offer>
-<offer id="PLX-НФ-00000990" available="false">
-<price>269</price>
 </offer>
 <offer id="PLX-НФ-00000991" available="true">
 <price>289</price>
@@ -9586,9 +9376,6 @@
 <offer id="PLX-101425" available="true">
 <price>329</price>
 </offer>
-<offer id="PLX-12-111" available="false">
-<price>69</price>
-</offer>
 <offer id="PLX-12-110" available="true">
 <price>69</price>
 </offer>
@@ -9688,9 +9475,6 @@
 <offer id="PLX-2956" available="true">
 <price>299</price>
 </offer>
-<offer id="PLX-2511" available="false">
-<price>449</price>
-</offer>
 <offer id="PLX-3329" available="true">
 <price>359</price>
 </offer>
@@ -9753,9 +9537,6 @@
 </offer>
 <offer id="PLX-350/10" available="true">
 <price>139</price>
-</offer>
-<offer id="PLX-150/6" available="false">
-<price>69</price>
 </offer>
 <offer id="PLX-200/6" available="true">
 <price>59</price>
@@ -10171,9 +9952,6 @@
 <offer id="PLX-391" available="true">
 <price>109</price>
 </offer>
-<offer id="PLX-222" available="false">
-<price>52</price>
-</offer>
 <offer id="PLX-388" available="true">
 <price>59</price>
 </offer>
@@ -10279,9 +10057,6 @@
 <offer id="PLX-ЩНк-76" available="true">
 <price>45</price>
 </offer>
-<offer id="PLX-135" available="false">
-<price>69</price>
-</offer>
 <offer id="PLX-НФ-00000184" available="true">
 <price>99</price>
 </offer>
@@ -10375,9 +10150,6 @@
 <offer id="PLX-SS-0602" available="true">
 <price>149</price>
 </offer>
-<offer id="PLX-SS-0424" available="false">
-<price>352</price>
-</offer>
 <offer id="PLX-SS-0603" available="true">
 <price>149</price>
 </offer>
@@ -10418,7 +10190,7 @@
 <price>259</price>
 </offer>
 <offer id="PLX-20523" available="true">
-<price>559</price>
+<price>589</price>
 </offer>
 <offer id="PLX-35031" available="true">
 <price>359</price>
@@ -10450,9 +10222,6 @@
 <offer id="PLX-03-46-001" available="true">
 <price>45</price>
 </offer>
-<offer id="PLX-03-49-002" available="false">
-<price>139</price>
-</offer>
 <offer id="PLX-01-100-001" available="true">
 <price>99</price>
 </offer>
@@ -10467,9 +10236,6 @@
 </offer>
 <offer id="PLX-10-27" available="true">
 <price>309</price>
-</offer>
-<offer id="PLX-10-38" available="false">
-<price>809</price>
 </offer>
 <offer id="PLX-15-25-002" available="true">
 <price>438</price>
@@ -10508,9 +10274,6 @@
 <price>569</price>
 </offer>
 <offer id="PLX-10-65-001" available="true">
-<price>569</price>
-</offer>
-<offer id="PLX-10-65-003" available="false">
 <price>569</price>
 </offer>
 <offer id="PLX-10-51" available="true">
@@ -10580,9 +10343,6 @@
 <price>279</price>
 </offer>
 <offer id="PLX-15-31-005" available="true">
-<price>279</price>
-</offer>
-<offer id="PLX-15-31-002" available="false">
 <price>279</price>
 </offer>
 <offer id="PLX-15-45-АВ" available="true">
@@ -10696,9 +10456,6 @@
 <offer id="PLX-15-151-001" available="true">
 <price>630</price>
 </offer>
-<offer id="PLX-15-151-003" available="false">
-<price>629</price>
-</offer>
 <offer id="PLX-15-160-001" available="true">
 <price>649</price>
 </offer>
@@ -10715,9 +10472,6 @@
 <price>599</price>
 </offer>
 <offer id="PLX-15-164-003" available="true">
-<price>599</price>
-</offer>
-<offer id="PLX-15-164-004" available="false">
 <price>599</price>
 </offer>
 <offer id="PLX-15-164-002" available="true">
@@ -11017,9 +10771,6 @@
 <offer id="PLX-ES-1030" available="true">
 <price>269</price>
 </offer>
-<offer id="PLX-ES-1040" available="false">
-<price>249</price>
-</offer>
 <offer id="PLX-AW-170141500" available="true">
 <price>1359</price>
 </offer>
@@ -11231,7 +10982,7 @@
 <price>119</price>
 </offer>
 <offer id="PLX-3136" available="true">
-<price>739</price>
+<price>799</price>
 </offer>
 <offer id="PLX-3135" available="true">
 <price>229</price>
@@ -11393,7 +11144,7 @@
 <price>99</price>
 </offer>
 <offer id="PLX-51-057" available="true">
-<price>79</price>
+<price>99</price>
 </offer>
 <offer id="PLX-51-026" available="true">
 <price>78</price>
@@ -11433,9 +11184,6 @@
 </offer>
 <offer id="PLX-49-003" available="true">
 <price>1669</price>
-</offer>
-<offer id="PLX-50-004" available="false">
-<price>379</price>
 </offer>
 <offer id="PLX-50-002" available="true">
 <price>199</price>
@@ -11502,9 +11250,6 @@
 </offer>
 <offer id="PLX-30-011" available="true">
 <price>199</price>
-</offer>
-<offer id="PLX-30-009" available="false">
-<price>209</price>
 </offer>
 <offer id="PLX-30-010" available="true">
 <price>209</price>
@@ -11668,9 +11413,6 @@
 <offer id="PLX-54-148" available="true">
 <price>519</price>
 </offer>
-<offer id="PLX-54-149" available="false">
-<price>559</price>
-</offer>
 <offer id="PLX-54-153" available="true">
 <price>1209</price>
 </offer>
@@ -11712,9 +11454,6 @@
 </offer>
 <offer id="PLX-25-010" available="true">
 <price>289</price>
-</offer>
-<offer id="PLX-25-009" available="false">
-<price>239</price>
 </offer>
 <offer id="PLX-25-007" available="true">
 <price>249</price>
@@ -11825,7 +11564,7 @@
 <price>369</price>
 </offer>
 <offer id="PLX-37-079" available="true">
-<price>579</price>
+<price>569</price>
 </offer>
 <offer id="PLX-37-080" available="true">
 <price>649</price>
@@ -11838,9 +11577,6 @@
 </offer>
 <offer id="PLX-37-049" available="true">
 <price>569</price>
-</offer>
-<offer id="PLX-37-050" available="false">
-<price>489</price>
 </offer>
 <offer id="PLX-37-115" available="true">
 <price>169</price>
@@ -11960,9 +11696,6 @@
 <price>219</price>
 </offer>
 <offer id="PLX-33-007" available="true">
-<price>35</price>
-</offer>
-<offer id="PLX-33-006" available="false">
 <price>35</price>
 </offer>
 <offer id="PLX-33-005" available="true">
@@ -12168,9 +11901,6 @@
 </offer>
 <offer id="PLX-26-011" available="true">
 <price>489</price>
-</offer>
-<offer id="PLX-26-010" available="false">
-<price>1339</price>
 </offer>
 <offer id="PLX-26-001" available="true">
 <price>939</price>
@@ -12697,9 +12427,6 @@
 <offer id="PLX-НФ-00000463" available="true">
 <price>59</price>
 </offer>
-<offer id="PLX-НФ-00000899" available="false">
-<price>219</price>
-</offer>
 <offer id="PLX-НФ-00001567" available="true">
 <price>199</price>
 </offer>
@@ -12732,9 +12459,6 @@
 </offer>
 <offer id="PLX-101428" available="true">
 <price>325</price>
-</offer>
-<offer id="PLX-101430" available="false">
-<price>403</price>
 </offer>
 <offer id="PLX-101431" available="true">
 <price>399</price>
@@ -12860,7 +12584,7 @@
 <price>439</price>
 </offer>
 <offer id="PLX-12-952" available="true">
-<price>759</price>
+<price>699</price>
 </offer>
 <offer id="PLX-2180" available="true">
 <price>69</price>
@@ -13140,9 +12864,6 @@
 </offer>
 <offer id="PLX-1379" available="true">
 <price>79</price>
-</offer>
-<offer id="PLX-01-87-010" available="false">
-<price>119</price>
 </offer>
 <offer id="PLX-2687" available="true">
 <price>249</price>
@@ -13595,7 +13316,7 @@
 <price>209</price>
 </offer>
 <offer id="amt-192584" available="true">
-<price>11789</price>
+<price>11769</price>
 </offer>
 <offer id="amt-241887" available="true">
 <price>6789</price>
@@ -13694,7 +13415,7 @@
 <price>259</price>
 </offer>
 <offer id="amt-192585" available="true">
-<price>11099</price>
+<price>10699</price>
 </offer>
 <offer id="amt-181816" available="true">
 <price>169</price>
@@ -13801,9 +13522,6 @@
 <offer id="amt-193923" available="true">
 <price>25</price>
 </offer>
-<offer id="amt-193938" available="false">
-<price>409</price>
-</offer>
 <offer id="amt-181817" available="true">
 <price>209</price>
 </offer>
@@ -13866,6 +13584,9 @@
 </offer>
 <offer id="amt-181781" available="true">
 <price>89</price>
+</offer>
+<offer id="amt-173591" available="true">
+<price>79</price>
 </offer>
 <offer id="amt-188521" available="true">
 <price>29</price>
@@ -14032,7 +13753,7 @@
 <offer id="amt-181769" available="true">
 <price>359</price>
 </offer>
-<offer id="amt-188503" available="true">
+<offer id="amt-188503" available="false">
 <price>339</price>
 </offer>
 <offer id="amt-188507" available="true">
@@ -14497,9 +14218,6 @@
 <offer id="amt-226082" available="true">
 <price>569</price>
 </offer>
-<offer id="amt-184699" available="false">
-<price>35</price>
-</offer>
 <offer id="amt-189098" available="true">
 <price>119</price>
 </offer>
@@ -14563,7 +14281,7 @@
 <offer id="amt-226090" available="true">
 <price>409</price>
 </offer>
-<offer id="amt-199292" available="true">
+<offer id="amt-199292" available="false">
 <price>3239</price>
 </offer>
 <offer id="amt-174503" available="true">
@@ -15493,6 +15211,9 @@
 <offer id="amt-150748" available="true">
 <price>35</price>
 </offer>
+<offer id="amt-174505" available="true">
+<price>219</price>
+</offer>
 <offer id="amt-181771" available="true">
 <price>219</price>
 </offer>
@@ -16411,9 +16132,6 @@
 <offer id="imx-50205" available="true">
 <price>359</price>
 </offer>
-<offer id="imx-50208" available="false">
-<price>239</price>
-</offer>
 <offer id="imx-50209" available="true">
 <price>759</price>
 </offer>
@@ -16770,9 +16488,6 @@
 </offer>
 <offer id="imx-49928" available="true">
 <price>479</price>
-</offer>
-<offer id="imx-50052" available="false">
-<price>1059</price>
 </offer>
 <offer id="imx-50059" available="true">
 <price>309</price>
@@ -17324,7 +17039,7 @@
 <price>589</price>
 </offer>
 <offer id="0576" available="true">
-<price>739</price>
+<price>819</price>
 </offer>
 <offer id="0577" available="true">
 <price>1219</price>
@@ -17443,7 +17158,7 @@
 <offer id="imx-47330" available="true">
 <price>309</price>
 </offer>
-<offer id="amt-174614" available="true">
+<offer id="amt-174614" available="false">
 <price>169</price>
 </offer>
 <offer id="imx-51047" available="true">
@@ -17503,9 +17218,6 @@
 <offer id="2639806487" available="true">
 <price>709</price>
 </offer>
-<offer id="PLX-3242" available="true">
-<price>579</price>
-</offer>
 <offer id="set36-PLX-400-106" available="true">
 <price>1069</price>
 </offer>
@@ -17531,7 +17243,7 @@
 <price>269</price>
 </offer>
 <offer id="imx-53855" available="true">
-<price>229</price>
+<price>269</price>
 </offer>
 <offer id="imx-54368" available="true">
 <price>559</price>
@@ -17556,9 +17268,6 @@
 </offer>
 <offer id="imx-53123" available="true">
 <price>1349</price>
-</offer>
-<offer id="imx-53904" available="true">
-<price>939</price>
 </offer>
 <offer id="imx-54366" available="true">
 <price>929</price>
@@ -17903,7 +17612,7 @@
 <price>179</price>
 </offer>
 <offer id="0184" available="true">
-<price>279</price>
+<price>379</price>
 </offer>
 <offer id="0185" available="true">
 <price>1119</price>
@@ -17924,10 +17633,10 @@
 <price>69</price>
 </offer>
 <offer id="0191" available="true">
-<price>139</price>
+<price>179</price>
 </offer>
 <offer id="0192" available="true">
-<price>59</price>
+<price>49</price>
 </offer>
 <offer id="0193" available="true">
 <price>69</price>
@@ -18209,7 +17918,7 @@
 <price>259</price>
 </offer>
 <offer id="0357" available="true">
-<price>269</price>
+<price>259</price>
 </offer>
 <offer id="0358" available="true">
 <price>259</price>
@@ -18224,7 +17933,7 @@
 <price>79</price>
 </offer>
 <offer id="0365" available="true">
-<price>219</price>
+<price>259</price>
 </offer>
 <offer id="0366" available="true">
 <price>35</price>
@@ -18410,7 +18119,7 @@
 <price>59</price>
 </offer>
 <offer id="0443" available="true">
-<price>179</price>
+<price>199</price>
 </offer>
 <offer id="0444" available="true">
 <price>49</price>
@@ -18449,13 +18158,13 @@
 <price>69</price>
 </offer>
 <offer id="0457" available="true">
-<price>49</price>
+<price>59</price>
 </offer>
 <offer id="0459" available="true">
 <price>35</price>
 </offer>
 <offer id="0460" available="true">
-<price>69</price>
+<price>99</price>
 </offer>
 <offer id="0461" available="true">
 <price>169</price>
@@ -18491,7 +18200,7 @@
 <price>229</price>
 </offer>
 <offer id="0475" available="true">
-<price>679</price>
+<price>699</price>
 </offer>
 <offer id="0476" available="true">
 <price>89</price>
@@ -18512,7 +18221,7 @@
 <price>35</price>
 </offer>
 <offer id="0484" available="true">
-<price>229</price>
+<price>219</price>
 </offer>
 <offer id="0485" available="true">
 <price>59</price>
@@ -18572,7 +18281,7 @@
 <price>129</price>
 </offer>
 <offer id="0676" available="true">
-<price>119</price>
+<price>109</price>
 </offer>
 <offer id="0677" available="true">
 <price>79</price>
@@ -18599,7 +18308,7 @@
 <price>209</price>
 </offer>
 <offer id="0686" available="true">
-<price>39</price>
+<price>40</price>
 </offer>
 <offer id="0687" available="true">
 <price>39</price>
@@ -18620,16 +18329,16 @@
 <price>209</price>
 </offer>
 <offer id="0693" available="true">
-<price>35</price>
+<price>39</price>
 </offer>
 <offer id="0694" available="true">
-<price>35</price>
+<price>39</price>
 </offer>
 <offer id="0695" available="true">
-<price>39</price>
+<price>40</price>
 </offer>
 <offer id="0696" available="true">
-<price>39</price>
+<price>35</price>
 </offer>
 <offer id="0697" available="true">
 <price>39</price>
@@ -18641,7 +18350,7 @@
 <price>379</price>
 </offer>
 <offer id="0700" available="true">
-<price>35</price>
+<price>39</price>
 </offer>
 <offer id="0701" available="true">
 <price>39</price>
@@ -18656,7 +18365,7 @@
 <price>39</price>
 </offer>
 <offer id="0705" available="true">
-<price>39</price>
+<price>35</price>
 </offer>
 <offer id="0706" available="true">
 <price>39</price>
@@ -18689,7 +18398,7 @@
 <price>179</price>
 </offer>
 <offer id="0718" available="true">
-<price>319</price>
+<price>299</price>
 </offer>
 <offer id="0719" available="true">
 <price>45</price>
@@ -18701,7 +18410,7 @@
 <price>159</price>
 </offer>
 <offer id="0724" available="true">
-<price>293</price>
+<price>309</price>
 </offer>
 <offer id="0725" available="true">
 <price>4179</price>
@@ -18710,7 +18419,7 @@
 <price>259</price>
 </offer>
 <offer id="0727" available="true">
-<price>609</price>
+<price>699</price>
 </offer>
 <offer id="0728" available="true">
 <price>139</price>
@@ -18779,7 +18488,7 @@
 <price>139</price>
 </offer>
 <offer id="0751" available="true">
-<price>299</price>
+<price>339</price>
 </offer>
 <offer id="0752" available="true">
 <price>839</price>
@@ -18845,7 +18554,7 @@
 <price>219</price>
 </offer>
 <offer id="0773" available="true">
-<price>11</price>
+<price>12</price>
 </offer>
 <offer id="0774" available="true">
 <price>25</price>
@@ -18983,7 +18692,7 @@
 <price>619</price>
 </offer>
 <offer id="0831" available="true">
-<price>1159</price>
+<price>1729</price>
 </offer>
 <offer id="0832" available="true">
 <price>189</price>
@@ -19115,7 +18824,7 @@
 <price>99</price>
 </offer>
 <offer id="0890" available="true">
-<price>179</price>
+<price>189</price>
 </offer>
 <offer id="0891" available="true">
 <price>29</price>
@@ -19190,7 +18899,7 @@
 <price>109</price>
 </offer>
 <offer id="0917" available="true">
-<price>269</price>
+<price>289</price>
 </offer>
 <offer id="482025701" available="true">
 <price>69</price>
@@ -19238,7 +18947,7 @@
 <price>129</price>
 </offer>
 <offer id="0937" available="true">
-<price>199</price>
+<price>179</price>
 </offer>
 <offer id="0938" available="true">
 <price>45</price>
@@ -19250,7 +18959,7 @@
 <price>109</price>
 </offer>
 <offer id="0942" available="true">
-<price>69</price>
+<price>59</price>
 </offer>
 <offer id="0943" available="true">
 <price>25</price>
@@ -19283,7 +18992,7 @@
 <price>149</price>
 </offer>
 <offer id="0954" available="true">
-<price>219</price>
+<price>239</price>
 </offer>
 <offer id="482026564" available="true">
 <price>1289</price>
@@ -19304,7 +19013,7 @@
 <price>1179</price>
 </offer>
 <offer id="0965" available="true">
-<price>35</price>
+<price>39</price>
 </offer>
 <offer id="482026541" available="true">
 <price>39</price>
@@ -19361,7 +19070,7 @@
 <price>5159</price>
 </offer>
 <offer id="0991" available="true">
-<price>69</price>
+<price>79</price>
 </offer>
 <offer id="0992" available="true">
 <price>59</price>
@@ -19439,7 +19148,7 @@
 <price>59</price>
 </offer>
 <offer id="1036" available="true">
-<price>59</price>
+<price>49</price>
 </offer>
 <offer id="1037" available="true">
 <price>59</price>
@@ -19460,7 +19169,7 @@
 <price>69</price>
 </offer>
 <offer id="1043" available="true">
-<price>35</price>
+<price>39</price>
 </offer>
 <offer id="1044" available="true">
 <price>45</price>
@@ -19520,7 +19229,7 @@
 <price>45</price>
 </offer>
 <offer id="1067" available="true">
-<price>29</price>
+<price>30</price>
 </offer>
 <offer id="1069" available="true">
 <price>25</price>
@@ -19556,7 +19265,7 @@
 <price>59</price>
 </offer>
 <offer id="1083" available="true">
-<price>35</price>
+<price>30</price>
 </offer>
 <offer id="1085" available="true">
 <price>25</price>
@@ -19601,7 +19310,7 @@
 <price>49</price>
 </offer>
 <offer id="1101" available="true">
-<price>15</price>
+<price>14</price>
 </offer>
 <offer id="1102" available="true">
 <price>109</price>
@@ -19748,7 +19457,7 @@
 <price>59</price>
 </offer>
 <offer id="1168" available="true">
-<price>189</price>
+<price>179</price>
 </offer>
 <offer id="1169" available="true">
 <price>35</price>
@@ -19763,10 +19472,10 @@
 <price>89</price>
 </offer>
 <offer id="1173" available="true">
-<price>79</price>
+<price>89</price>
 </offer>
 <offer id="1174" available="true">
-<price>79</price>
+<price>89</price>
 </offer>
 <offer id="1175" available="true">
 <price>45</price>
@@ -19805,7 +19514,7 @@
 <price>59</price>
 </offer>
 <offer id="1187" available="true">
-<price>69</price>
+<price>79</price>
 </offer>
 <offer id="1188" available="true">
 <price>119</price>
@@ -19850,7 +19559,7 @@
 <price>35</price>
 </offer>
 <offer id="1204" available="true">
-<price>25</price>
+<price>29</price>
 </offer>
 <offer id="1211" available="true">
 <price>69</price>
@@ -19859,7 +19568,7 @@
 <price>45</price>
 </offer>
 <offer id="1219" available="true">
-<price>15</price>
+<price>14</price>
 </offer>
 <offer id="1221" available="true">
 <price>45</price>
@@ -19877,7 +19586,7 @@
 <price>45</price>
 </offer>
 <offer id="1246" available="true">
-<price>12</price>
+<price>13</price>
 </offer>
 <offer id="1249" available="true">
 <price>79</price>
@@ -19925,7 +19634,7 @@
 <price>79</price>
 </offer>
 <offer id="1279" available="true">
-<price>59</price>
+<price>45</price>
 </offer>
 <offer id="1280" available="true">
 <price>25</price>
@@ -20045,7 +19754,7 @@
 <price>45</price>
 </offer>
 <offer id="1326" available="true">
-<price>79</price>
+<price>69</price>
 </offer>
 <offer id="1327" available="true">
 <price>45</price>
@@ -20075,7 +19784,7 @@
 <price>25</price>
 </offer>
 <offer id="1338" available="true">
-<price>59</price>
+<price>45</price>
 </offer>
 <offer id="1340" available="true">
 <price>59</price>
@@ -20162,7 +19871,7 @@
 <price>35</price>
 </offer>
 <offer id="1380" available="true">
-<price>29</price>
+<price>25</price>
 </offer>
 <offer id="1381" available="true">
 <price>35</price>
@@ -20237,7 +19946,7 @@
 <price>309</price>
 </offer>
 <offer id="1409" available="true">
-<price>49</price>
+<price>59</price>
 </offer>
 <offer id="1410" available="true">
 <price>59</price>
@@ -20264,19 +19973,19 @@
 <price>45</price>
 </offer>
 <offer id="1419" available="true">
-<price>49</price>
-</offer>
-<offer id="1421" available="true">
 <price>45</price>
 </offer>
-<offer id="1422" available="true">
+<offer id="1421" available="true">
 <price>39</price>
+</offer>
+<offer id="1422" available="true">
+<price>35</price>
 </offer>
 <offer id="1423" available="true">
 <price>39</price>
 </offer>
 <offer id="1425" available="true">
-<price>79</price>
+<price>69</price>
 </offer>
 <offer id="1426" available="true">
 <price>35</price>
@@ -20306,7 +20015,7 @@
 <price>89</price>
 </offer>
 <offer id="1436" available="true">
-<price>49</price>
+<price>45</price>
 </offer>
 <offer id="1437" available="true">
 <price>79</price>
@@ -20357,7 +20066,7 @@
 <price>25</price>
 </offer>
 <offer id="1455" available="true">
-<price>49</price>
+<price>45</price>
 </offer>
 <offer id="1456" available="true">
 <price>89</price>
@@ -20444,7 +20153,7 @@
 <price>859</price>
 </offer>
 <offer id="1524" available="true">
-<price>11</price>
+<price>12</price>
 </offer>
 <offer id="1525" available="true">
 <price>45</price>
@@ -20525,7 +20234,7 @@
 <price>109</price>
 </offer>
 <offer id="1554" available="true">
-<price>49</price>
+<price>59</price>
 </offer>
 <offer id="1555" available="true">
 <price>69</price>
@@ -20708,16 +20417,16 @@
 <price>25</price>
 </offer>
 <offer id="1626" available="true">
-<price>99</price>
+<price>89</price>
 </offer>
 <offer id="1628" available="true">
-<price>39</price>
+<price>25</price>
 </offer>
 <offer id="1629" available="true">
 <price>25</price>
 </offer>
 <offer id="1630" available="true">
-<price>25</price>
+<price>29</price>
 </offer>
 <offer id="1632" available="true">
 <price>59</price>
@@ -20762,7 +20471,7 @@
 <price>49</price>
 </offer>
 <offer id="1648" available="true">
-<price>59</price>
+<price>45</price>
 </offer>
 <offer id="1650" available="true">
 <price>69</price>
@@ -20777,7 +20486,7 @@
 <price>59</price>
 </offer>
 <offer id="1654" available="true">
-<price>59</price>
+<price>69</price>
 </offer>
 <offer id="1655" available="true">
 <price>25</price>
@@ -20792,7 +20501,7 @@
 <price>35</price>
 </offer>
 <offer id="1661" available="true">
-<price>11</price>
+<price>12</price>
 </offer>
 <offer id="1662" available="true">
 <price>35</price>
@@ -20846,7 +20555,7 @@
 <price>239</price>
 </offer>
 <offer id="1681" available="true">
-<price>45</price>
+<price>59</price>
 </offer>
 <offer id="1682" available="true">
 <price>99</price>
@@ -20858,7 +20567,7 @@
 <price>25</price>
 </offer>
 <offer id="1685" available="true">
-<price>69</price>
+<price>59</price>
 </offer>
 <offer id="1688" available="true">
 <price>35</price>
@@ -21122,7 +20831,7 @@
 <price>929</price>
 </offer>
 <offer id="1822" available="true">
-<price>59</price>
+<price>49</price>
 </offer>
 <offer id="1823" available="true">
 <price>45</price>
@@ -21149,7 +20858,7 @@
 <price>2899</price>
 </offer>
 <offer id="1833" available="true">
-<price>79</price>
+<price>89</price>
 </offer>
 <offer id="1834" available="true">
 <price>59</price>
@@ -21161,7 +20870,7 @@
 <price>25</price>
 </offer>
 <offer id="1837" available="true">
-<price>13</price>
+<price>11</price>
 </offer>
 <offer id="1838" available="true">
 <price>89</price>
@@ -21287,7 +20996,7 @@
 <price>25</price>
 </offer>
 <offer id="1887" available="true">
-<price>18</price>
+<price>19</price>
 </offer>
 <offer id="1888" available="true">
 <price>45</price>
@@ -21320,7 +21029,7 @@
 <price>35</price>
 </offer>
 <offer id="1900" available="true">
-<price>49</price>
+<price>45</price>
 </offer>
 <offer id="1901" available="true">
 <price>79</price>
@@ -21329,7 +21038,7 @@
 <price>109</price>
 </offer>
 <offer id="1903" available="true">
-<price>45</price>
+<price>59</price>
 </offer>
 <offer id="1904" available="true">
 <price>49</price>
@@ -21404,7 +21113,7 @@
 <price>89</price>
 </offer>
 <offer id="1934" available="true">
-<price>39</price>
+<price>35</price>
 </offer>
 <offer id="1935" available="true">
 <price>299</price>
@@ -21443,7 +21152,7 @@
 <price>69</price>
 </offer>
 <offer id="1950" available="true">
-<price>69</price>
+<price>59</price>
 </offer>
 <offer id="1951" available="true">
 <price>39</price>
@@ -21500,7 +21209,7 @@
 <price>45</price>
 </offer>
 <offer id="1977" available="true">
-<price>89</price>
+<price>79</price>
 </offer>
 <offer id="1979" available="true">
 <price>25</price>
@@ -21656,7 +21365,7 @@
 <price>339</price>
 </offer>
 <offer id="2087" available="true">
-<price>69</price>
+<price>59</price>
 </offer>
 <offer id="2088" available="true">
 <price>249</price>
@@ -21725,7 +21434,7 @@
 <price>289</price>
 </offer>
 <offer id="2362" available="true">
-<price>289</price>
+<price>329</price>
 </offer>
 <offer id="2363" available="true">
 <price>849</price>
@@ -21878,7 +21587,7 @@
 <price>45</price>
 </offer>
 <offer id="482025639" available="true">
-<price>39</price>
+<price>45</price>
 </offer>
 <offer id="2702" available="true">
 <price>249</price>
@@ -21887,10 +21596,10 @@
 <price>3409</price>
 </offer>
 <offer id="482026722" available="true">
-<price>419</price>
+<price>479</price>
 </offer>
 <offer id="2705" available="true">
-<price>99</price>
+<price>89</price>
 </offer>
 <offer id="2706" available="true">
 <price>109</price>
@@ -21944,7 +21653,7 @@
 <price>139</price>
 </offer>
 <offer id="2729" available="true">
-<price>349</price>
+<price>279</price>
 </offer>
 <offer id="2730" available="true">
 <price>589</price>
@@ -21989,7 +21698,7 @@
 <price>989</price>
 </offer>
 <offer id="2744" available="true">
-<price>12</price>
+<price>13</price>
 </offer>
 <offer id="2745" available="true">
 <price>109</price>
@@ -22025,7 +21734,7 @@
 <price>239</price>
 </offer>
 <offer id="2756" available="true">
-<price>339</price>
+<price>299</price>
 </offer>
 <offer id="2757" available="true">
 <price>480</price>
@@ -22040,7 +21749,7 @@
 <price>59</price>
 </offer>
 <offer id="2761" available="true">
-<price>39</price>
+<price>35</price>
 </offer>
 <offer id="2762" available="true">
 <price>59</price>
@@ -22076,10 +21785,10 @@
 <price>59</price>
 </offer>
 <offer id="2773" available="true">
-<price>35</price>
+<price>39</price>
 </offer>
 <offer id="2774" available="true">
-<price>35</price>
+<price>39</price>
 </offer>
 <offer id="2775" available="true">
 <price>35</price>
@@ -22103,7 +21812,7 @@
 <price>4749</price>
 </offer>
 <offer id="2782" available="true">
-<price>109</price>
+<price>119</price>
 </offer>
 <offer id="2783" available="true">
 <price>89</price>
@@ -22115,7 +21824,7 @@
 <price>89</price>
 </offer>
 <offer id="2786" available="true">
-<price>99</price>
+<price>89</price>
 </offer>
 <offer id="2787" available="true">
 <price>129</price>
@@ -22196,7 +21905,7 @@
 <price>119</price>
 </offer>
 <offer id="2821" available="true">
-<price>179</price>
+<price>129</price>
 </offer>
 <offer id="2822" available="true">
 <price>1239</price>
@@ -22217,7 +21926,7 @@
 <price>59</price>
 </offer>
 <offer id="482026562" available="true">
-<price>179</price>
+<price>99</price>
 </offer>
 <offer id="2829" available="true">
 <price>2159</price>
@@ -22391,7 +22100,7 @@
 <price>69</price>
 </offer>
 <offer id="2889" available="true">
-<price>139</price>
+<price>119</price>
 </offer>
 <offer id="2895" available="true">
 <price>909</price>
@@ -22553,7 +22262,7 @@
 <price>399</price>
 </offer>
 <offer id="2976" available="true">
-<price>25</price>
+<price>29</price>
 </offer>
 <offer id="2977" available="true">
 <price>35</price>
@@ -22601,7 +22310,7 @@
 <price>219</price>
 </offer>
 <offer id="3004" available="true">
-<price>349</price>
+<price>299</price>
 </offer>
 <offer id="3005" available="true">
 <price>349</price>
@@ -22694,7 +22403,7 @@
 <price>129</price>
 </offer>
 <offer id="3397-19 S&amp;T" available="true">
-<price>319</price>
+<price>289</price>
 </offer>
 <offer id="3653-19 S&amp;T" available="true">
 <price>209</price>
@@ -22784,7 +22493,7 @@
 <price>2709</price>
 </offer>
 <offer id="2195816812" available="true">
-<price>349</price>
+<price>379</price>
 </offer>
 <offer id="4820119619" available="true">
 <price>39</price>
@@ -22802,7 +22511,7 @@
 <price>79</price>
 </offer>
 <offer id="1032395676" available="true">
-<price>119</price>
+<price>129</price>
 </offer>
 <offer id="482019607" available="true">
 <price>369</price>
@@ -22835,7 +22544,7 @@
 <price>349</price>
 </offer>
 <offer id="482019545" available="true">
-<price>279</price>
+<price>259</price>
 </offer>
 <offer id="482026602" available="true">
 <price>479</price>
@@ -22859,7 +22568,7 @@
 <price>699</price>
 </offer>
 <offer id="482019541" available="true">
-<price>229</price>
+<price>239</price>
 </offer>
 <offer id="482026604" available="true">
 <price>359</price>
@@ -22871,7 +22580,7 @@
 <price>649</price>
 </offer>
 <offer id="482019616" available="true">
-<price>45</price>
+<price>39</price>
 </offer>
 <offer id="482019737" available="true">
 <price>45</price>
@@ -22880,19 +22589,19 @@
 <price>649</price>
 </offer>
 <offer id="482019617" available="true">
-<price>229</price>
+<price>259</price>
 </offer>
 <offer id="901518301" available="true">
 <price>59</price>
 </offer>
 <offer id="482019550" available="true">
-<price>499</price>
+<price>369</price>
 </offer>
 <offer id="482019608" available="true">
 <price>359</price>
 </offer>
 <offer id="2227233205" available="true">
-<price>339</price>
+<price>359</price>
 </offer>
 <offer id="2315974265" available="true">
 <price>69</price>
@@ -22931,7 +22640,7 @@
 <price>25</price>
 </offer>
 <offer id="482019681" available="true">
-<price>249</price>
+<price>269</price>
 </offer>
 <offer id="901191818" available="true">
 <price>59</price>
@@ -23723,7 +23432,7 @@
 <price>25</price>
 </offer>
 <offer id="sdb-0008" available="true">
-<price>89</price>
+<price>79</price>
 </offer>
 <offer id="sdb-0009" available="true">
 <price>25</price>
@@ -23927,7 +23636,7 @@
 <price>59</price>
 </offer>
 <offer id="2437954126" available="true">
-<price>35</price>
+<price>39</price>
 </offer>
 <offer id="2438083613" available="true">
 <price>35</price>
@@ -23954,7 +23663,7 @@
 <price>35</price>
 </offer>
 <offer id="2438207368" available="true">
-<price>29</price>
+<price>25</price>
 </offer>
 <offer id="2438210587" available="true">
 <price>35</price>
@@ -24023,7 +23732,7 @@
 <price>169</price>
 </offer>
 <offer id="2444886239" available="true">
-<price>29</price>
+<price>25</price>
 </offer>
 <offer id="2444899174" available="true">
 <price>35</price>
@@ -24050,7 +23759,7 @@
 <price>59</price>
 </offer>
 <offer id="2446138432" available="true">
-<price>45</price>
+<price>39</price>
 </offer>
 <offer id="2446254884" available="true">
 <price>69</price>
@@ -24059,7 +23768,7 @@
 <price>69</price>
 </offer>
 <offer id="2446272589" available="true">
-<price>69</price>
+<price>79</price>
 </offer>
 <offer id="2446274939" available="true">
 <price>89</price>
@@ -24113,7 +23822,7 @@
 <price>109</price>
 </offer>
 <offer id="2449266032" available="true">
-<price>89</price>
+<price>79</price>
 </offer>
 <offer id="2449266678" available="true">
 <price>159</price>
@@ -24134,7 +23843,7 @@
 <price>139</price>
 </offer>
 <offer id="2450021631" available="true">
-<price>49</price>
+<price>45</price>
 </offer>
 <offer id="2450022912" available="true">
 <price>79</price>
@@ -24191,13 +23900,13 @@
 <price>45</price>
 </offer>
 <offer id="2455239937" available="true">
-<price>25</price>
+<price>29</price>
 </offer>
 <offer id="2455243903" available="true">
 <price>45</price>
 </offer>
 <offer id="2455655357" available="true">
-<price>30</price>
+<price>35</price>
 </offer>
 <offer id="2455656417" available="true">
 <price>35</price>
@@ -24305,7 +24014,7 @@
 <price>79</price>
 </offer>
 <offer id="2465588490" available="true">
-<price>189</price>
+<price>179</price>
 </offer>
 <offer id="2465596018" available="true">
 <price>89</price>
@@ -24329,19 +24038,19 @@
 <price>25</price>
 </offer>
 <offer id="2468328260" available="true">
-<price>19</price>
+<price>20</price>
 </offer>
 <offer id="2468430753" available="true">
 <price>39</price>
 </offer>
 <offer id="2469436835" available="true">
-<price>20</price>
+<price>13</price>
 </offer>
 <offer id="2470230260" available="true">
 <price>25</price>
 </offer>
 <offer id="2470382024" available="true">
-<price>13</price>
+<price>14</price>
 </offer>
 <offer id="2470482541" available="true">
 <price>59</price>
@@ -25094,7 +24803,7 @@
 <price>59</price>
 </offer>
 <offer id="pns-4820176692177" available="true">
-<price>359</price>
+<price>379</price>
 </offer>
 <offer id="pns-4820176692184" available="true">
 <price>279</price>
@@ -25397,7 +25106,7 @@
 <price>59</price>
 </offer>
 <offer id="pns-4820176693822" available="true">
-<price>249</price>
+<price>259</price>
 </offer>
 <offer id="pns-4820176695765" available="true">
 <price>35</price>
@@ -25826,7 +25535,7 @@
 <price>79</price>
 </offer>
 <offer id="2055" available="true">
-<price>859</price>
+<price>939</price>
 </offer>
 <offer id="2056" available="true">
 <price>1599</price>
@@ -25862,7 +25571,7 @@
 <price>189</price>
 </offer>
 <offer id="2070" available="true">
-<price>139</price>
+<price>149</price>
 </offer>
 <offer id="2071" available="true">
 <price>539</price>
@@ -25898,7 +25607,7 @@
 <price>389</price>
 </offer>
 <offer id="2222" available="true">
-<price>369</price>
+<price>379</price>
 </offer>
 <offer id="2223" available="true">
 <price>470</price>
@@ -26696,7 +26405,7 @@
 <price>429</price>
 </offer>
 <offer id="vt-55129" available="true">
-<price>369</price>
+<price>359</price>
 </offer>
 <offer id="vt-55201" available="true">
 <price>289</price>
@@ -26744,7 +26453,7 @@
 <price>839</price>
 </offer>
 <offer id="vt-77090" available="true">
-<price>1039</price>
+<price>1029</price>
 </offer>
 <offer id="vt-77091" available="true">
 <price>1739</price>
@@ -26794,7 +26503,7 @@
 <offer id="vt-94082" available="true">
 <price>40</price>
 </offer>
-<offer id="vt-94088" available="true">
+<offer id="vt-94088" available="false">
 <price>289</price>
 </offer>
 <offer id="vt-94216" available="true">
@@ -26876,7 +26585,7 @@
 <price>419</price>
 </offer>
 <offer id="vt-440340" available="true">
-<price>839</price>
+<price>889</price>
 </offer>
 <offer id="vt-440436" available="true">
 <price>889</price>
@@ -26900,13 +26609,13 @@
 <price>789</price>
 </offer>
 <offer id="vt-520074" available="true">
-<price>659</price>
+<price>649</price>
 </offer>
 <offer id="vt-520113" available="true">
 <price>429</price>
 </offer>
 <offer id="vt-520334" available="true">
-<price>599</price>
+<price>589</price>
 </offer>
 <offer id="vt-520345" available="true">
 <price>339</price>
@@ -26918,7 +26627,7 @@
 <price>379</price>
 </offer>
 <offer id="vt-520742" available="true">
-<price>439</price>
+<price>429</price>
 </offer>
 <offer id="vt-590046" available="true">
 <price>549</price>
@@ -27062,7 +26771,7 @@
 <price>529</price>
 </offer>
 <offer id="vt-HOUSE 0522" available="true">
-<price>1199</price>
+<price>1049</price>
 </offer>
 <offer id="vt-9907B/3 (6870658)" available="true">
 <price>329</price>
@@ -27137,7 +26846,7 @@
 <price>509</price>
 </offer>
 <offer id="vt-L10" available="true">
-<price>479</price>
+<price>469</price>
 </offer>
 <offer id="vt-LV-MIS 535M" available="true">
 <price>219</price>
@@ -27146,7 +26855,7 @@
 <price>1099</price>
 </offer>
 <offer id="vt-44787-1 ТЕХ" available="true">
-<price>79</price>
+<price>89</price>
 </offer>
 <offer id="vt-44872-12 ТЕХ" available="true">
 <price>2179</price>
@@ -27158,7 +26867,7 @@
 <price>749</price>
 </offer>
 <offer id="vt-T0607" available="true">
-<price>979</price>
+<price>1099</price>
 </offer>
 <offer id="vt-T0707" available="true">
 <price>1049</price>
@@ -27260,7 +26969,7 @@
 <price>249</price>
 </offer>
 <offer id="vt-P0789" available="true">
-<price>69</price>
+<price>79</price>
 </offer>
 <offer id="vt-P2610" available="true">
 <price>89</price>
@@ -27290,7 +26999,7 @@
 <price>179</price>
 </offer>
 <offer id="vt-V7515(10011)" available="true">
-<price>45</price>
+<price>49</price>
 </offer>
 <offer id="vt-V9422" available="true">
 <price>119</price>
@@ -27425,7 +27134,7 @@
 <price>1079</price>
 </offer>
 <offer id="vt-3397-21" available="true">
-<price>269</price>
+<price>289</price>
 </offer>
 <offer id="vt-3650-21" available="true">
 <price>249</price>
@@ -27581,7 +27290,7 @@
 <price>509</price>
 </offer>
 <offer id="vt-10351" available="true">
-<price>119</price>
+<price>129</price>
 </offer>
 <offer id="vt-96874" available="true">
 <price>589</price>
@@ -27908,7 +27617,7 @@
 <price>79</price>
 </offer>
 <offer id="vt-EM-2215" available="true">
-<price>99</price>
+<price>109</price>
 </offer>
 <offer id="vt-WH 676/327" available="true">
 <price>89</price>
@@ -27920,7 +27629,7 @@
 <price>279</price>
 </offer>
 <offer id="vt-RB-2598-RD АКЦІЯ" available="true">
-<price>669</price>
+<price>699</price>
 </offer>
 <offer id="vt-EM-2448" available="true">
 <price>1169</price>
@@ -28205,7 +27914,7 @@
 <price>209</price>
 </offer>
 <offer id="vt-EM-7088" available="true">
-<price>229</price>
+<price>259</price>
 </offer>
 <offer id="vt-B006-10" available="true">
 <price>569</price>
@@ -29132,7 +28841,7 @@
 <price>209</price>
 </offer>
 <offer id="vt-AR1307SF" available="true">
-<price>189</price>
+<price>209</price>
 </offer>
 <offer id="vt-AR1311SF" available="true">
 <price>249</price>
@@ -29144,7 +28853,7 @@
 <price>409</price>
 </offer>
 <offer id="vt-AR2603BD" available="true">
-<price>209</price>
+<price>219</price>
 </offer>
 <offer id="vt-AR0907B" available="true">
 <price>459</price>
@@ -29162,19 +28871,19 @@
 <price>109</price>
 </offer>
 <offer id="vt-AR2108PB" available="true">
-<price>69</price>
+<price>79</price>
 </offer>
 <offer id="vt-AR1143B" available="true">
-<price>329</price>
+<price>319</price>
 </offer>
 <offer id="vt-ARHK4203B" available="true">
-<price>109</price>
+<price>99</price>
 </offer>
 <offer id="vt-AR2128G" available="true">
 <price>179</price>
 </offer>
 <offer id="vt-AR2143MS" available="true">
-<price>119</price>
+<price>109</price>
 </offer>
 <offer id="vt-AR2140PG" available="true">
 <price>199</price>
@@ -29192,7 +28901,7 @@
 <price>129</price>
 </offer>
 <offer id="vt-AR2124G" available="true">
-<price>149</price>
+<price>169</price>
 </offer>
 <offer id="vt-AR2122G" available="true">
 <price>179</price>
@@ -29201,7 +28910,7 @@
 <price>149</price>
 </offer>
 <offer id="vt-AR2124SB" available="true">
-<price>209</price>
+<price>229</price>
 </offer>
 <offer id="vt-AR4451G" available="true">
 <price>189</price>
@@ -29225,7 +28934,7 @@
 <price>159</price>
 </offer>
 <offer id="vt-AR2105BG" available="true">
-<price>579</price>
+<price>569</price>
 </offer>
 <offer id="vt-AR2105BR" available="true">
 <price>566</price>
@@ -29273,7 +28982,7 @@
 <price>259</price>
 </offer>
 <offer id="vt-AR2506G" available="true">
-<price>339</price>
+<price>319</price>
 </offer>
 <offer id="vt-AR0914WB" available="true">
 <price>1099</price>
@@ -29330,7 +29039,7 @@
 <price>869</price>
 </offer>
 <offer id="vt-AR1926GDL" available="true">
-<price>1219</price>
+<price>1169</price>
 </offer>
 <offer id="vt-AR1928GDL" available="true">
 <price>1109</price>
@@ -29357,7 +29066,7 @@
 <price>979</price>
 </offer>
 <offer id="vt-AR1226B PREMIUM" available="true">
-<price>1239</price>
+<price>1169</price>
 </offer>
 <offer id="vt-AR1228B PREMIUM" available="true">
 <price>1349</price>
@@ -29387,7 +29096,7 @@
 <price>149</price>
 </offer>
 <offer id="vt-AR3043OR" available="true">
-<price>149</price>
+<price>139</price>
 </offer>
 <offer id="vt-AR3495" available="true">
 <price>389</price>
@@ -29405,7 +29114,7 @@
 <price>129</price>
 </offer>
 <offer id="vt-AR3471BR" available="true">
-<price>139</price>
+<price>129</price>
 </offer>
 <offer id="vt-AR3469Y" available="true">
 <price>89</price>
@@ -29426,22 +29135,22 @@
 <price>99</price>
 </offer>
 <offer id="vt-AR3043Y" available="true">
-<price>119</price>
+<price>129</price>
 </offer>
 <offer id="vt-AR3096LB" available="true">
-<price>109</price>
+<price>89</price>
 </offer>
 <offer id="vt-AR3486BL" available="true">
 <price>129</price>
 </offer>
 <offer id="vt-AR3486LG" available="true">
-<price>149</price>
+<price>139</price>
 </offer>
 <offer id="vt-AR2948BGC" available="true">
 <price>109</price>
 </offer>
 <offer id="vt-AR2626GM" available="true">
-<price>569</price>
+<price>559</price>
 </offer>
 <offer id="vt-AR2626GS" available="true">
 <price>339</price>
@@ -29456,7 +29165,7 @@
 <price>529</price>
 </offer>
 <offer id="vt-AR2630AR" available="true">
-<price>529</price>
+<price>449</price>
 </offer>
 <offer id="vt-AR2630ARB" available="true">
 <price>599</price>
@@ -29477,7 +29186,7 @@
 <price>429</price>
 </offer>
 <offer id="vt-AR2625BHL" available="true">
-<price>429</price>
+<price>419</price>
 </offer>
 <offer id="vt-AR2630GHL" available="true">
 <price>359</price>
@@ -29486,7 +29195,7 @@
 <price>422</price>
 </offer>
 <offer id="vt-AR2628BC" available="true">
-<price>549</price>
+<price>539</price>
 </offer>
 <offer id="vt-AR2625BAR" available="true">
 <price>529</price>
@@ -29498,7 +29207,7 @@
 <price>539</price>
 </offer>
 <offer id="vt-AR2640BHR" available="true">
-<price>529</price>
+<price>519</price>
 </offer>
 <offer id="vt-AR2625BHA" available="true">
 <price>409</price>
@@ -29507,7 +29216,7 @@
 <price>439</price>
 </offer>
 <offer id="vt-AR2640WH" available="true">
-<price>529</price>
+<price>519</price>
 </offer>
 <offer id="vt-AR2645BCH" available="true">
 <price>539</price>
@@ -29546,13 +29255,13 @@
 <price>849</price>
 </offer>
 <offer id="vt-AR1910FP" available="true">
-<price>569</price>
+<price>559</price>
 </offer>
 <offer id="vt-AR1935AFP" available="true">
-<price>339</price>
+<price>329</price>
 </offer>
 <offer id="vt-AR1908AFP" available="true">
-<price>529</price>
+<price>509</price>
 </offer>
 <offer id="vt-AR1009WL" available="true">
 <price>519</price>
@@ -29570,19 +29279,19 @@
 <price>499</price>
 </offer>
 <offer id="vt-AR2204TZ" available="true">
-<price>359</price>
+<price>339</price>
 </offer>
 <offer id="vt-AR2204TG" available="true">
-<price>369</price>
+<price>359</price>
 </offer>
 <offer id="vt-AR2618PGN" available="true">
-<price>689</price>
+<price>669</price>
 </offer>
 <offer id="vt-AR2613GR" available="true">
 <price>699</price>
 </offer>
 <offer id="vt-AR2690GBL" available="true">
-<price>609</price>
+<price>489</price>
 </offer>
 <offer id="vt-AR2621GC" available="true">
 <price>529</price>
@@ -29672,7 +29381,7 @@
 <price>279</price>
 </offer>
 <offer id="vt-AR3551" available="true">
-<price>209</price>
+<price>189</price>
 </offer>
 <offer id="vt-AR3504I" available="true">
 <price>229</price>
@@ -29774,7 +29483,7 @@
 <price>89</price>
 </offer>
 <offer id="vt-AR2914SW" available="true">
-<price>89</price>
+<price>79</price>
 </offer>
 <offer id="vt-AR2919SWB" available="true">
 <price>99</price>
@@ -29783,7 +29492,7 @@
 <price>119</price>
 </offer>
 <offer id="vt-AR2927SWB" available="true">
-<price>159</price>
+<price>149</price>
 </offer>
 <offer id="vt-AR2927SBG" available="true">
 <price>129</price>
@@ -29804,7 +29513,7 @@
 <price>229</price>
 </offer>
 <offer id="vt-AR5009" available="true">
-<price>319</price>
+<price>309</price>
 </offer>
 <offer id="vt-AR5011" available="true">
 <price>329</price>
@@ -29816,7 +29525,7 @@
 <price>329</price>
 </offer>
 <offer id="vt-AR5012" available="true">
-<price>309</price>
+<price>299</price>
 </offer>
 <offer id="vt-AR5013" available="true">
 <price>369</price>
@@ -29864,7 +29573,7 @@
 <price>169</price>
 </offer>
 <offer id="vt-AR2914GREY" available="true">
-<price>179</price>
+<price>199</price>
 </offer>
 <offer id="vt-AR2919GREY" available="true">
 <price>101</price>
@@ -29906,7 +29615,7 @@
 <price>189</price>
 </offer>
 <offer id="vt-AR2938BM" available="true">
-<price>159</price>
+<price>149</price>
 </offer>
 <offer id="vt-AR2926BC" available="true">
 <price>139</price>
@@ -29942,13 +29651,13 @@
 <price>264</price>
 </offer>
 <offer id="vt-AR0426GB" available="true">
-<price>319</price>
+<price>309</price>
 </offer>
 <offer id="vt-AR0320FDG" available="true">
 <price>249</price>
 </offer>
 <offer id="vt-AR0431GB" available="true">
-<price>149</price>
+<price>139</price>
 </offer>
 <offer id="vt-AR1516W" available="true">
 <price>119</price>
@@ -30017,7 +29726,7 @@
 <price>109</price>
 </offer>
 <offer id="vt-AR1119SP" available="true">
-<price>119</price>
+<price>89</price>
 </offer>
 <offer id="vt-AR1121SP" available="true">
 <price>279</price>
@@ -30053,10 +29762,10 @@
 <price>439</price>
 </offer>
 <offer id="vt-AR0925S" available="true">
-<price>499</price>
+<price>479</price>
 </offer>
 <offer id="vt-AR0926S" available="true">
-<price>529</price>
+<price>479</price>
 </offer>
 <offer id="vt-AR0924S" available="true">
 <price>429</price>
@@ -30098,7 +29807,7 @@
 <price>249</price>
 </offer>
 <offer id="vt-AR1906FK" available="true">
-<price>379</price>
+<price>429</price>
 </offer>
 <offer id="vt-AR0704FSG" available="true">
 <price>719</price>
@@ -30107,7 +29816,7 @@
 <price>579</price>
 </offer>
 <offer id="vt-AR0704FSB" available="true">
-<price>509</price>
+<price>479</price>
 </offer>
 <offer id="vt-AR1916AS" available="true">
 <price>629</price>
@@ -30119,7 +29828,7 @@
 <price>599</price>
 </offer>
 <offer id="vt-ARHB3109W" available="true">
-<price>319</price>
+<price>309</price>
 </offer>
 <offer id="vt-ARHH5403BB" available="true">
 <price>509</price>
@@ -30158,7 +29867,7 @@
 <price>609</price>
 </offer>
 <offer id="vt-ARHB3106TB" available="true">
-<price>269</price>
+<price>259</price>
 </offer>
 <offer id="vt-ARHB3112CB" available="true">
 <price>389</price>
@@ -30188,7 +29897,7 @@
 <price>319</price>
 </offer>
 <offer id="vt-ART0718PB" available="true">
-<price>409</price>
+<price>439</price>
 </offer>
 <offer id="vt-ART0726PB" available="true">
 <price>519</price>
@@ -30209,7 +29918,7 @@
 <price>479</price>
 </offer>
 <offer id="vt-ART0708PB" available="true">
-<price>569</price>
+<price>529</price>
 </offer>
 <offer id="vt-ART1032YE" available="true">
 <price>489</price>
@@ -30218,7 +29927,7 @@
 <price>709</price>
 </offer>
 <offer id="vt-ART1032GR" available="true">
-<price>729</price>
+<price>519</price>
 </offer>
 <offer id="vt-ARHK4502PB" available="true">
 <price>548</price>
@@ -30239,10 +29948,10 @@
 <price>389</price>
 </offer>
 <offer id="vt-ARHC2512GG" available="true">
-<price>269</price>
+<price>239</price>
 </offer>
 <offer id="vt-ARHC2512BG" available="true">
-<price>259</price>
+<price>239</price>
 </offer>
 <offer id="vt-ARHC2534BG" available="true">
 <price>449</price>
@@ -30323,7 +30032,7 @@
 <price>4699</price>
 </offer>
 <offer id="101-009" available="true">
-<price>439</price>
+<price>379</price>
 </offer>
 <offer id="482018610" available="true">
 <price>509</price>
@@ -30482,7 +30191,7 @@
 <price>489</price>
 </offer>
 <offer id="482018221" available="true">
-<price>109</price>
+<price>119</price>
 </offer>
 <offer id="482019277" available="true">
 <price>48</price>
@@ -30599,7 +30308,7 @@
 <price>189</price>
 </offer>
 <offer id="101-014" available="true">
-<price>49</price>
+<price>45</price>
 </offer>
 <offer id="119022" available="true">
 <price>10</price>
@@ -30617,7 +30326,7 @@
 <price>199</price>
 </offer>
 <offer id="100-432" available="true">
-<price>99</price>
+<price>109</price>
 </offer>
 <offer id="IT-50301" available="true">
 <price>89</price>
@@ -30632,7 +30341,7 @@
 <price>25</price>
 </offer>
 <offer id="101-070" available="true">
-<price>89</price>
+<price>99</price>
 </offer>
 <offer id="471" available="true">
 <price>69</price>
@@ -30656,7 +30365,7 @@
 <price>10</price>
 </offer>
 <offer id="101-018" available="true">
-<price>29</price>
+<price>35</price>
 </offer>
 <offer id="100-088" available="true">
 <price>59</price>
@@ -31490,7 +31199,7 @@
 <price>299</price>
 </offer>
 <offer id="dk-0015" available="true">
-<price>179</price>
+<price>199</price>
 </offer>
 <offer id="dk-0019" available="true">
 <price>25</price>
@@ -31508,10 +31217,10 @@
 <price>699</price>
 </offer>
 <offer id="vt-AR3839" available="true">
-<price>889</price>
+<price>939</price>
 </offer>
 <offer id="vt-AR3835" available="true">
-<price>1069</price>
+<price>1029</price>
 </offer>
 <offer id="vt-AR3855" available="true">
 <price>969</price>
@@ -31550,10 +31259,10 @@
 <price>289</price>
 </offer>
 <offer id="vt-AR1305SFM" available="true">
-<price>209</price>
+<price>189</price>
 </offer>
 <offer id="vt-AR1307SFM" available="true">
-<price>199</price>
+<price>189</price>
 </offer>
 <offer id="vt-AR1313BBS" available="true">
 <price>269</price>
@@ -31598,13 +31307,13 @@
 <price>359</price>
 </offer>
 <offer id="vt-AR0913SS" available="true">
-<price>339</price>
+<price>289</price>
 </offer>
 <offer id="vt-AR0913WB" available="true">
 <price>279</price>
 </offer>
 <offer id="vt-AR3595B" available="true">
-<price>99</price>
+<price>119</price>
 </offer>
 <offer id="vt-AR3021GB" available="true">
 <price>135</price>
@@ -31613,10 +31322,10 @@
 <price>149</price>
 </offer>
 <offer id="vt-AR3020GB" available="true">
-<price>149</price>
+<price>159</price>
 </offer>
 <offer id="vt-AR3016GB" available="true">
-<price>179</price>
+<price>169</price>
 </offer>
 <offer id="vt-AR3019GB" available="true">
 <price>149</price>
@@ -31628,7 +31337,7 @@
 <price>3159</price>
 </offer>
 <offer id="vt-AR2106SB" available="true">
-<price>1639</price>
+<price>1739</price>
 </offer>
 <offer id="vt-AR2106SS" available="true">
 <price>2699</price>
@@ -31646,7 +31355,7 @@
 <price>299</price>
 </offer>
 <offer id="vt-AR0925B" available="true">
-<price>439</price>
+<price>429</price>
 </offer>
 <offer id="vt-AR2132SS" available="true">
 <price>219</price>
@@ -31715,10 +31424,10 @@
 <price>1309</price>
 </offer>
 <offer id="vt-AR0718S" available="true">
-<price>1059</price>
+<price>1019</price>
 </offer>
 <offer id="vt-AR0723S" available="true">
-<price>1069</price>
+<price>1059</price>
 </offer>
 <offer id="vt-AR0730S" available="true">
 <price>1149</price>
@@ -31760,13 +31469,13 @@
 <price>619</price>
 </offer>
 <offer id="vt-AR1928GMI" available="true">
-<price>759</price>
+<price>869</price>
 </offer>
 <offer id="vt-AR1926BML" available="true">
 <price>1559</price>
 </offer>
 <offer id="vt-AR1926GMG" available="true">
-<price>1239</price>
+<price>1169</price>
 </offer>
 <offer id="vt-AR1928GMG" available="true">
 <price>1269</price>
@@ -31781,7 +31490,7 @@
 <price>1549</price>
 </offer>
 <offer id="vt-AR3012GBM" available="true">
-<price>349</price>
+<price>339</price>
 </offer>
 <offer id="vt-AR3010GHM" available="true">
 <price>429</price>
@@ -31799,7 +31508,7 @@
 <price>589</price>
 </offer>
 <offer id="vt-AR3010GBB" available="true">
-<price>469</price>
+<price>539</price>
 </offer>
 <offer id="vt-AR2642GM" available="true">
 <price>239</price>
@@ -31808,7 +31517,7 @@
 <price>489</price>
 </offer>
 <offer id="vt-AR2627BGR" available="true">
-<price>569</price>
+<price>559</price>
 </offer>
 <offer id="vt-AR2645BWH" available="true">
 <price>494</price>
@@ -31826,7 +31535,7 @@
 <price>499</price>
 </offer>
 <offer id="vt-AR0864S" available="true">
-<price>529</price>
+<price>599</price>
 </offer>
 <offer id="vt-AR0747KS" available="true">
 <price>1314</price>
@@ -31874,16 +31583,16 @@
 <price>1119</price>
 </offer>
 <offer id="vt-AR3610P" available="true">
-<price>339</price>
+<price>319</price>
 </offer>
 <offer id="vt-AR3603P" available="true">
-<price>219</price>
+<price>229</price>
 </offer>
 <offer id="vt-AR3604P" available="true">
 <price>319</price>
 </offer>
 <offer id="vt-AR3559" available="true">
-<price>179</price>
+<price>169</price>
 </offer>
 <offer id="vt-AR3568" available="true">
 <price>169</price>
@@ -32000,7 +31709,7 @@
 <price>2019</price>
 </offer>
 <offer id="vt-AR0704LB" available="true">
-<price>249</price>
+<price>229</price>
 </offer>
 <offer id="vt-AR1924LS" available="true">
 <price>1659</price>
@@ -32057,10 +31766,10 @@
 <price>489</price>
 </offer>
 <offer id="vt-ARHC2507RG" available="true">
-<price>519</price>
+<price>509</price>
 </offer>
 <offer id="vt-ARHC2508RG" available="true">
-<price>809</price>
+<price>839</price>
 </offer>
 <offer id="vt-ARHE1140FM" available="true">
 <price>989</price>
@@ -32564,7 +32273,7 @@
 <price>349</price>
 </offer>
 <offer id="vt-557412-А" available="true">
-<price>219</price>
+<price>199</price>
 </offer>
 <offer id="vt-S506710-А" available="true">
 <price>421</price>
@@ -32579,7 +32288,7 @@
 <price>249</price>
 </offer>
 <offer id="vt-011617-А" available="true">
-<price>439</price>
+<price>419</price>
 </offer>
 <offer id="vt-011620-А" available="true">
 <price>519</price>
@@ -32627,7 +32336,7 @@
 <price>1409</price>
 </offer>
 <offer id="vt-454421-А" available="true">
-<price>299</price>
+<price>279</price>
 </offer>
 <offer id="vt-025 C" available="true">
 <price>299</price>
@@ -32639,13 +32348,13 @@
 <price>1429</price>
 </offer>
 <offer id="vt-KM-4328" available="true">
-<price>179</price>
+<price>199</price>
 </offer>
 <offer id="vt-KM-4330" available="true">
 <price>199</price>
 </offer>
 <offer id="vt-KM-5071" available="true">
-<price>239</price>
+<price>229</price>
 </offer>
 <offer id="vt-KM-7784" available="true">
 <price>309</price>
@@ -32720,7 +32429,7 @@
 <price>499</price>
 </offer>
 <offer id="vt-KM-7055" available="true">
-<price>699</price>
+<price>689</price>
 </offer>
 <offer id="vt-KM-7060" available="true">
 <price>419</price>
@@ -32852,7 +32561,7 @@
 <price>249</price>
 </offer>
 <offer id="vt-KM-0812" available="true">
-<price>269</price>
+<price>309</price>
 </offer>
 <offer id="vt-KM-0813" available="true">
 <price>339</price>
@@ -32903,7 +32612,7 @@
 <price>179</price>
 </offer>
 <offer id="vt-KM-5075" available="true">
-<price>209</price>
+<price>159</price>
 </offer>
 <offer id="vt-KM-5098" available="true">
 <price>349</price>
@@ -32915,10 +32624,10 @@
 <price>1019</price>
 </offer>
 <offer id="vt-KM-10088" available="true">
-<price>519</price>
+<price>509</price>
 </offer>
 <offer id="vt-KM-5073" available="true">
-<price>99</price>
+<price>79</price>
 </offer>
 <offer id="vt-KM-5080" available="true">
 <price>369</price>
@@ -32993,7 +32702,7 @@
 <price>269</price>
 </offer>
 <offer id="vt-KM-8837" available="true">
-<price>169</price>
+<price>159</price>
 </offer>
 <offer id="vt-KM-8836" available="true">
 <price>229</price>
@@ -33014,7 +32723,7 @@
 <price>739</price>
 </offer>
 <offer id="vt-KM-5238" available="true">
-<price>909</price>
+<price>859</price>
 </offer>
 <offer id="vt-KM-5034" available="true">
 <price>1129</price>
@@ -33023,7 +32732,7 @@
 <price>949</price>
 </offer>
 <offer id="vt-KM-5235" available="true">
-<price>889</price>
+<price>869</price>
 </offer>
 <offer id="vt-KM-5236" available="true">
 <price>839</price>
@@ -33032,7 +32741,7 @@
 <price>899</price>
 </offer>
 <offer id="vt-100902" available="true">
-<price>959</price>
+<price>909</price>
 </offer>
 <offer id="vt-KM-5226" available="true">
 <price>839</price>
@@ -33047,7 +32756,7 @@
 <price>179</price>
 </offer>
 <offer id="vt-KM-8855" available="true">
-<price>129</price>
+<price>139</price>
 </offer>
 <offer id="vt-KM-5023" available="true">
 <price>49</price>
@@ -33065,7 +32774,7 @@
 <price>219</price>
 </offer>
 <offer id="vt-KM-5053" available="true">
-<price>319</price>
+<price>309</price>
 </offer>
 <offer id="vt-KM-5024" available="true">
 <price>59</price>
@@ -33136,11 +32845,8 @@
 <offer id="vt-KM-2130A" available="true">
 <price>823</price>
 </offer>
-<offer id="vt-KM-2171" available="false">
-<price>748</price>
-</offer>
 <offer id="vt-KM-2170" available="true">
-<price>908</price>
+<price>1048</price>
 </offer>
 <offer id="vt-KM-2103" available="true">
 <price>652</price>
@@ -33191,13 +32897,13 @@
 <price>759</price>
 </offer>
 <offer id="vt-101303" available="true">
-<price>769</price>
+<price>879</price>
 </offer>
 <offer id="vt-101301" available="true">
 <price>779</price>
 </offer>
 <offer id="vt-101302" available="true">
-<price>909</price>
+<price>929</price>
 </offer>
 <offer id="vt-KM-6514" available="true">
 <price>2249</price>
@@ -33215,7 +32921,7 @@
 <price>179</price>
 </offer>
 <offer id="vt-KM-4312" available="true">
-<price>259</price>
+<price>229</price>
 </offer>
 <offer id="vt-KM-4313" available="true">
 <price>399</price>
@@ -33251,7 +32957,7 @@
 <price>229</price>
 </offer>
 <offer id="vt-KM-4320" available="true">
-<price>289</price>
+<price>279</price>
 </offer>
 <offer id="vt-KM-4379" available="true">
 <price>1049</price>
@@ -33290,7 +32996,7 @@
 <price>469</price>
 </offer>
 <offer id="vt-KM-5340" available="true">
-<price>159</price>
+<price>179</price>
 </offer>
 <offer id="vt-KM-5341" available="true">
 <price>189</price>
@@ -33308,10 +33014,10 @@
 <price>829</price>
 </offer>
 <offer id="vt-KM-5120" available="true">
-<price>409</price>
+<price>359</price>
 </offer>
 <offer id="vt-KM-5119" available="true">
-<price>359</price>
+<price>339</price>
 </offer>
 <offer id="vt-KM-5106" available="true">
 <price>99</price>
@@ -33326,7 +33032,7 @@
 <price>351</price>
 </offer>
 <offer id="vt-KM-5191" available="true">
-<price>319</price>
+<price>289</price>
 </offer>
 <offer id="vt-KM-5194" available="true">
 <price>249</price>
@@ -33398,13 +33104,13 @@
 <price>699</price>
 </offer>
 <offer id="vt-KM-7611" available="true">
-<price>639</price>
+<price>619</price>
 </offer>
 <offer id="vt-KM-7610" available="true">
 <price>1829</price>
 </offer>
 <offer id="vt-100209" available="true">
-<price>949</price>
+<price>929</price>
 </offer>
 <offer id="vt-100201" available="true">
 <price>599</price>
@@ -33413,7 +33119,7 @@
 <price>629</price>
 </offer>
 <offer id="vt-100205" available="true">
-<price>609</price>
+<price>599</price>
 </offer>
 <offer id="vt-100206" available="true">
 <price>989</price>
@@ -33428,10 +33134,10 @@
 <price>179</price>
 </offer>
 <offer id="vt-KM-4370" available="true">
-<price>129</price>
+<price>139</price>
 </offer>
 <offer id="vt-KM-4371" available="true">
-<price>159</price>
+<price>179</price>
 </offer>
 <offer id="vt-KM-4372" available="true">
 <price>319</price>
@@ -33455,7 +33161,7 @@
 <price>639</price>
 </offer>
 <offer id="vt-KM-0751" available="true">
-<price>2309</price>
+<price>2609</price>
 </offer>
 <offer id="vt-100402" available="true">
 <price>1869</price>
@@ -33467,7 +33173,7 @@
 <price>629</price>
 </offer>
 <offer id="vt-10111" available="true">
-<price>669</price>
+<price>659</price>
 </offer>
 <offer id="vt-KM-7212" available="true">
 <price>199</price>
@@ -33476,13 +33182,13 @@
 <price>369</price>
 </offer>
 <offer id="vt-KM-7211" available="true">
-<price>199</price>
+<price>189</price>
 </offer>
 <offer id="vt-KM-7210" available="true">
 <price>96</price>
 </offer>
 <offer id="vt-KM-5096" available="true">
-<price>189</price>
+<price>209</price>
 </offer>
 <offer id="vt-KM-5059" available="true">
 <price>109</price>
@@ -33500,7 +33206,7 @@
 <price>299</price>
 </offer>
 <offer id="vt-KM-6031" available="true">
-<price>1159</price>
+<price>989</price>
 </offer>
 <offer id="vt-KM-6023" available="true">
 <price>729</price>
@@ -33548,13 +33254,13 @@
 <price>299</price>
 </offer>
 <offer id="vt-100706" available="true">
-<price>189</price>
+<price>209</price>
 </offer>
 <offer id="vt-100707" available="true">
 <price>249</price>
 </offer>
 <offer id="vt-100705" available="true">
-<price>229</price>
+<price>249</price>
 </offer>
 <offer id="vt-KM-6035A" available="true">
 <price>679</price>
@@ -33563,10 +33269,10 @@
 <price>979</price>
 </offer>
 <offer id="vt-KM-6027A" available="true">
-<price>759</price>
+<price>739</price>
 </offer>
 <offer id="vt-100704" available="true">
-<price>259</price>
+<price>269</price>
 </offer>
 <offer id="vt-KM-6006M" available="true">
 <price>199</price>
@@ -33596,7 +33302,7 @@
 <price>409</price>
 </offer>
 <offer id="vt-KM-6304" available="true">
-<price>749</price>
+<price>799</price>
 </offer>
 <offer id="vt-KM-6300" available="true">
 <price>809</price>
@@ -33623,13 +33329,13 @@
 <price>869</price>
 </offer>
 <offer id="vt-KM-7760" available="true">
-<price>259</price>
+<price>249</price>
 </offer>
 <offer id="vt-KM-7758" available="true">
 <price>539</price>
 </offer>
 <offer id="vt-100802" available="true">
-<price>1709</price>
+<price>1629</price>
 </offer>
 <offer id="vt-KM-1100" available="true">
 <price>1369</price>
@@ -33641,10 +33347,10 @@
 <price>1399</price>
 </offer>
 <offer id="vt-KM-1107" available="true">
-<price>1349</price>
+<price>1329</price>
 </offer>
 <offer id="vt-KM-1126" available="true">
-<price>1339</price>
+<price>1419</price>
 </offer>
 <offer id="vt-KM-1131" available="true">
 <price>1619</price>
@@ -33680,7 +33386,7 @@
 <price>569</price>
 </offer>
 <offer id="vt-100523" available="true">
-<price>529</price>
+<price>519</price>
 </offer>
 <offer id="vt-KM-4482" available="true">
 <price>2309</price>
@@ -33752,10 +33458,10 @@
 <price>699</price>
 </offer>
 <offer id="vt-KM-5411" available="true">
-<price>719</price>
+<price>699</price>
 </offer>
 <offer id="vt-KM-4901" available="true">
-<price>789</price>
+<price>889</price>
 </offer>
 <offer id="vt-KM-5412" available="true">
 <price>599</price>
@@ -33866,7 +33572,7 @@
 <price>829</price>
 </offer>
 <offer id="vt-100513" available="true">
-<price>969</price>
+<price>959</price>
 </offer>
 <offer id="vt-100526" available="true">
 <price>669</price>
@@ -33959,7 +33665,7 @@
 <price>3989</price>
 </offer>
 <offer id="vt-KM-4437" available="true">
-<price>4799</price>
+<price>4769</price>
 </offer>
 <offer id="vt-100520" available="true">
 <price>5149</price>
@@ -34103,7 +33809,7 @@
 <price>1159</price>
 </offer>
 <offer id="vt-KM-4418" available="true">
-<price>1349</price>
+<price>1299</price>
 </offer>
 <offer id="vt-KM-4432" available="true">
 <price>2099</price>
@@ -34121,7 +33827,7 @@
 <price>2109</price>
 </offer>
 <offer id="vt-KM-4109" available="true">
-<price>799</price>
+<price>839</price>
 </offer>
 <offer id="vt-KM-4122" available="true">
 <price>819</price>
@@ -34136,7 +33842,7 @@
 <price>659</price>
 </offer>
 <offer id="vt-KM-4676" available="true">
-<price>849</price>
+<price>829</price>
 </offer>
 <offer id="vt-KM-4677" available="true">
 <price>839</price>
@@ -34169,7 +33875,7 @@
 <price>1439</price>
 </offer>
 <offer id="vt-KM-4410" available="true">
-<price>709</price>
+<price>739</price>
 </offer>
 <offer id="vt-KM-4113MR" available="true">
 <price>629</price>
@@ -34193,10 +33899,10 @@
 <price>739</price>
 </offer>
 <offer id="vt-KM-4287GR" available="true">
-<price>819</price>
+<price>799</price>
 </offer>
 <offer id="vt-KM-4289GR" available="true">
-<price>849</price>
+<price>889</price>
 </offer>
 <offer id="vt-KM-4290GR" available="true">
 <price>959</price>
@@ -34211,7 +33917,7 @@
 <price>859</price>
 </offer>
 <offer id="vt-KM-5387MR" available="true">
-<price>1409</price>
+<price>1059</price>
 </offer>
 <offer id="vt-KM-5389MR" available="true">
 <price>899</price>
@@ -34286,10 +33992,10 @@
 <price>1259</price>
 </offer>
 <offer id="vt-KM-5392MR" available="true">
-<price>1359</price>
+<price>1289</price>
 </offer>
 <offer id="vt-KM-5393MR" available="true">
-<price>1019</price>
+<price>1109</price>
 </offer>
 <offer id="vt-KM-5395MR" available="true">
 <price>1189</price>
@@ -34343,7 +34049,7 @@
 <price>1289</price>
 </offer>
 <offer id="vt-KM-1712" available="true">
-<price>1399</price>
+<price>1349</price>
 </offer>
 <offer id="vt-KM-1713" available="true">
 <price>2479</price>
@@ -34391,7 +34097,7 @@
 <price>549</price>
 </offer>
 <offer id="vt-KM-6803" available="true">
-<price>619</price>
+<price>649</price>
 </offer>
 <offer id="vt-KM-6802" available="true">
 <price>599</price>
@@ -34433,7 +34139,7 @@
 <price>3809</price>
 </offer>
 <offer id="vt-KM-6830" available="true">
-<price>3129</price>
+<price>3439</price>
 </offer>
 <offer id="vt-KM-6903" available="true">
 <price>3509</price>
@@ -34505,7 +34211,7 @@
 <price>549</price>
 </offer>
 <offer id="vt-KM-0777M" available="true">
-<price>669</price>
+<price>629</price>
 </offer>
 <offer id="vt-KM-0778M" available="true">
 <price>819</price>
@@ -34517,7 +34223,7 @@
 <price>439</price>
 </offer>
 <offer id="vt-KM-0780L" available="true">
-<price>529</price>
+<price>509</price>
 </offer>
 <offer id="vt-KM-0781L" available="true">
 <price>589</price>
@@ -34541,7 +34247,7 @@
 <price>589</price>
 </offer>
 <offer id="vt-100615M" available="true">
-<price>429</price>
+<price>419</price>
 </offer>
 <offer id="vt-100615L" available="true">
 <price>559</price>
@@ -34553,7 +34259,7 @@
 <price>449</price>
 </offer>
 <offer id="vt-KM-9004" available="true">
-<price>359</price>
+<price>399</price>
 </offer>
 <offer id="vt-KM-9008" available="true">
 <price>439</price>
@@ -34571,7 +34277,7 @@
 <price>429</price>
 </offer>
 <offer id="vt-KM-9006" available="true">
-<price>439</price>
+<price>479</price>
 </offer>
 <offer id="vt-KM-9005" available="true">
 <price>559</price>
@@ -34580,22 +34286,22 @@
 <price>409</price>
 </offer>
 <offer id="vt-KM-9002" available="true">
-<price>449</price>
+<price>509</price>
 </offer>
 <offer id="vt-KM-9001" available="true">
 <price>479</price>
 </offer>
 <offer id="vt-KM-9009" available="true">
-<price>489</price>
+<price>529</price>
 </offer>
 <offer id="vt-KM-9014" available="true">
-<price>629</price>
+<price>669</price>
 </offer>
 <offer id="vt-KM-9017" available="true">
 <price>339</price>
 </offer>
 <offer id="vt-KM-8842" available="true">
-<price>219</price>
+<price>209</price>
 </offer>
 <offer id="vt-KM-5063" available="true">
 <price>749</price>
@@ -34631,7 +34337,7 @@
 <price>719</price>
 </offer>
 <offer id="vt-KM-2034" available="true">
-<price>239</price>
+<price>229</price>
 </offer>
 <offer id="vt-KM-9020" available="true">
 <price>559</price>
@@ -34655,7 +34361,7 @@
 <price>579</price>
 </offer>
 <offer id="vt-KM-2158" available="true">
-<price>489</price>
+<price>469</price>
 </offer>
 <offer id="vt-KM-2159" available="true">
 <price>529</price>
@@ -34691,7 +34397,7 @@
 <price>929</price>
 </offer>
 <offer id="vt-KM-2049A" available="true">
-<price>699</price>
+<price>659</price>
 </offer>
 <offer id="vt-KM-2051" available="true">
 <price>859</price>
@@ -34727,7 +34433,7 @@
 <price>1109</price>
 </offer>
 <offer id="vt-101311" available="true">
-<price>469</price>
+<price>449</price>
 </offer>
 <offer id="vt-KM-2010WH" available="true">
 <price>909</price>
@@ -34775,7 +34481,7 @@
 <price>439</price>
 </offer>
 <offer id="vt-KM-2037" available="true">
-<price>399</price>
+<price>389</price>
 </offer>
 <offer id="vt-KM-2068" available="true">
 <price>609</price>
@@ -34793,7 +34499,7 @@
 <price>589</price>
 </offer>
 <offer id="vt-KM-0561 IND" available="true">
-<price>789</price>
+<price>739</price>
 </offer>
 <offer id="vt-KM-0565 IND" available="true">
 <price>859</price>
@@ -34823,13 +34529,13 @@
 <price>1039</price>
 </offer>
 <offer id="vt-101100" available="true">
-<price>469</price>
+<price>439</price>
 </offer>
 <offer id="vt-101101" available="true">
 <price>609</price>
 </offer>
 <offer id="vt-101102" available="true">
-<price>749</price>
+<price>739</price>
 </offer>
 <offer id="vt-101103" available="true">
 <price>1059</price>
@@ -34853,7 +34559,7 @@
 <price>299</price>
 </offer>
 <offer id="vt-KM-4361" available="true">
-<price>279</price>
+<price>269</price>
 </offer>
 <offer id="vt-KM-4364" available="true">
 <price>419</price>
@@ -34862,7 +34568,7 @@
 <price>379</price>
 </offer>
 <offer id="vt-KM-0772XL- 1000" available="true">
-<price>559</price>
+<price>539</price>
 </offer>
 <offer id="vt-KM-0772S- 350" available="true">
 <price>309</price>
@@ -34952,7 +34658,7 @@
 <price>889</price>
 </offer>
 <offer id="vt-KM-0694N" available="true">
-<price>949</price>
+<price>899</price>
 </offer>
 <offer id="vt-KM-0689" available="true">
 <price>979</price>
@@ -35084,7 +34790,7 @@
 <price>1239</price>
 </offer>
 <offer id="vt-100309" available="true">
-<price>1549</price>
+<price>1469</price>
 </offer>
 <offer id="vt-100307" available="true">
 <price>1179</price>
@@ -35135,7 +34841,7 @@
 <price>299</price>
 </offer>
 <offer id="vt-KM-9171" available="true">
-<price>399</price>
+<price>379</price>
 </offer>
 <offer id="vt-KM-9100" available="true">
 <price>289</price>
@@ -35207,7 +34913,7 @@
 <price>299</price>
 </offer>
 <offer id="vt-KM-9033" available="true">
-<price>639</price>
+<price>679</price>
 </offer>
 <offer id="vt-KM-9032" available="true">
 <price>719</price>
@@ -35219,7 +34925,7 @@
 <price>1279</price>
 </offer>
 <offer id="vt-KM-9018" available="true">
-<price>489</price>
+<price>419</price>
 </offer>
 <offer id="vt-KM-4384" available="true">
 <price>609</price>
@@ -35234,7 +34940,7 @@
 <price>559</price>
 </offer>
 <offer id="vt-KM-9057" available="true">
-<price>1049</price>
+<price>939</price>
 </offer>
 <offer id="vt-KM-9055" available="true">
 <price>1019</price>
@@ -35288,13 +34994,13 @@
 <price>379</price>
 </offer>
 <offer id="vt-KM-5333" available="true">
-<price>329</price>
+<price>319</price>
 </offer>
 <offer id="vt-KM-5242" available="true">
 <price>829</price>
 </offer>
 <offer id="vt-KM-5334" available="true">
-<price>449</price>
+<price>439</price>
 </offer>
 <offer id="vt-KM-5237R" available="true">
 <price>1189</price>
@@ -35315,10 +35021,10 @@
 <price>253</price>
 </offer>
 <offer id="vt-KM-5335" available="true">
-<price>339</price>
+<price>329</price>
 </offer>
 <offer id="vt-KM-4355" available="true">
-<price>889</price>
+<price>879</price>
 </offer>
 <offer id="vt-KM-4356" available="true">
 <price>1289</price>
@@ -35360,10 +35066,10 @@
 <price>4619</price>
 </offer>
 <offer id="vt-KM0918" available="true">
-<price>549</price>
+<price>409</price>
 </offer>
 <offer id="vt-0435D BS" available="true">
-<price>1069</price>
+<price>849</price>
 </offer>
 <offer id="vt-0429E BS" available="true">
 <price>1299</price>
@@ -35390,7 +35096,7 @@
 <price>519</price>
 </offer>
 <offer id="vt-50259" available="true">
-<price>999</price>
+<price>969</price>
 </offer>
 <offer id="vt-50258" available="true">
 <price>1089</price>
@@ -35399,10 +35105,10 @@
 <price>849</price>
 </offer>
 <offer id="vt-50547" available="true">
-<price>849</price>
+<price>829</price>
 </offer>
 <offer id="vt-50545" available="true">
-<price>849</price>
+<price>819</price>
 </offer>
 <offer id="vt-29-298-049" available="true">
 <price>409</price>
@@ -35423,7 +35129,7 @@
 <price>352</price>
 </offer>
 <offer id="vt-29-256-001" available="true">
-<price>909</price>
+<price>879</price>
 </offer>
 <offer id="vt-50195" available="true">
 <price>709</price>
@@ -35432,7 +35138,7 @@
 <price>1179</price>
 </offer>
 <offer id="vt-29-199-002" available="true">
-<price>429</price>
+<price>419</price>
 </offer>
 <offer id="vt-29-199-001" available="true">
 <price>469</price>
@@ -35444,7 +35150,7 @@
 <price>399</price>
 </offer>
 <offer id="vt-29-305-093" available="true">
-<price>729</price>
+<price>799</price>
 </offer>
 <offer id="vt-29-305-035" available="true">
 <price>349</price>
@@ -35471,7 +35177,7 @@
 <price>299</price>
 </offer>
 <offer id="vt-50202" available="true">
-<price>909</price>
+<price>899</price>
 </offer>
 <offer id="vt-29-282-004" available="true">
 <price>729</price>
@@ -35483,13 +35189,13 @@
 <price>659</price>
 </offer>
 <offer id="vt-29-282-008" available="true">
-<price>299</price>
+<price>339</price>
 </offer>
 <offer id="vt-29-260-001" available="true">
 <price>349</price>
 </offer>
 <offer id="vt-29-282-003" available="true">
-<price>379</price>
+<price>359</price>
 </offer>
 <offer id="vt-29-305-079" available="true">
 <price>419</price>
@@ -35504,7 +35210,7 @@
 <price>639</price>
 </offer>
 <offer id="vt-29-282-001" available="true">
-<price>689</price>
+<price>679</price>
 </offer>
 <offer id="vt-50218" available="true">
 <price>549</price>
@@ -35513,7 +35219,7 @@
 <price>229</price>
 </offer>
 <offer id="vt-29-298-007" available="true">
-<price>179</price>
+<price>159</price>
 </offer>
 <offer id="vt-50521" available="true">
 <price>239</price>
@@ -35549,7 +35255,7 @@
 <price>259</price>
 </offer>
 <offer id="vt-29-44-170" available="true">
-<price>299</price>
+<price>289</price>
 </offer>
 <offer id="vt-29-301-002" available="true">
 <price>329</price>
@@ -35612,7 +35318,7 @@
 <price>239</price>
 </offer>
 <offer id="vt-29-305-075" available="true">
-<price>269</price>
+<price>289</price>
 </offer>
 <offer id="vt-50698" available="true">
 <price>449</price>
@@ -35642,7 +35348,7 @@
 <price>709</price>
 </offer>
 <offer id="vt-29-305-007" available="true">
-<price>499</price>
+<price>489</price>
 </offer>
 <offer id="vt-29-305-167" available="true">
 <price>386</price>
@@ -35666,13 +35372,13 @@
 <price>1139</price>
 </offer>
 <offer id="vt-29-305-202" available="true">
-<price>489</price>
+<price>459</price>
 </offer>
 <offer id="vt-29-305-166" available="true">
-<price>319</price>
+<price>309</price>
 </offer>
 <offer id="vt-29-305-209" available="true">
-<price>469</price>
+<price>439</price>
 </offer>
 <offer id="vt-29-305-054" available="true">
 <price>249</price>
@@ -35684,16 +35390,16 @@
 <price>549</price>
 </offer>
 <offer id="vt-29-305-049" available="true">
-<price>519</price>
+<price>479</price>
 </offer>
 <offer id="vt-29-305-206" available="true">
 <price>505</price>
 </offer>
 <offer id="vt-29-305-203" available="true">
-<price>639</price>
+<price>629</price>
 </offer>
 <offer id="vt-29-305-051" available="true">
-<price>389</price>
+<price>379</price>
 </offer>
 <offer id="vt-29-305-207" available="true">
 <price>479</price>
@@ -35723,7 +35429,7 @@
 <price>489</price>
 </offer>
 <offer id="vt-29-301-018" available="true">
-<price>319</price>
+<price>289</price>
 </offer>
 <offer id="vt-50207" available="true">
 <price>689</price>
@@ -35753,7 +35459,7 @@
 <price>449</price>
 </offer>
 <offer id="vt-29-298-037" available="true">
-<price>299</price>
+<price>259</price>
 </offer>
 <offer id="vt-29-298-032" available="true">
 <price>362</price>
@@ -35762,7 +35468,7 @@
 <price>359</price>
 </offer>
 <offer id="vt-88404" available="true">
-<price>139</price>
+<price>129</price>
 </offer>
 <offer id="vt-OMS 2070-26-8,2л" available="true">
 <price>4229</price>
@@ -35789,13 +35495,13 @@
 <price>1299</price>
 </offer>
 <offer id="vt-25-45-160" available="true">
-<price>2169</price>
+<price>2139</price>
 </offer>
 <offer id="vt-25-45-249" available="true">
 <price>1199</price>
 </offer>
 <offer id="vt-25-45-250" available="true">
-<price>1759</price>
+<price>1649</price>
 </offer>
 <offer id="vt-25-45-251" available="true">
 <price>2229</price>
@@ -35810,7 +35516,7 @@
 <price>1959</price>
 </offer>
 <offer id="vt-Gold OMS 3141-20-2,5л" available="true">
-<price>2349</price>
+<price>1959</price>
 </offer>
 <offer id="vt-OMS 3141-24-4,5л-Bro" available="true">
 <price>3569</price>
@@ -35861,7 +35567,7 @@
 <price>789</price>
 </offer>
 <offer id="vt-26-238-094" available="true">
-<price>909</price>
+<price>809</price>
 </offer>
 <offer id="vt-26-238-103" available="true">
 <price>959</price>
@@ -35870,10 +35576,10 @@
 <price>1089</price>
 </offer>
 <offer id="vt-26-238-095" available="true">
-<price>949</price>
+<price>909</price>
 </offer>
 <offer id="vt-26-238-117" available="true">
-<price>1359</price>
+<price>1569</price>
 </offer>
 <offer id="vt-26-238-118" available="true">
 <price>1429</price>
@@ -35882,7 +35588,7 @@
 <price>1602</price>
 </offer>
 <offer id="vt-26-238-120" available="true">
-<price>1649</price>
+<price>1629</price>
 </offer>
 <offer id="vt-26-247-029" available="true">
 <price>1589</price>
@@ -35933,7 +35639,7 @@
 <price>1089</price>
 </offer>
 <offer id="vt-26-238-075" available="true">
-<price>779</price>
+<price>749</price>
 </offer>
 <offer id="vt-OMS 2009-16-1,7л" available="true">
 <price>1209</price>
@@ -35960,7 +35666,7 @@
 <price>1609</price>
 </offer>
 <offer id="vt-OMS Kinox-16-1,8л" available="true">
-<price>909</price>
+<price>859</price>
 </offer>
 <offer id="vt-50182" available="true">
 <price>2419</price>
@@ -35987,7 +35693,7 @@
 <price>559</price>
 </offer>
 <offer id="vt-26-238-098" available="true">
-<price>549</price>
+<price>539</price>
 </offer>
 <offer id="vt-26-238-068" available="true">
 <price>879</price>
@@ -36011,7 +35717,7 @@
 <price>1649</price>
 </offer>
 <offer id="vt-50155" available="true">
-<price>1299</price>
+<price>1219</price>
 </offer>
 <offer id="vt-50157" available="true">
 <price>1529</price>
@@ -36020,7 +35726,7 @@
 <price>1699</price>
 </offer>
 <offer id="vt-OMS 3023 IND-Gold" available="true">
-<price>11699</price>
+<price>10879</price>
 </offer>
 <offer id="vt-OMS 3024-IND-Ivory" available="true">
 <price>15049</price>
@@ -36029,7 +35735,7 @@
 <price>11359</price>
 </offer>
 <offer id="vt-26-238-043" available="true">
-<price>5139</price>
+<price>5429</price>
 </offer>
 <offer id="vt-26-238-071" available="true">
 <price>3469</price>
@@ -36071,7 +35777,7 @@
 <price>1499</price>
 </offer>
 <offer id="vt-25-45-094" available="true">
-<price>859</price>
+<price>849</price>
 </offer>
 <offer id="vt-50454" available="true">
 <price>2199</price>
@@ -36092,7 +35798,7 @@
 <price>1479</price>
 </offer>
 <offer id="vt-88-222-115" available="true">
-<price>1459</price>
+<price>1449</price>
 </offer>
 <offer id="vt-88-222-116" available="true">
 <price>1809</price>
@@ -36733,7 +36439,7 @@
 <offer id="lp-LP20524" available="true">
 <price>10999</price>
 </offer>
-<offer id="xt-1485033595" available="true">
+<offer id="xt-1485033595" available="false">
 <price>1309</price>
 </offer>
 <offer id="xt-1485033596" available="true">
@@ -36817,6 +36523,9 @@
 <offer id="xt-1485033715" available="true">
 <price>11559</price>
 </offer>
+<offer id="xt-1485033780" available="true">
+<price>3859</price>
+</offer>
 <offer id="xt-1485033781" available="true">
 <price>10199</price>
 </offer>
@@ -36826,7 +36535,7 @@
 <offer id="xt-1485033792" available="true">
 <price>2509</price>
 </offer>
-<offer id="xt-1485033793" available="true">
+<offer id="xt-1485033793" available="false">
 <price>2889</price>
 </offer>
 <offer id="xt-1485033795" available="true">
@@ -37345,7 +37054,7 @@
 <offer id="lp-LP23695" available="true">
 <price>4779</price>
 </offer>
-<offer id="xt-1485033797" available="true">
+<offer id="xt-1485033797" available="false">
 <price>2889</price>
 </offer>
 <offer id="xt-1485033799" available="true">
@@ -37498,8 +37207,14 @@
 <offer id="xt-1485034657" available="true">
 <price>709</price>
 </offer>
+<offer id="xt-1485034658" available="true">
+<price>949</price>
+</offer>
 <offer id="xt-1485034664" available="true">
 <price>949</price>
+</offer>
+<offer id="xt-1485034665" available="true">
+<price>819</price>
 </offer>
 <offer id="xt-1494743103" available="true">
 <price>709</price>
@@ -37514,6 +37229,9 @@
 <price>1049</price>
 </offer>
 <offer id="xt-1494743108" available="true">
+<price>709</price>
+</offer>
+<offer id="xt-1494743109" available="true">
 <price>709</price>
 </offer>
 <offer id="xt-1494743110" available="true">
@@ -37975,9 +37693,6 @@
 <offer id="lg-1000L100MWW" available="true">
 <price>859</price>
 </offer>
-<offer id="lg-12MBBL" available="false">
-<price>1049</price>
-</offer>
 <offer id="lg-12MWML" available="true">
 <price>1049</price>
 </offer>
@@ -38140,7 +37855,7 @@
 <offer id="lg-500L50MGBL" available="true">
 <price>479</price>
 </offer>
-<offer id="lg-500L50MWBL" available="true">
+<offer id="lg-500L50MWBL" available="false">
 <price>479</price>
 </offer>
 <offer id="lg-50L5MWML" available="true">
@@ -38482,6 +38197,9 @@
 <offer id="lg-USB100L10MWW" available="true">
 <price>189</price>
 </offer>
+<offer id="lg-USB200L20MGML" available="true">
+<price>309</price>
+</offer>
 <offer id="lg-USB200L20MGW" available="true">
 <price>309</price>
 </offer>
@@ -38662,7 +38380,7 @@
 <offer id="lg-8066770909" available="true">
 <price>339</price>
 </offer>
-<offer id="lg-CR-4-10" available="true">
+<offer id="lg-CR-4-10" available="false">
 <price>2249</price>
 </offer>
 <offer id="lg-CR-4-12" available="true">
@@ -38824,7 +38542,7 @@
 <offer id="lp-LP3862" available="true">
 <price>919</price>
 </offer>
-<offer id="lp-LP3864" available="true">
+<offer id="lp-LP3864" available="false">
 <price>1019</price>
 </offer>
 <offer id="lp-LP4133" available="true">
@@ -38842,7 +38560,7 @@
 <offer id="lp-LP4161" available="true">
 <price>2069</price>
 </offer>
-<offer id="lp-LP5438" available="true">
+<offer id="lp-LP5438" available="false">
 <price>3179</price>
 </offer>
 <offer id="lp-LP6558" available="true">
@@ -39065,7 +38783,7 @@
 <price>259</price>
 </offer>
 <offer id="vt-AR2305G" available="true">
-<price>379</price>
+<price>309</price>
 </offer>
 <offer id="vt-AR1939AC" available="true">
 <price>1369</price>
@@ -39107,7 +38825,7 @@
 <price>1468</price>
 </offer>
 <offer id="vt-AR1916MG" available="true">
-<price>379</price>
+<price>419</price>
 </offer>
 <offer id="vt-AR1914MS" available="true">
 <price>279</price>
@@ -39146,7 +38864,7 @@
 <price>1205</price>
 </offer>
 <offer id="vt-AR1958KS" available="true">
-<price>1109</price>
+<price>1099</price>
 </offer>
 <offer id="vt-AR1250BSQ" available="true">
 <price>169</price>
@@ -39620,7 +39338,7 @@
 <price>849</price>
 </offer>
 <offer id="vt-90-500Black" available="true">
-<price>849</price>
+<price>789</price>
 </offer>
 <offer id="vt-80-750Black" available="true">
 <price>1239</price>
@@ -39689,7 +39407,7 @@
 <price>369</price>
 </offer>
 <offer id="vt-43674G" available="true">
-<price>349</price>
+<price>319</price>
 </offer>
 <offer id="vt-44705" available="true">
 <price>659</price>
@@ -39722,7 +39440,7 @@
 <price>169</price>
 </offer>
 <offer id="vt-520185" available="true">
-<price>449</price>
+<price>439</price>
 </offer>
 <offer id="vt-5233001" available="true">
 <price>639</price>
@@ -39803,7 +39521,7 @@
 <price>239</price>
 </offer>
 <offer id="vt-29-305-266" available="true">
-<price>239</price>
+<price>259</price>
 </offer>
 <offer id="vt-29-305-253" available="true">
 <price>169</price>
@@ -39818,10 +39536,10 @@
 <price>6629</price>
 </offer>
 <offer id="vt-26-242-047" available="true">
-<price>1279</price>
+<price>1039</price>
 </offer>
 <offer id="vt-50055" available="true">
-<price>2839</price>
+<price>3049</price>
 </offer>
 <offer id="vt-50456" available="true">
 <price>2139</price>
@@ -39836,7 +39554,7 @@
 <price>1929</price>
 </offer>
 <offer id="vt-50399" available="true">
-<price>1419</price>
+<price>1409</price>
 </offer>
 <offer id="vt-50092" available="true">
 <price>5299</price>
@@ -39857,7 +39575,7 @@
 <price>429</price>
 </offer>
 <offer id="vt-KM-10042" available="true">
-<price>549</price>
+<price>569</price>
 </offer>
 <offer id="vt-KM-10043" available="true">
 <price>609</price>
@@ -39875,7 +39593,7 @@
 <price>1197</price>
 </offer>
 <offer id="vt-KM-5118" available="true">
-<price>299</price>
+<price>329</price>
 </offer>
 <offer id="vt-KM-10053" available="true">
 <price>789</price>
@@ -39935,10 +39653,10 @@
 <price>4759</price>
 </offer>
 <offer id="vt-KM-6815" available="true">
-<price>2139</price>
+<price>2089</price>
 </offer>
 <offer id="vt-KM-6816" available="true">
-<price>2789</price>
+<price>2779</price>
 </offer>
 <offer id="vt-KM-2153" available="true">
 <price>819</price>
@@ -39953,7 +39671,7 @@
 <price>689</price>
 </offer>
 <offer id="vt-KM-0693BL" available="true">
-<price>949</price>
+<price>839</price>
 </offer>
 <offer id="vt-KM-0696BL" available="true">
 <price>1949</price>
@@ -40319,19 +40037,19 @@
 <price>12569</price>
 </offer>
 <offer id="amt-217879" available="true">
-<price>12959</price>
+<price>12939</price>
 </offer>
 <offer id="amt-192937" available="true">
 <price>99</price>
 </offer>
 <offer id="amt-241893" available="true">
-<price>13589</price>
+<price>13569</price>
 </offer>
 <offer id="amt-260533" available="true">
-<price>12469</price>
+<price>12459</price>
 </offer>
 <offer id="amt-260531" available="true">
-<price>11499</price>
+<price>11479</price>
 </offer>
 <offer id="amt-195155" available="true">
 <price>1109</price>
@@ -40352,46 +40070,46 @@
 <price>4869</price>
 </offer>
 <offer id="amt-222925" available="true">
-<price>87639</price>
+<price>87539</price>
 </offer>
 <offer id="amt-120584" available="true">
-<price>10379</price>
+<price>10359</price>
 </offer>
 <offer id="amt-120585" available="true">
-<price>11499</price>
+<price>11479</price>
 </offer>
 <offer id="amt-227356" available="true">
-<price>262899</price>
+<price>262619</price>
 </offer>
 <offer id="amt-239946" available="true">
-<price>340799</price>
+<price>340429</price>
 </offer>
 <offer id="amt-241684" available="true">
-<price>481989</price>
+<price>481459</price>
 </offer>
 <offer id="amt-220094" available="true">
-<price>340799</price>
+<price>340429</price>
 </offer>
 <offer id="amt-218717" available="true">
-<price>370009</price>
+<price>369609</price>
 </offer>
 <offer id="amt-241947" available="true">
-<price>452779</price>
+<price>452279</price>
 </offer>
 <offer id="amt-253487" available="true">
-<price>535539</price>
+<price>534949</price>
 </offer>
 <offer id="amt-245912" available="true">
-<price>593959</price>
+<price>593309</price>
 </offer>
 <offer id="amt-241945" available="true">
-<price>613439</price>
+<price>612759</price>
 </offer>
 <offer id="amt-223658" available="true">
-<price>384619</price>
+<price>384189</price>
 </offer>
 <offer id="amt-218128" available="true">
-<price>506329</price>
+<price>505769</price>
 </offer>
 <offer id="amt-247944" available="true">
 <price>1589</price>
@@ -40506,9 +40224,6 @@
 </offer>
 <offer id="amt-119303" available="true">
 <price>4279</price>
-</offer>
-<offer id="amt-235675" available="false">
-<price>909</price>
 </offer>
 <offer id="amt-235676" available="true">
 <price>1509</price>
@@ -41168,7 +40883,7 @@
 <price>17279</price>
 </offer>
 <offer id="amt-124093" available="true">
-<price>16559</price>
+<price>16539</price>
 </offer>
 <offer id="amt-240506" available="true">
 <price>11509</price>
@@ -41252,7 +40967,7 @@
 <price>16959</price>
 </offer>
 <offer id="amt-217883" available="true">
-<price>19329</price>
+<price>19309</price>
 </offer>
 <offer id="amt-40683" available="true">
 <price>839</price>
@@ -41267,10 +40982,10 @@
 <price>1959</price>
 </offer>
 <offer id="amt-54728" available="true">
-<price>23419</price>
+<price>23399</price>
 </offer>
 <offer id="amt-192656" available="true">
-<price>29659</price>
+<price>29619</price>
 </offer>
 <offer id="amt-177077" available="true">
 <price>13859</price>
@@ -41291,28 +41006,28 @@
 <price>2609</price>
 </offer>
 <offer id="amt-116067" available="true">
-<price>14559</price>
+<price>14549</price>
 </offer>
 <offer id="amt-54944" available="true">
-<price>33699</price>
+<price>33659</price>
 </offer>
 <offer id="amt-123075" available="true">
-<price>29899</price>
+<price>29869</price>
 </offer>
 <offer id="amt-123076" available="true">
-<price>36569</price>
+<price>36529</price>
 </offer>
 <offer id="amt-54730" available="true">
-<price>21179</price>
+<price>21159</price>
 </offer>
 <offer id="amt-123077" available="true">
-<price>38319</price>
+<price>38279</price>
 </offer>
 <offer id="amt-128099" available="true">
-<price>26389</price>
+<price>26359</price>
 </offer>
 <offer id="amt-123074" available="true">
-<price>28149</price>
+<price>28109</price>
 </offer>
 <offer id="amt-235351" available="true">
 <price>11779</price>
@@ -41325,6 +41040,9 @@
 </offer>
 <offer id="amt-243917" available="true">
 <price>2829</price>
+</offer>
+<offer id="amt-257030" available="true">
+<price>19399</price>
 </offer>
 <offer id="amt-80659" available="true">
 <price>2269</price>
@@ -42118,7 +41836,7 @@
 <offer id="lg-PH770GGOLD" available="true">
 <price>3039</price>
 </offer>
-<offer id="lg-PH770P" available="true">
+<offer id="lg-PH770P" available="false">
 <price>3039</price>
 </offer>
 <offer id="lg-PH770V" available="true">
@@ -42550,7 +42268,7 @@
 <offer id="lg-HP-5-5" available="true">
 <price>1849</price>
 </offer>
-<offer id="lg-HP-5-50" available="true">
+<offer id="lg-HP-5-50" available="false">
 <price>759</price>
 </offer>
 <offer id="lg-HP-5-9MF" available="true">
@@ -43606,9 +43324,6 @@
 <offer id="lg-HP-19-280" available="true">
 <price>809</price>
 </offer>
-<offer id="lg-HP-19-281" available="false">
-<price>809</price>
-</offer>
 <offer id="lg-HP-19-282" available="true">
 <price>809</price>
 </offer>
@@ -43875,9 +43590,6 @@
 </offer>
 <offer id="lg-HP553" available="true">
 <price>1279</price>
-</offer>
-<offer id="lg-HP554" available="false">
-<price>1579</price>
 </offer>
 <offer id="lg-HP555" available="true">
 <price>979</price>
@@ -44386,7 +44098,7 @@
 <offer id="lg-HP-19-70" available="true">
 <price>1009</price>
 </offer>
-<offer id="lg-HP-20-1" available="true">
+<offer id="lg-HP-20-1" available="false">
 <price>2039</price>
 </offer>
 <offer id="lg-HP-20-11" available="true">
@@ -45076,9 +44788,6 @@
 <offer id="lg-SBW-32PVS" available="true">
 <price>9249</price>
 </offer>
-<offer id="lg-SG-32-2" available="false">
-<price>299</price>
-</offer>
 <offer id="lg-SPW-16" available="true">
 <price>3309</price>
 </offer>
@@ -45376,9 +45085,6 @@
 <offer id="lg-507-66-60" available="true">
 <price>279</price>
 </offer>
-<offer id="lg-510-24-H-600G" available="false">
-<price>99</price>
-</offer>
 <offer id="lg-510-24-H-600M" available="true">
 <price>99</price>
 </offer>
@@ -45418,7 +45124,7 @@
 <offer id="lg-544-3-60BE" available="true">
 <price>279</price>
 </offer>
-<offer id="lg-544-3-60G" available="true">
+<offer id="lg-544-3-60G" available="false">
 <price>279</price>
 </offer>
 <offer id="lg-544-3-60M" available="true">
@@ -46306,9 +46012,6 @@
 <offer id="lg-FM-CS-49GR" available="true">
 <price>319</price>
 </offer>
-<offer id="lg-FM-CS-49R" available="false">
-<price>319</price>
-</offer>
 <offer id="lg-FM-CS-51GR" available="true">
 <price>319</price>
 </offer>
@@ -46987,7 +46690,7 @@
 <offer id="lg-RX-N240278MD" available="true">
 <price>219</price>
 </offer>
-<offer id="lg-RX-N240278YB" available="true">
+<offer id="lg-RX-N240278YB" available="false">
 <price>219</price>
 </offer>
 <offer id="lg-RX-N240278YBOSS" available="true">
@@ -50211,9 +49914,6 @@
 </offer>
 <offer id="lg-SOK-3-6" available="true">
 <price>5219</price>
-</offer>
-<offer id="lg-35*35" available="false">
-<price>509</price>
 </offer>
 <offer id="lg-H039" available="true">
 <price>859</price>
@@ -54159,6 +53859,9 @@
 </offer>
 <offer id="ks-KS80TW" available="true">
 <price>19259</price>
+</offer>
+<offer id="ks-KS12-1EATSR" available="true">
+<price>100049</price>
 </offer>
 <offer id="ks-KS15-1E1/3ATSR" available="true">
 <price>187899</price>
@@ -80608,9 +80311,6 @@
 <offer id="imx-49670" available="true">
 <price>569</price>
 </offer>
-<offer id="imx-50082" available="false">
-<price>1059</price>
-</offer>
 <offer id="imx-50085" available="true">
 <price>1029</price>
 </offer>
@@ -80967,9 +80667,6 @@
 </offer>
 <offer id="imx-54235" available="true">
 <price>1089</price>
-</offer>
-<offer id="imx-54268" available="false">
-<price>2019</price>
 </offer>
 <offer id="imx-54269" available="true">
 <price>2429</price>
@@ -81379,9 +81076,6 @@
 <offer id="imx-53695" available="true">
 <price>379</price>
 </offer>
-<offer id="imx-53696" available="false">
-<price>609</price>
-</offer>
 <offer id="imx-54009" available="true">
 <price>899</price>
 </offer>
@@ -81613,9 +81307,6 @@
 <offer id="imx-50248" available="true">
 <price>329</price>
 </offer>
-<offer id="imx-50317" available="false">
-<price>119</price>
-</offer>
 <offer id="imx-51104" available="true">
 <price>149</price>
 </offer>
@@ -81651,9 +81342,6 @@
 </offer>
 <offer id="imx-53061" available="true">
 <price>309</price>
-</offer>
-<offer id="imx-53247" available="false">
-<price>179</price>
 </offer>
 <offer id="imx-53261" available="true">
 <price>699</price>
@@ -81913,9 +81601,6 @@
 <offer id="imx-51999" available="true">
 <price>879</price>
 </offer>
-<offer id="imx-52000" available="false">
-<price>879</price>
-</offer>
 <offer id="imx-52734" available="true">
 <price>919</price>
 </offer>
@@ -82005,9 +81690,6 @@
 </offer>
 <offer id="imx-53599" available="true">
 <price>2479</price>
-</offer>
-<offer id="imx-53882" available="false">
-<price>1989</price>
 </offer>
 <offer id="imx-53883" available="true">
 <price>2489</price>
@@ -82718,19 +82400,19 @@
 <price>729</price>
 </offer>
 <offer id="amt-233904" available="true">
-<price>38029</price>
+<price>37989</price>
 </offer>
 <offer id="amt-233905" available="true">
-<price>38559</price>
+<price>38519</price>
 </offer>
 <offer id="amt-208214" available="true">
-<price>12659</price>
+<price>12649</price>
 </offer>
 <offer id="amt-80475" available="true">
-<price>6819</price>
+<price>6809</price>
 </offer>
 <offer id="amt-237149" available="true">
-<price>6339</price>
+<price>6329</price>
 </offer>
 <offer id="amt-243633" available="true">
 <price>2489</price>
@@ -83539,15 +83221,6 @@
 <offer id="PLX-НФ-00000523" available="true">
 <price>149</price>
 </offer>
-<offer id="PLX-НФ-00000524" available="false">
-<price>379</price>
-</offer>
-<offer id="PLX-НФ-00000525" available="false">
-<price>169</price>
-</offer>
-<offer id="PLX-НФ-00000526" available="false">
-<price>189</price>
-</offer>
 <offer id="PLX-НФ-00000478" available="true">
 <price>35</price>
 </offer>
@@ -84181,12 +83854,6 @@
 <offer id="PLX-НФ-00003163" available="true">
 <price>339</price>
 </offer>
-<offer id="PLX-НФ-00003164" available="false">
-<price>629</price>
-</offer>
-<offer id="PLX-НФ-00003165" available="false">
-<price>729</price>
-</offer>
 <offer id="PLX-НФ-00002755" available="true">
 <price>259</price>
 </offer>
@@ -84524,13 +84191,13 @@
 <price>1199</price>
 </offer>
 <offer id="amt-201162" available="true">
-<price>14899</price>
+<price>14889</price>
 </offer>
 <offer id="amt-244787" available="true">
 <price>4529</price>
 </offer>
 <offer id="amt-237847" available="true">
-<price>67089</price>
+<price>67019</price>
 </offer>
 <offer id="amt-248237" available="true">
 <price>5359</price>
@@ -84539,13 +84206,13 @@
 <price>16049</price>
 </offer>
 <offer id="amt-233906" available="true">
-<price>42559</price>
+<price>42509</price>
 </offer>
 <offer id="amt-54727" available="true">
-<price>18309</price>
+<price>18289</price>
 </offer>
 <offer id="amt-260529" available="true">
-<price>38659</price>
+<price>38619</price>
 </offer>
 <offer id="xt-1485033601" available="true">
 <price>949</price>
@@ -84573,6 +84240,9 @@
 </offer>
 <offer id="ks-KS22-3BE" available="true">
 <price>629159</price>
+</offer>
+<offer id="ks-KS2500iS" available="true">
+<price>27869</price>
 </offer>
 <offer id="ks-KS2500iSH" available="true">
 <price>33449</price>
@@ -84646,17 +84316,17 @@
 <offer id="lp-LP44035" available="true">
 <price>9159</price>
 </offer>
-<offer id="lp-LP5467" available="true">
+<offer id="lp-LP5467" available="false">
 <price>379</price>
-</offer>
-<offer id="ks-KS3000E" available="false">
-<price>26539</price>
 </offer>
 <offer id="imx-54362" available="true">
 <price>409</price>
 </offer>
 <offer id="imx-54363" available="true">
 <price>459</price>
+</offer>
+<offer id="ks-KS10000EATS" available="true">
+<price>64949</price>
 </offer>
 <offer id="ks-KS9500iESATSR" available="true">
 <price>133749</price>
@@ -84703,6 +84373,12 @@
 <offer id="lg-SK-06035" available="true">
 <price>2529</price>
 </offer>
+<offer id="lp-LP4160" available="true">
+<price>1039</price>
+</offer>
+<offer id="lp-LP20691" available="true">
+<price>549</price>
+</offer>
 <offer id="imx-53235" available="true">
 <price>349</price>
 </offer>
@@ -84714,6 +84390,207 @@
 </offer>
 <offer id="lg-SK-09057" available="true">
 <price>2159</price>
+</offer>
+<offer id="lg-SK-09060" available="true">
+<price>2159</price>
+</offer>
+<offer id="lg-SK-214" available="true">
+<price>639</price>
+</offer>
+<offer id="lg-SK-2202" available="true">
+<price>499</price>
+</offer>
+<offer id="lg-SK-446" available="true">
+<price>6709</price>
+</offer>
+<offer id="lg-SK-7025A" available="true">
+<price>1589</price>
+</offer>
+<offer id="lg-SK-7040" available="true">
+<price>7779</price>
+</offer>
+<offer id="lg-SK07005" available="true">
+<price>1289</price>
+</offer>
+<offer id="lg-HP-N50B" available="true">
+<price>2269</price>
+</offer>
+<offer id="lg-HP2023LED" available="true">
+<price>419</price>
+</offer>
+<offer id="lg-HP2025LIG" available="true">
+<price>669</price>
+</offer>
+<offer id="lg-HP-19-63" available="true">
+<price>759</price>
+</offer>
+<offer id="lg-HP-19-7LIM" available="true">
+<price>2279</price>
+</offer>
+<offer id="lg-HP-19-87" available="true">
+<price>759</price>
+</offer>
+<offer id="lg-C29W250400" available="true">
+<price>489</price>
+</offer>
+<offer id="lg-C3W300450" available="true">
+<price>639</price>
+</offer>
+<offer id="lg-HP-19-101" available="true">
+<price>699</price>
+</offer>
+<offer id="lg-HP-SD-4" available="true">
+<price>809</price>
+</offer>
+<offer id="lg-HP-SDHK-1" available="true">
+<price>679</price>
+</offer>
+<offer id="lg-500-181-C-100" available="true">
+<price>269</price>
+</offer>
+<offer id="lg-507-72-60P" available="true">
+<price>279</price>
+</offer>
+<offer id="lg-507-72-60PBL" available="true">
+<price>279</price>
+</offer>
+<offer id="lg-507-72-60V" available="true">
+<price>279</price>
+</offer>
+<offer id="lg-507-78-60BL" available="true">
+<price>249</price>
+</offer>
+<offer id="lg-507-78-60V" available="true">
+<price>249</price>
+</offer>
+<offer id="lg-507-78-60W" available="true">
+<price>249</price>
+</offer>
+<offer id="lg-507-78-60Y" available="true">
+<price>249</price>
+</offer>
+<offer id="lg-515-10-60BL" available="true">
+<price>279</price>
+</offer>
+<offer id="lg-515-10-60GR" available="true">
+<price>279</price>
+</offer>
+<offer id="lg-515-10-60W" available="true">
+<price>279</price>
+</offer>
+<offer id="lg-523-51-540BL" available="true">
+<price>149</price>
+</offer>
+<offer id="lg-523-51-540BR" available="true">
+<price>149</price>
+</offer>
+<offer id="lg-523-51-540GBR" available="true">
+<price>149</price>
+</offer>
+<offer id="lg-523-51-540GM" available="true">
+<price>149</price>
+</offer>
+<offer id="lg-546-5-60BE" available="true">
+<price>229</price>
+</offer>
+<offer id="lg-546-5-60BR" available="true">
+<price>229</price>
+</offer>
+<offer id="lg-546-5-60G" available="true">
+<price>229</price>
+</offer>
+<offer id="lg-546-5-60GW" available="true">
+<price>229</price>
+</offer>
+<offer id="lg-FM-24C" available="true">
+<price>339</price>
+</offer>
+<offer id="lg-HP-FLG-19ORANGE" available="true">
+<price>4409</price>
+</offer>
+<offer id="lg-HP-FLG-19WHITE" available="true">
+<price>4409</price>
+</offer>
+<offer id="lg-534-1-40BL" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-1-40BR" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-1-40BRB" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-1-40G" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-19-40BE" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-19-40BR" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-19-40G" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-2-40BE" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-2-40BR" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-2-40G" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-2-40GW" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-25-40BE" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-25-40BR" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-25-40G" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-534-25-40GB" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-HP-42-188" available="true">
+<price>329</price>
+</offer>
+<offer id="lg-HP-42-205" available="true">
+<price>119</price>
+</offer>
+<offer id="lg-YHD-1-100" available="true">
+<price>809</price>
+</offer>
+<offer id="lg-HP-35-17G" available="true">
+<price>169</price>
+</offer>
+<offer id="lg-TD-VINBL" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-TD-VINGR" available="true">
+<price>629</price>
+</offer>
+<offer id="lg-1733041GR" available="true">
+<price>1109</price>
+</offer>
+<offer id="PLX-3242" available="true">
+<price>579</price>
+</offer>
+<offer id="imx-53904" available="true">
+<price>939</price>
+</offer>
+<offer id="ks-KS10000E" available="true">
+<price>59709</price>
+</offer>
+<offer id="ks-KS16-1/3E" available="true">
+<price>297459</price>
+</offer>
+<offer id="ks-KS3500iSH" available="true">
+<price>42389</price>
 </offer>
 <offer id="PLX-310" available="true">
 <price>509</price>
