@@ -47851,7 +47851,7 @@
 <offer id="lg-A-17BR" available="true">
 <price>1129</price>
 </offer>
-<offer id="lg-A-17GR" available="true">
+<offer id="lg-A-17GR" available="false">
 <price>1129</price>
 </offer>
 <offer id="lg-A-18" available="true">
@@ -51871,7 +51871,7 @@
 <offer id="i24-14417" available="true">
 <price>309</price>
 </offer>
-<offer id="i24-14418" available="true">
+<offer id="i24-14418" available="false">
 <price>499</price>
 </offer>
 <offer id="i24-14422" available="true">
@@ -52105,7 +52105,7 @@
 <offer id="i24-14738" available="true">
 <price>259</price>
 </offer>
-<offer id="i24-14743" available="true">
+<offer id="i24-14743" available="false">
 <price>1419</price>
 </offer>
 <offer id="i24-14761" available="true">
