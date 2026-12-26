@@ -1,8 +1,140 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <yml_catalog>
 <offers>
-<offer id="ks-KS2500PS" available="false">
-<price>59069</price>
+<offer id="1019" available="false">
+<price>1189</price>
+</offer>
+<offer id="1051" available="false">
+<price>59</price>
+</offer>
+<offer id="1052" available="false">
+<price>25</price>
+</offer>
+<offer id="1079" available="false">
+<price>45</price>
+</offer>
+<offer id="1081" available="false">
+<price>25</price>
+</offer>
+<offer id="1122" available="false">
+<price>79</price>
+</offer>
+<offer id="1130" available="false">
+<price>59</price>
+</offer>
+<offer id="1145" available="false">
+<price>69</price>
+</offer>
+<offer id="1162" available="false">
+<price>99</price>
+</offer>
+<offer id="1166" available="false">
+<price>25</price>
+</offer>
+<offer id="1242" available="false">
+<price>35</price>
+</offer>
+<offer id="1332" available="false">
+<price>149</price>
+</offer>
+<offer id="1423" available="false">
+<price>59</price>
+</offer>
+<offer id="1433" available="false">
+<price>99</price>
+</offer>
+<offer id="1434" available="false">
+<price>279</price>
+</offer>
+<offer id="1486" available="false">
+<price>59</price>
+</offer>
+<offer id="1553" available="false">
+<price>109</price>
+</offer>
+<offer id="1559" available="false">
+<price>879</price>
+</offer>
+<offer id="1560" available="false">
+<price>35</price>
+</offer>
+<offer id="1568" available="false">
+<price>45</price>
+</offer>
+<offer id="1645" available="false">
+<price>35</price>
+</offer>
+<offer id="1689" available="false">
+<price>839</price>
+</offer>
+<offer id="1715" available="false">
+<price>79</price>
+</offer>
+<offer id="1718" available="false">
+<price>45</price>
+</offer>
+<offer id="1739" available="false">
+<price>45</price>
+</offer>
+<offer id="1748" available="false">
+<price>35</price>
+</offer>
+<offer id="1807" available="false">
+<price>79</price>
+</offer>
+<offer id="1889" available="false">
+<price>69</price>
+</offer>
+<offer id="1962" available="false">
+<price>25</price>
+</offer>
+<offer id="1966" available="false">
+<price>89</price>
+</offer>
+<offer id="2014" available="false">
+<price>79</price>
+</offer>
+<offer id="i24-5553" available="false">
+<price>409</price>
+</offer>
+<offer id="i24-9259" available="false">
+<price>199</price>
+</offer>
+<offer id="sdb-0001" available="false">
+<price>59</price>
+</offer>
+<offer id="sdn-0001" available="false">
+<price>7239</price>
+</offer>
+<offer id="sdn-0005" available="false">
+<price>5409</price>
+</offer>
+<offer id="sdn-0009" available="false">
+<price>3869</price>
+</offer>
+<offer id="sdn-0010" available="false">
+<price>2999</price>
+</offer>
+<offer id="sdn-0019" available="false">
+<price>3779</price>
+</offer>
+<offer id="sdn-0020" available="false">
+<price>3539</price>
+</offer>
+<offer id="sdn-0021" available="false">
+<price>1259</price>
+</offer>
+<offer id="sdn-0025" available="false">
+<price>5219</price>
+</offer>
+<offer id="sdn-0029" available="false">
+<price>7239</price>
+</offer>
+<offer id="sdn-0034" available="false">
+<price>7239</price>
+</offer>
+<offer id="sdn-0036" available="false">
+<price>7239</price>
 </offer>
 </offers>
 </yml_catalog>
