@@ -30835,9 +30835,6 @@
 <offer id="101-168" available="true">
 <price>109</price>
 </offer>
-<offer id="119021" available="false">
-<price>10</price>
-</offer>
 <offer id="Twist-1 Ал 3201" available="true">
 <price>69</price>
 </offer>
@@ -35788,14 +35785,8 @@
 <offer id="xt-1485033691" available="true">
 <price>8989</price>
 </offer>
-<offer id="xt-1485033692" available="false">
-<price>3829</price>
-</offer>
 <offer id="xt-1485033694" available="true">
 <price>4919</price>
-</offer>
-<offer id="xt-1485033699" available="false">
-<price>3829</price>
 </offer>
 <offer id="xt-1485033700" available="true">
 <price>7229</price>
@@ -36403,9 +36394,6 @@
 <offer id="xt-1934335528" available="true">
 <price>1309</price>
 </offer>
-<offer id="xt-1942543754" available="false">
-<price>3829</price>
-</offer>
 <offer id="xt-1942547316" available="true">
 <price>5459</price>
 </offer>
@@ -36417,9 +36405,6 @@
 </offer>
 <offer id="xt-1942556177" available="true">
 <price>11559</price>
-</offer>
-<offer id="xt-1942558565" available="false">
-<price>3829</price>
 </offer>
 <offer id="xt-1942559803" available="true">
 <price>5459</price>
@@ -38369,10 +38354,10 @@
 <price>35758</price>
 </offer>
 <offer id="482018820" available="true">
-<price>34089</price>
+<price>23924</price>
 </offer>
 <offer id="482018821" available="true">
-<price>33244</price>
+<price>22683</price>
 </offer>
 <offer id="482018908" available="true">
 <price>9619</price>
@@ -38679,9 +38664,6 @@
 </offer>
 <offer id="vt-AR2133C" available="true">
 <price>279</price>
-</offer>
-<offer id="vt-AR5002" available="false">
-<price>329</price>
 </offer>
 <offer id="vt-AR5007" available="true">
 <price>319</price>
@@ -39204,9 +39186,6 @@
 </offer>
 <offer id="vt-KM-10041" available="true">
 <price>474</price>
-</offer>
-<offer id="vt-KM-9208" available="false">
-<price>1029</price>
 </offer>
 <offer id="vt-10089" available="true">
 <price>419</price>
@@ -45217,7 +45196,7 @@
 <offer id="lg-FM-2B" available="true">
 <price>479</price>
 </offer>
-<offer id="lg-FM-31" available="true">
+<offer id="lg-FM-31" available="false">
 <price>589</price>
 </offer>
 <offer id="lg-FM-32" available="true">
@@ -49111,7 +49090,7 @@
 <offer id="lg-LUGIR" available="true">
 <price>5519</price>
 </offer>
-<offer id="lg-HP-5-31" available="true">
+<offer id="lg-HP-5-31" available="false">
 <price>329</price>
 </offer>
 <offer id="lp-LP43853" available="true">
@@ -73738,9 +73717,6 @@
 <offer id="imx-53204" available="true">
 <price>389</price>
 </offer>
-<offer id="imx-53207" available="false">
-<price>689</price>
-</offer>
 <offer id="imx-53209" available="true">
 <price>309</price>
 </offer>
@@ -73755,9 +73731,6 @@
 </offer>
 <offer id="imx-53389" available="true">
 <price>379</price>
-</offer>
-<offer id="imx-53390" available="false">
-<price>409</price>
 </offer>
 <offer id="imx-53394" available="true">
 <price>309</price>
@@ -74385,9 +74358,6 @@
 </offer>
 <offer id="imx-53788" available="true">
 <price>789</price>
-</offer>
-<offer id="imx-54064" available="false">
-<price>1159</price>
 </offer>
 <offer id="imx-54150" available="true">
 <price>169</price>
@@ -77674,9 +77644,6 @@
 <offer id="set10-PLX-400-138" available="true">
 <price>329</price>
 </offer>
-<offer id="imx-53238" available="false">
-<price>1089</price>
-</offer>
 <offer id="imx-48097" available="true">
 <price>539</price>
 </offer>
@@ -78463,9 +78430,6 @@
 <offer id="vt-Harmony-23 salad" available="true">
 <price>449</price>
 </offer>
-<offer id="vt-Harmony-27 plate" available="false">
-<price>429</price>
-</offer>
 <offer id="vt-LTBH-P1619-A" available="true">
 <price>679</price>
 </offer>
@@ -78480,9 +78444,6 @@
 </offer>
 <offer id="lp-LP38731" available="true">
 <price>529</price>
-</offer>
-<offer id="vt-Rose-18 salad" available="false">
-<price>329</price>
 </offer>
 <offer id="vt-Rose-20 salad" available="true">
 <price>379</price>
@@ -80437,7 +80398,7 @@
 <offer id="PLX-22-018" available="true">
 <price>109</price>
 </offer>
-<offer id="lg-HP1030" available="true">
+<offer id="lg-HP1030" available="false">
 <price>2419</price>
 </offer>
 <offer id="lg-LC-711" available="true">
