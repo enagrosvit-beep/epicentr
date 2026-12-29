@@ -37906,7 +37906,7 @@
 <offer id="lg-D600LED3MW" available="true">
 <price>1319</price>
 </offer>
-<offer id="lg-D600LED3MY" available="true">
+<offer id="lg-D600LED3MY" available="false">
 <price>1319</price>
 </offer>
 <offer id="lg-D640L2MGBL" available="true">
@@ -40501,9 +40501,6 @@
 <offer id="amt-190392" available="true">
 <price>1909</price>
 </offer>
-<offer id="amt-52900" available="false">
-<price>1999</price>
-</offer>
 <offer id="amt-55573" available="true">
 <price>10829</price>
 </offer>
@@ -42811,7 +42808,7 @@
 <offer id="lg-HP-19-AY-1" available="true">
 <price>409</price>
 </offer>
-<offer id="lg-HP-19-AY-2" available="true">
+<offer id="lg-HP-19-AY-2" available="false">
 <price>409</price>
 </offer>
 <offer id="lg-HP-19-AY-3" available="true">
@@ -43045,7 +43042,7 @@
 <offer id="lg-HP98" available="true">
 <price>1419</price>
 </offer>
-<offer id="lg-038-9-100" available="true">
+<offer id="lg-038-9-100" available="false">
 <price>169</price>
 </offer>
 <offer id="lg-120-YH-HG017" available="true">
@@ -43804,7 +43801,7 @@
 <offer id="lg-HP-SD-10" available="true">
 <price>1469</price>
 </offer>
-<offer id="lg-HP-SDHK-17" available="true">
+<offer id="lg-HP-SDHK-17" available="false">
 <price>949</price>
 </offer>
 <offer id="lg-HP-SDHK-18" available="true">
@@ -43983,9 +43980,6 @@
 </offer>
 <offer id="lg-HP640" available="true">
 <price>369</price>
-</offer>
-<offer id="lg-HP692" available="false">
-<price>349</price>
 </offer>
 <offer id="lg-HP700" available="true">
 <price>349</price>
@@ -44512,7 +44506,7 @@
 <offer id="lg-C35W300450Y" available="true">
 <price>1339</price>
 </offer>
-<offer id="lg-C50W200300D" available="true">
+<offer id="lg-C50W200300D" available="false">
 <price>729</price>
 </offer>
 <offer id="lg-C52W250400D" available="true">
@@ -45178,7 +45172,7 @@
 <offer id="lg-FM-25C" available="true">
 <price>409</price>
 </offer>
-<offer id="lg-FM-27A" available="true">
+<offer id="lg-FM-27A" available="false">
 <price>349</price>
 </offer>
 <offer id="lg-FM-2A" available="true">
@@ -46464,9 +46458,6 @@
 </offer>
 <offer id="lg-HP-GP-19" available="true">
 <price>1489</price>
-</offer>
-<offer id="lg-HP-GP-2" available="false">
-<price>1349</price>
 </offer>
 <offer id="lg-HP-GP-20" available="true">
 <price>2029</price>
@@ -47827,7 +47818,7 @@
 <offer id="lg-A-23G" available="true">
 <price>989</price>
 </offer>
-<offer id="lg-A-23GR" available="true">
+<offer id="lg-A-23GR" available="false">
 <price>989</price>
 </offer>
 <offer id="lg-A-24M" available="true">
@@ -49683,9 +49674,6 @@
 </offer>
 <offer id="i24-5324" available="true">
 <price>449</price>
-</offer>
-<offer id="i24-5325" available="false">
-<price>429</price>
 </offer>
 <offer id="i24-5333" available="true">
 <price>569</price>
@@ -76324,7 +76312,7 @@
 <offer id="amt-239191" available="true">
 <price>7769</price>
 </offer>
-<offer id="amt-249783" available="true">
+<offer id="amt-249783" available="false">
 <price>32089</price>
 </offer>
 <offer id="amt-250662" available="true">
@@ -77212,9 +77200,6 @@
 <offer id="amt-244787" available="true">
 <price>4529</price>
 </offer>
-<offer id="amt-113263" available="false">
-<price>1199</price>
-</offer>
 <offer id="amt-237847" available="true">
 <price>66949</price>
 </offer>
@@ -77277,9 +77262,6 @@
 </offer>
 <offer id="amt-201161" available="true">
 <price>13949</price>
-</offer>
-<offer id="amt-201166" available="false">
-<price>19149</price>
 </offer>
 <offer id="amt-124092" available="true">
 <price>15069</price>
@@ -77794,7 +77776,7 @@
 <offer id="ks-KS3KIT" available="true">
 <price>1499</price>
 </offer>
-<offer id="ks-KS7KIT" available="true">
+<offer id="ks-KS7KIT" available="false">
 <price>1609</price>
 </offer>
 <offer id="ks-KSC24A" available="true">
