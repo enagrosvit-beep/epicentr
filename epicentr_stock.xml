@@ -18547,7 +18547,7 @@
 <offer id="0410" available="true">
 <price>669</price>
 </offer>
-<offer id="0411" available="true">
+<offer id="0411" available="false">
 <price>2659</price>
 </offer>
 <offer id="0414" available="true">
@@ -18565,7 +18565,7 @@
 <offer id="0418" available="true">
 <price>39</price>
 </offer>
-<offer id="0419" available="true">
+<offer id="0419" available="false">
 <price>45</price>
 </offer>
 <offer id="0420" available="true">
@@ -18616,7 +18616,7 @@
 <offer id="0436" available="true">
 <price>109</price>
 </offer>
-<offer id="0437" available="true">
+<offer id="0437" available="false">
 <price>69</price>
 </offer>
 <offer id="0438" available="true">
@@ -22003,31 +22003,31 @@
 <offer id="2391" available="true">
 <price>8159</price>
 </offer>
-<offer id="2396" available="true">
+<offer id="2396" available="false">
 <price>939</price>
 </offer>
-<offer id="2397" available="true">
+<offer id="2397" available="false">
 <price>79</price>
 </offer>
-<offer id="2401" available="true">
+<offer id="2401" available="false">
 <price>1359</price>
 </offer>
 <offer id="2402" available="true">
 <price>159</price>
 </offer>
-<offer id="2403" available="true">
+<offer id="2403" available="false">
 <price>1509</price>
 </offer>
 <offer id="2404" available="true">
 <price>299</price>
 </offer>
-<offer id="2405" available="true">
+<offer id="2405" available="false">
 <price>1349</price>
 </offer>
-<offer id="2406" available="true">
+<offer id="2406" available="false">
 <price>2519</price>
 </offer>
-<offer id="2407" available="true">
+<offer id="2407" available="false">
 <price>1239</price>
 </offer>
 <offer id="2410" available="true">
@@ -22039,7 +22039,7 @@
 <offer id="2412" available="true">
 <price>449</price>
 </offer>
-<offer id="2413" available="true">
+<offer id="2413" available="false">
 <price>2199</price>
 </offer>
 <offer id="2414" available="true">
@@ -22522,7 +22522,7 @@
 <offer id="2863" available="true">
 <price>299</price>
 </offer>
-<offer id="2864" available="true">
+<offer id="2864" available="false">
 <price>549</price>
 </offer>
 <offer id="2865" available="true">
@@ -22624,7 +22624,7 @@
 <offer id="2905" available="true">
 <price>339</price>
 </offer>
-<offer id="2906" available="true">
+<offer id="2906" available="false">
 <price>45</price>
 </offer>
 <offer id="2910" available="true">
@@ -23131,7 +23131,7 @@
 <offer id="0104353" available="true">
 <price>59</price>
 </offer>
-<offer id="2198901549" available="true">
+<offer id="2198901549" available="false">
 <price>45</price>
 </offer>
 <offer id="0107562" available="true">
@@ -25909,7 +25909,7 @@
 <offer id="nabir-tov-shchury-klitka-kylym" available="true">
 <price>1369</price>
 </offer>
-<offer id="nabir-tov-ptakhy-shypy" available="true">
+<offer id="nabir-tov-ptakhy-shypy" available="false">
 <price>529</price>
 </offer>
 <offer id="nabir-tov-mukhy-dim-terasa" available="true">
