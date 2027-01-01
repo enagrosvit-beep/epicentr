@@ -14122,6 +14122,12 @@
 <offer id="amt-148598" available="true">
 <price>209</price>
 </offer>
+<offer id="amt-245083" available="true">
+<price>269</price>
+</offer>
+<offer id="amt-245084" available="true">
+<price>519</price>
+</offer>
 <offer id="amt-192584" available="true">
 <price>11769</price>
 </offer>
@@ -14317,8 +14323,8 @@
 <offer id="amt-168131" available="true">
 <price>209</price>
 </offer>
-<offer id="amt-191520" available="false">
-<price>169</price>
+<offer id="amt-133890" available="true">
+<price>409</price>
 </offer>
 <offer id="amt-193923" available="true">
 <price>39</price>
@@ -14499,6 +14505,9 @@
 </offer>
 <offer id="amt-191522" available="true">
 <price>459</price>
+</offer>
+<offer id="amt-133893" available="true">
+<price>719</price>
 </offer>
 <offer id="amt-193925" available="true">
 <price>39</price>
@@ -15124,9 +15133,6 @@
 <offer id="amt-187869" available="true">
 <price>59</price>
 </offer>
-<offer id="amt-150719" available="false">
-<price>179</price>
-</offer>
 <offer id="amt-179527" available="true">
 <price>129</price>
 </offer>
@@ -15211,9 +15217,6 @@
 <offer id="amt-67389" available="true">
 <price>909</price>
 </offer>
-<offer id="amt-150729" available="false">
-<price>279</price>
-</offer>
 <offer id="amt-187867" available="true">
 <price>189</price>
 </offer>
@@ -15252,9 +15255,6 @@
 </offer>
 <offer id="amt-260360" available="true">
 <price>3829</price>
-</offer>
-<offer id="amt-262879" available="false">
-<price>10059</price>
 </offer>
 <offer id="amt-260361" available="true">
 <price>4259</price>
@@ -15522,9 +15522,6 @@
 </offer>
 <offer id="amt-88738" available="true">
 <price>10989</price>
-</offer>
-<offer id="amt-186167" available="false">
-<price>1169</price>
 </offer>
 <offer id="amt-184221" available="true">
 <price>2639</price>
@@ -39799,7 +39796,7 @@
 <offer id="lg-CF500L50MBBL" available="true">
 <price>2139</price>
 </offer>
-<offer id="lg-CF500L50MBML" available="true">
+<offer id="lg-CF500L50MBML" available="false">
 <price>2139</price>
 </offer>
 <offer id="lg-CF500L50MBW" available="true">
@@ -41464,6 +41461,9 @@
 <offer id="amt-243545" available="true">
 <price>5359</price>
 </offer>
+<offer id="amt-194409" available="true">
+<price>4629</price>
+</offer>
 <offer id="amt-243548" available="true">
 <price>5009</price>
 </offer>
@@ -41796,6 +41796,9 @@
 </offer>
 <offer id="amt-119303" available="true">
 <price>4279</price>
+</offer>
+<offer id="amt-235675" available="true">
+<price>909</price>
 </offer>
 <offer id="amt-235676" available="true">
 <price>1509</price>
@@ -42279,9 +42282,6 @@
 </offer>
 <offer id="amt-160118" available="true">
 <price>18259</price>
-</offer>
-<offer id="amt-157574" available="false">
-<price>569</price>
 </offer>
 <offer id="amt-195707" available="true">
 <price>189</price>
@@ -54625,9 +54625,6 @@
 <offer id="amt-188799" available="true">
 <price>1889</price>
 </offer>
-<offer id="amt-188800" available="false">
-<price>1889</price>
-</offer>
 <offer id="amt-246608" available="true">
 <price>1509</price>
 </offer>
@@ -60149,7 +60146,7 @@
 <price>169</price>
 </offer>
 <offer id="ts-197219" available="true">
-<price>319</price>
+<price>329</price>
 </offer>
 <offer id="ts-197220" available="true">
 <price>329</price>
@@ -60457,7 +60454,7 @@
 <offer id="ts-201548" available="true">
 <price>509</price>
 </offer>
-<offer id="ts-201865" available="true">
+<offer id="ts-201865" available="false">
 <price>569</price>
 </offer>
 <offer id="ts-201883" available="true">
@@ -63991,8 +63988,8 @@
 <offer id="ts-252554" available="true">
 <price>1219</price>
 </offer>
-<offer id="ts-252559" available="true">
-<price>779</price>
+<offer id="ts-252559" available="false">
+<price>809</price>
 </offer>
 <offer id="ts-252728" available="true">
 <price>419</price>
@@ -79158,9 +79155,6 @@
 </offer>
 <offer id="ks-KSCR-25M" available="true">
 <price>6099</price>
-</offer>
-<offer id="ks-KSCRM-30M" available="false">
-<price>6959</price>
 </offer>
 <offer id="ks-KSIDISD20VSET2" available="true">
 <price>11559</price>
