@@ -7328,10 +7328,10 @@
 <price>219</price>
 </offer>
 <offer id="PLX-53-056" available="true">
-<price>219</price>
+<price>279</price>
 </offer>
 <offer id="PLX-53-057" available="true">
-<price>199</price>
+<price>279</price>
 </offer>
 <offer id="PLX-54-209" available="true">
 <price>369</price>
@@ -14317,7 +14317,7 @@
 <offer id="amt-168131" available="true">
 <price>209</price>
 </offer>
-<offer id="amt-191520" available="true">
+<offer id="amt-191520" available="false">
 <price>169</price>
 </offer>
 <offer id="amt-193923" available="true">
@@ -15124,7 +15124,7 @@
 <offer id="amt-187869" available="true">
 <price>59</price>
 </offer>
-<offer id="amt-150719" available="true">
+<offer id="amt-150719" available="false">
 <price>179</price>
 </offer>
 <offer id="amt-179527" available="true">
@@ -15211,7 +15211,7 @@
 <offer id="amt-67389" available="true">
 <price>909</price>
 </offer>
-<offer id="amt-150729" available="true">
+<offer id="amt-150729" available="false">
 <price>279</price>
 </offer>
 <offer id="amt-187867" available="true">
@@ -15253,7 +15253,7 @@
 <offer id="amt-260360" available="true">
 <price>3829</price>
 </offer>
-<offer id="amt-262879" available="true">
+<offer id="amt-262879" available="false">
 <price>10059</price>
 </offer>
 <offer id="amt-260361" available="true">
@@ -15523,7 +15523,7 @@
 <offer id="amt-88738" available="true">
 <price>10989</price>
 </offer>
-<offer id="amt-186167" available="true">
+<offer id="amt-186167" available="false">
 <price>1169</price>
 </offer>
 <offer id="amt-184221" available="true">
@@ -29333,7 +29333,7 @@
 <price>639</price>
 </offer>
 <offer id="vt-42116" available="true">
-<price>759</price>
+<price>269</price>
 </offer>
 <offer id="vt-42244" available="true">
 <price>269</price>
@@ -29750,7 +29750,7 @@
 <price>509</price>
 </offer>
 <offer id="vt-80113-1 ТЕХ" available="true">
-<price>429</price>
+<price>189</price>
 </offer>
 <offer id="vt-L3705" available="true">
 <price>509</price>
@@ -29996,7 +29996,7 @@
 <price>179</price>
 </offer>
 <offer id="vt-888-18" available="true">
-<price>409</price>
+<price>179</price>
 </offer>
 <offer id="vt-899-5" available="true">
 <price>359</price>
@@ -30164,7 +30164,7 @@
 <price>929</price>
 </offer>
 <offer id="vt-CT922-DS3" available="true">
-<price>579</price>
+<price>269</price>
 </offer>
 <offer id="vt-CT922-DK3" available="true">
 <price>229</price>
@@ -34367,28 +34367,28 @@
 <price>199</price>
 </offer>
 <offer id="vt-0116" available="true">
-<price>249</price>
+<price>199</price>
 </offer>
 <offer id="vt-0122" available="true">
-<price>279</price>
+<price>199</price>
 </offer>
 <offer id="vt-0123" available="true">
-<price>279</price>
+<price>199</price>
 </offer>
 <offer id="vt-0013" available="true">
-<price>259</price>
+<price>189</price>
 </offer>
 <offer id="vt-0131" available="true">
-<price>279</price>
+<price>199</price>
 </offer>
 <offer id="vt-0120" available="true">
-<price>279</price>
+<price>199</price>
 </offer>
 <offer id="vt-0119" available="true">
-<price>279</price>
+<price>199</price>
 </offer>
 <offer id="vt-0112" available="true">
-<price>279</price>
+<price>199</price>
 </offer>
 <offer id="vt-7102-L" available="true">
 <price>429</price>
@@ -34442,7 +34442,7 @@
 <price>179</price>
 </offer>
 <offer id="vt-0342" available="true">
-<price>209</price>
+<price>149</price>
 </offer>
 <offer id="vt-EM-3415" available="true">
 <price>129</price>
@@ -42280,7 +42280,7 @@
 <offer id="amt-160118" available="true">
 <price>18259</price>
 </offer>
-<offer id="amt-157574" available="true">
+<offer id="amt-157574" available="false">
 <price>569</price>
 </offer>
 <offer id="amt-195707" available="true">
@@ -54625,7 +54625,7 @@
 <offer id="amt-188799" available="true">
 <price>1889</price>
 </offer>
-<offer id="amt-188800" available="true">
+<offer id="amt-188800" available="false">
 <price>1889</price>
 </offer>
 <offer id="amt-246608" available="true">
@@ -79159,7 +79159,7 @@
 <offer id="ks-KSCR-25M" available="true">
 <price>6099</price>
 </offer>
-<offer id="ks-KSCRM-30M" available="true">
+<offer id="ks-KSCRM-30M" available="false">
 <price>6959</price>
 </offer>
 <offer id="ks-KSIDISD20VSET2" available="true">
