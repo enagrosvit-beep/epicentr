@@ -17947,6 +17947,27 @@
 <offer id="amt-HKTH20809" available="true">
 <price>1449</price>
 </offer>
+<offer id="PLX-25-019" available="true">
+<price>509</price>
+</offer>
+<offer id="PLX-36-021" available="true">
+<price>589</price>
+</offer>
+<offer id="PLX-38-064" available="true">
+<price>1349</price>
+</offer>
+<offer id="PLX-100-092" available="true">
+<price>519</price>
+</offer>
+<offer id="PLX-100-444" available="true">
+<price>649</price>
+</offer>
+<offer id="PLX-101-163" available="true">
+<price>389</price>
+</offer>
+<offer id="PLX-45-001" available="true">
+<price>439</price>
+</offer>
 <offer id="0002" available="true">
 <price>349</price>
 </offer>
@@ -29887,7 +29908,7 @@
 <offer id="vt-32247" available="true">
 <price>289</price>
 </offer>
-<offer id="vt-3300-55" available="true">
+<offer id="vt-3300-55" available="false">
 <price>229</price>
 </offer>
 <offer id="vt-80032" available="true">
@@ -34261,7 +34282,7 @@
 <offer id="vt-52998" available="true">
 <price>559</price>
 </offer>
-<offer id="vt-520004-GOLD" available="true">
+<offer id="vt-520004-GOLD" available="false">
 <price>1019</price>
 </offer>
 <offer id="vt-41050-12 ТЕХ" available="true">
@@ -38395,7 +38416,7 @@
 <offer id="xt-1942563025" available="true">
 <price>11559</price>
 </offer>
-<offer id="xt-2738935672" available="true">
+<offer id="xt-2738935672" available="false">
 <price>8349</price>
 </offer>
 <offer id="xt-2738935673" available="true">
@@ -38803,7 +38824,7 @@
 <offer id="xt-2666821470" available="true">
 <price>1369</price>
 </offer>
-<offer id="xt-2831103594" available="true">
+<offer id="xt-2831103594" available="false">
 <price>1099</price>
 </offer>
 <offer id="xt-2855974128" available="true">
@@ -39198,6 +39219,9 @@
 </offer>
 <offer id="2413825340" available="true">
 <price>209</price>
+</offer>
+<offer id="2413848654" available="true">
+<price>589</price>
 </offer>
 <offer id="2413860275" available="true">
 <price>429</price>
@@ -39794,9 +39818,6 @@
 <price>1449</price>
 </offer>
 <offer id="lg-CF500L50MBBL" available="true">
-<price>2139</price>
-</offer>
-<offer id="lg-CF500L50MBML" available="false">
 <price>2139</price>
 </offer>
 <offer id="lg-CF500L50MBW" available="true">
@@ -40534,7 +40555,7 @@
 <offer id="vt-AR1922GP" available="true">
 <price>489</price>
 </offer>
-<offer id="vt-AR1903GS" available="true">
+<offer id="vt-AR1903GS" available="false">
 <price>1468</price>
 </offer>
 <offer id="vt-AR1916MG" available="true">
@@ -60454,9 +60475,6 @@
 <offer id="ts-201548" available="true">
 <price>509</price>
 </offer>
-<offer id="ts-201865" available="false">
-<price>569</price>
-</offer>
 <offer id="ts-201883" available="true">
 <price>389</price>
 </offer>
@@ -63987,9 +64005,6 @@
 </offer>
 <offer id="ts-252554" available="true">
 <price>1219</price>
-</offer>
-<offer id="ts-252559" available="false">
-<price>809</price>
 </offer>
 <offer id="ts-252728" available="true">
 <price>419</price>
@@ -78358,9 +78373,6 @@
 <offer id="amt-240001" available="true">
 <price>9899</price>
 </offer>
-<offer id="amt-239949" available="false">
-<price>40889</price>
-</offer>
 <offer id="amt-239982" available="true">
 <price>10179</price>
 </offer>
@@ -82992,6 +83004,57 @@
 </offer>
 <offer id="amt-80209" available="true">
 <price>37709</price>
+</offer>
+<offer id="PLX-32-033" available="true">
+<price>569</price>
+</offer>
+<offer id="vt-AR1419SS" available="true">
+<price>699</price>
+</offer>
+<offer id="vt-AR1428BA" available="true">
+<price>469</price>
+</offer>
+<offer id="vt-AR1433BA" available="true">
+<price>639</price>
+</offer>
+<offer id="vt-AR1433BAM" available="true">
+<price>669</price>
+</offer>
+<offer id="vt-AR1440BAM" available="true">
+<price>869</price>
+</offer>
+<offer id="vt-AR2306TP" available="true">
+<price>149</price>
+</offer>
+<offer id="vt-AR2307TP" available="true">
+<price>159</price>
+</offer>
+<offer id="vt-AR1924MI" available="true">
+<price>1159</price>
+</offer>
+<offer id="vt-AR1926DF" available="true">
+<price>1249</price>
+</offer>
+<offer id="vt-AR1926MI" available="true">
+<price>1169</price>
+</offer>
+<offer id="vt-AR1928DF" available="true">
+<price>1559</price>
+</offer>
+<offer id="vt-AR1928MI" available="true">
+<price>1429</price>
+</offer>
+<offer id="vt-AR1939BC" available="true">
+<price>1119</price>
+</offer>
+<offer id="vt-V18CPGr" available="true">
+<price>4379</price>
+</offer>
+<offer id="vt-AR1309GG" available="true">
+<price>139</price>
+</offer>
+<offer id="vt-AR1310GG" available="true">
+<price>159</price>
 </offer>
 </offers>
 </yml_catalog>
