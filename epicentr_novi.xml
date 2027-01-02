@@ -1,68 +1,344 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <yml_catalog>
 <offers>
-<offer id="ts-203095" available="true">
-<price>639</price>
-<category code="778">778</category>
-<attribute_set code="778">778</attribute_set>
-<name lang="ua">Машинка металева "Автопром: Porsche", біла</name>
-<name lang="ru">Машинка металева "Автопром: Porsche", біла</name>
-<picture>https://harbuz.in.ua/content/images/26/90713682972250_+d091fe426c.jpg</picture>
+<offer id="ts-276579" available="true">
+<price>669</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Іграшковий бластер на поролонових патронах з присосками</name>
+<name lang="ru">Іграшковий бластер на поролонових патронах з присосками</name>
+<picture>https://harbuz.in.ua/content/images/23/30605356398298_+cdd1d813fa.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/23/83651816900394_+a6dcb82534.jpg</picture>
 <vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
 <country_of_origin code="chn">Китай</country_of_origin>
 <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
 <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="4d843f655643d6099b979d718b925903">бластери</param>
 <param name="Матеріал" paramcode="2481" valuecode="9vmyh0rm">комбінований</param>
-<param name="Вид" paramcode="11923" valuecode="12a4a69a33d945d07e377e3419231a75">машинки</param>
-<param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Висота упаковки" paramcode="height">65</param>
-<param name="Ширина упаковки" paramcode="width">70</param>
-<param name="Глибина упаковки" paramcode="length">150</param>
-<param name="Вага упаковки" paramcode="weight">130</param>
-<description lang="ua">Металева інерційна машина. Висока деталізація. Швидко розганяється та їздить на довгі відстані. Відчиняються передні двері. Розмір іграшки 11,5х4х5 см. Машинки серії "Автопром" чудово підійдуть для колекціонування. Виконано з якісного та міцного матеріалу. Для дітей віком від 3-х років. Бренд: Автопром Вік: 3 роки Упаковка: Коробка Колір: Білий Тип ел-тів живлення: Батарейки (AG13) Кількість ел-тів живлення: 3 Ел-ти живлення в комплекті: Так Вага з упаковкою: 130 г Габарити в упаковці: 6.5 x 15 x 7 см Габарити без упаковки: 4 x 11.5 x 5 см Країна виробник: Китай Матеріал: Комбінований Комплектація: Машинка</description>
-</offer>
-<offer id="ts-203096" available="true">
-<price>639</price>
-<category code="778">778</category>
-<attribute_set code="778">778</attribute_set>
-<name lang="ua">Машинка металева "Автопром: Porsche", сіра</name>
-<name lang="ru">Машинка металева "Автопром: Porsche", сіра</name>
-<picture>https://harbuz.in.ua/content/images/27/60919119414907_+4d1d0f8682.jpg</picture>
-<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Матеріал" paramcode="2481" valuecode="9vmyh0rm">комбінований</param>
-<param name="Вид" paramcode="11923" valuecode="12a4a69a33d945d07e377e3419231a75">машинки</param>
-<param name="Колір виробника" paramcode="78" valuecode="gsyiryzw">сірий</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Висота упаковки" paramcode="height">65</param>
-<param name="Ширина упаковки" paramcode="width">70</param>
-<param name="Глибина упаковки" paramcode="length">150</param>
-<param name="Вага упаковки" paramcode="weight">130</param>
-<description lang="ua">Металева інерційна машина. Висока деталізація. Швидко розганяється та їздить на довгі відстані. Відчиняються передні двері. Розмір іграшки 11,5х4х5 см. Машинки серії "Автопром" чудово підійдуть для колекціонування. Виконано з якісного та міцного матеріалу. Для дітей віком від 3-х років. Бренд: Автопром Вік: 3 роки Упаковка: Коробка Колір: Сірий Тип ел-тів живлення: Батарейки (AG13) Кількість ел-тів живлення: 3 Ел-ти живлення в комплекті: Так Вага з упаковкою: 130 г Габарити в упаковці: 6.5 x 15 x 7 см Габарити без упаковки: 4 x 11.5 x 5 см Країна виробник: Китай Матеріал: Комбінований Комплектація: Машинка</description>
-</offer>
-<offer id="ts-176607" available="true">
-<price>1049</price>
-<category code="778">778</category>
-<attribute_set code="778">778</attribute_set>
-<name lang="ua">Ігровий набір "Паркінг пожежної служби"</name>
-<name lang="ru">Ігровий набір "Паркінг пожежної служби"</name>
-<picture>https://harbuz.in.ua/content/images/17/38296965316392_+3b9147449a.jpg</picture>
-<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Матеріал" paramcode="2481" valuecode="cwcwxpvb">пластик</param>
-<param name="Вид" paramcode="11923" valuecode="55863194adb384ee74ea941f11303487">паркінги</param>
-<param name="Колір виробника" paramcode="78" valuecode="5uooq3p5">червоний</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param name="Висота упаковки" paramcode="height">90</param>
-<param name="Ширина упаковки" paramcode="width">230</param>
-<param name="Глибина упаковки" paramcode="length">350</param>
-<param name="Вага упаковки" paramcode="weight">720</param>
-<description lang="ua">З набором "Паркінг пожежної служби" дитина може побудувати двоповерховий трек для пожежних машинок. Паркінг має безліч рухомих частин і компактно складається в валізку розміром 23х35 см. У наборі є дві пожежні машинки. Для дітей віком від 3-х років. Бренд: MIC Упаковка: Коробка Колір: Червоний Вага з упаковкою: 720 г Габарити в упаковці: 35 x 9 x 23 см Габарити без упаковки: 35 x 9 x 23 см Країна виробник: Китай Матеріал: Пластик Комплектація: Паркінг, дві машинки</description>
+<param name="Ширина упаковки" paramcode="width">250</param>
+<param name="Глибина упаковки" paramcode="length">400</param>
+<param name="Вага упаковки" paramcode="weight">847</param>
+<description lang="ua">Іграшковий бластер із м’якими патронами на присосках підходить для активних ігор удома та на вулиці. Має зручну конструкцію та простий механізм стрільби. Безпечні наконечники добре фіксуються на поверхнях. Рекомендовано для дітей від 6 років. Переваги: безпечні патрони на присосках легкий у використанні активна та захоплююча гра підходить для гри на різних поверхнях Бренд: MIC Упаковка: Коробка Колір: Різнобарвний Тип ел-тів живлення: АА Кількість ел-тів живлення: 4 Ел-ти живлення в комплекті: Ні Вага з упаковкою: 847 г Габарити в упаковці: 40 x 9 x 25 см Країна виробник: Китай Матеріал: Комбінований Комплектація: бластер набір патронів на присосках</description>
+</offer>
+<offer id="ts-304567" available="true">
+<price>489</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Іграшковий бластер на поролонових патронах (червоний)</name>
+<name lang="ru">Іграшковий бластер на поролонових патронах (червоний)</name>
+<picture>https://harbuz.in.ua/content/images/28/23276445424869_+119a3c4153.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/28/19037548393714_+dd2bfa570f.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/28/49583420910658_+5e987717ea.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="1686ee243823e5970deb530733dbed5c">від 8 років</param>
+<param name="Вид" paramcode="11798" valuecode="4d843f655643d6099b979d718b925903">бластери</param>
+<param name="Матеріал" paramcode="2481" valuecode="cwcwxpvb">пластик</param>
+<param name="Базовий колір" paramcode="12097" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
+<param name="Висота упаковки" paramcode="height">50</param>
+<param name="Ширина упаковки" paramcode="width">140</param>
+<param name="Глибина упаковки" paramcode="length">210</param>
+<param name="Вага упаковки" paramcode="weight">72</param>
+<description lang="ua">Бластер на поролонових патронах — пістолет для дворових битв і домашніх пригод, який обов'язково підкорить серце кожного юного героя. Компактний пластиковий корпус з дизайном у стилі Shooting Sport зручно лежить у руці, а механізм зведення з ручкою-помпою робить кожен постріл по-справжньому захопливим. Бластер стріляє м'якими поролоновими патронами на відстань до 12 метрів — цього цілком достатньо, щоб влаштувати запальну перестрілку в кімнаті, у дворі або на дитячому майданчику. У комплекті одразу 3 патрони , тож можна негайно вступати в гру. Барабанний відсік вміщує всі три заряди одночасно: заряджай, зводь помпу — і вогонь! Іграшка виготовлена з міцного пластику та розрахована на дітей від 8 років . Постачається у зручній планшет-упаковці, яка чудово підійде як подарунок. Виробництво — Китай. Бренд: MIC Вік: 8 років Упаковка: Планшет Колір: Червоний Вага з упаковкою: 72 г Габарити в упаковці: 5 x 21 x 14 см Країна виробник: Китай Матеріал: Пластик Комплектація: Бластер, 3 поролонових патрони</description>
+</offer>
+<offer id="ts-185301" available="true">
+<price>479</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">BOX Сувенірні ножі "Метелик LEGACY &amp; TANTO Рестлес" Сувенір-Декор</name>
+<name lang="ru">BOX Сувенірні ножі "Метелик LEGACY &amp; TANTO Рестлес" Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/40/19069712961673_+bde3f6b938.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="2e20cc54dd8585c13317e29f2014ec73">ножі</param>
+<param name="Матеріал" paramcode="2481" valuecode="lj3phqox">дерево</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">40</param>
+<param name="Ширина упаковки" paramcode="width">170</param>
+<param name="Глибина упаковки" paramcode="length">280</param>
+<param name="Вага упаковки" paramcode="weight">130</param>
+<description lang="ua">Набір сувенірних ножів - Legacy транзистор і Tanto рестлес. Матеріал: фанера. Довжина ножа – 28 см. Чудовий подарунок-сувенір, у комплекті є дармовис. Ножі дерев'яні, якісні та міцні. Не заточені, гострі частини закруглені та зашліфовані, безпечні. Для дітей віком від 6 років. Бренд: Сувенир-Декор Вік: 6 років Упаковка: Коробка Колір: Різнобарв'я Вага з упаковкою: 130 г Габарити в упаковці: 17 x 4 x 28 см Країна виробник: Україна Матеріал: Дерево Комплектація: Два ножі, брелок</description>
+</offer>
+<offer id="ts-185302" available="true">
+<price>479</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">BOX Сувенірні ножі "TANTO Транзистор &amp; TANTO Якудза GOLD" Сувенір-Декор</name>
+<name lang="ru">BOX Сувенірні ножі "TANTO Транзистор &amp; TANTO Якудза GOLD" Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/41/12778062576826_+e4efb91d4e.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="2e20cc54dd8585c13317e29f2014ec73">ножі</param>
+<param name="Матеріал" paramcode="2481" valuecode="lj3phqox">дерево</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">40</param>
+<param name="Ширина упаковки" paramcode="width">170</param>
+<param name="Глибина упаковки" paramcode="length">280</param>
+<param name="Вага упаковки" paramcode="weight">130</param>
+<description lang="ua">Набір сувенірних ножів - Tanto транзистор і Tanto якудза. Матеріал: фанера. Довжина ножа – 28 см. Чудовий подарунок-сувенір, у комплекті є дармовис. Ножі дерев'яні, якісні та міцні. Не заточені, гострі частини закруглені та зашліфовані, безпечні. Для дітей віком від 6 років. Бренд: Сувенир-Декор Вік: 6 років Упаковка: Коробка Колір: Різнобарв'я Вага з упаковкою: 130 г Габарити в упаковці: 17 x 4 x 28 см Країна виробник: Україна Матеріал: Дерево Комплектація: Два ножі, брелок</description>
+</offer>
+<offer id="ts-185306" available="true">
+<price>479</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">BOX Сувенірні ножі "Метелик LEGACY &amp; Викидуха фліп BLACK" Сувенір-Декор</name>
+<name lang="ru">BOX Сувенірні ножі "Метелик LEGACY &amp; Викидуха фліп BLACK" Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/45/51342321001519_+f740b5bb64.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="2e20cc54dd8585c13317e29f2014ec73">ножі</param>
+<param name="Матеріал" paramcode="2481" valuecode="lj3phqox">дерево</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">40</param>
+<param name="Ширина упаковки" paramcode="width">170</param>
+<param name="Глибина упаковки" paramcode="length">275</param>
+<param name="Вага упаковки" paramcode="weight">130</param>
+<description lang="ua">Набір сувенірних ножів - метелик і викидуха. Матеріал: фанера. Довжина ножа – 26.5 см, та 21 см. Чудовий подарунок-сувенір, у комплекті є дармовис. Ножі дерев'яні, якісні та міцні. Не заточені, гострі частини закруглені та зашліфовані, безпечні. Для дітей віком від 6 років. Бренд: Сувенир-Декор Вік: 6 років Упаковка: Коробка Колір: Різнобарв'я Вага з упаковкою: 130 г Габарити в упаковці: 17 x 4 x 27.5 см Країна виробник: Україна Матеріал: Дерево Комплектація: Два ножі, брелок</description>
+</offer>
+<offer id="ts-302643" available="true">
+<price>439</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Гумкостріл "USP GHOST" BOX (набір резинок) Сувенір-Декор</name>
+<name lang="ru">Гумкостріл "USP GHOST" BOX (набір резинок) Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/10/92986461655562_+661a200113.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/10/83004729603172_+842bd2d050.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/10/40041486733767_+a26a186566.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="9bbc73d82bf3c5039bf5c96e49912449">пістолети</param>
+<param name="Матеріал" paramcode="2481" valuecode="9vmyh0rm">комбінований</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">50</param>
+<param name="Ширина упаковки" paramcode="width">190</param>
+<param name="Глибина упаковки" paramcode="length">290</param>
+<param name="Вага упаковки" paramcode="weight">232</param>
+<description lang="ua">Гумкостріл стане чудовим вибором для веселих і безпечних ігор удома або на вулиці. Незвичайний дизайн у стилі популярних ігрових скінів робить іграшку особливо привабливою для дітей, а стрільба гумками допомагає розвивати уважність, координацію рухів і швидкість реакції. Підійде дітям від 6 років, які люблять активні розваги, сюжетні ігри та цікаві колекційні моделі. Переваги: Яскравий сучасний дизайн. Простий механізм використання. Розвиває координацію та влучність. Підходить для активних ігор. Представлений у кількох стильних дизайнах. Бренд: Сувенир-Декор Упаковка: Шоубокс Колір: Різнобарвний Вага з упаковкою: 232 г Габарити в упаковці: 29 x 5 x 19 см Країна виробник: Україна Матеріал: Комбінований Комплектація: гумкостріл, набір гумок для стрільби.</description>
+</offer>
+<offer id="ts-277635" available="true">
+<price>419</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Гумкостріл "GLOCK MONSTER" BOX (набір резинок) Сувенір-Декор</name>
+<name lang="ru">Гумкостріл "GLOCK MONSTER" BOX (набір резинок) Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/43/15481143525730_+28eb626a1e.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/43/44528172854663_+7634ea98fa.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="9bbc73d82bf3c5039bf5c96e49912449">пістолети</param>
+<param name="Матеріал" paramcode="2481" valuecode="9vmyh0rm">комбінований</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">50</param>
+<param name="Ширина упаковки" paramcode="width">190</param>
+<param name="Глибина упаковки" paramcode="length">290</param>
+<param name="Вага упаковки" paramcode="weight">232</param>
+<description lang="ua">Гумкостріл стане чудовим вибором для веселих і безпечних ігор удома або на вулиці. Незвичайний дизайн у стилі популярних ігрових скінів робить іграшку особливо привабливою для дітей, а стрільба гумками допомагає розвивати уважність, координацію рухів і швидкість реакції. Підійде дітям від 6 років, які люблять активні розваги, сюжетні ігри та цікаві колекційні моделі. Переваги: Яскравий сучасний дизайн. Простий механізм використання. Розвиває координацію та влучність. Підходить для активних ігор. Представлений у кількох стильних дизайнах. Бренд: Сувенир-Декор Упаковка: Шоубокс Колір: Різнобарвний Вага з упаковкою: 232 г Габарити в упаковці: 29 x 5 x 19 см Країна виробник: Україна Матеріал: Комбінований Комплектація: гумкостріл, набір гумок для стрільби.</description>
+</offer>
+<offer id="ts-302641" available="true">
+<price>419</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Гумкостріл "USP HORROR" BOX (набір резинок) Сувенір-Декор</name>
+<name lang="ru">Гумкостріл "USP HORROR" BOX (набір резинок) Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/8/29099365981410_+8573568a41.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/8/68432214011780_+2755b896bf.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/8/44243175493429_+21db2c337d.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="9bbc73d82bf3c5039bf5c96e49912449">пістолети</param>
+<param name="Матеріал" paramcode="2481" valuecode="9vmyh0rm">комбінований</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">50</param>
+<param name="Ширина упаковки" paramcode="width">190</param>
+<param name="Глибина упаковки" paramcode="length">290</param>
+<param name="Вага упаковки" paramcode="weight">232</param>
+<description lang="ua">Гумкостріл стане чудовим вибором для веселих і безпечних ігор удома або на вулиці. Незвичайний дизайн у стилі популярних ігрових скінів робить іграшку особливо привабливою для дітей, а стрільба гумками допомагає розвивати уважність, координацію рухів і швидкість реакції. Підійде дітям від 6 років, які люблять активні розваги, сюжетні ігри та цікаві колекційні моделі. Переваги: Яскравий сучасний дизайн. Простий механізм використання. Розвиває координацію та влучність. Підходить для активних ігор. Представлений у кількох стильних дизайнах. Бренд: Сувенир-Декор Упаковка: Шоубокс Колір: Різнобарвний Вага з упаковкою: 232 г Габарити в упаковці: 29 x 5 x 19 см Країна виробник: Україна Матеріал: Комбінований Комплектація: гумкостріл, набір гумок для стрільби.</description>
+</offer>
+<offer id="ts-302642" available="true">
+<price>419</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Гумкостріл "USP RAIN" BOX (набір резинок) Сувенір-Декор</name>
+<name lang="ru">Гумкостріл "USP RAIN" BOX (набір резинок) Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/9/16740070487243_+e5283bee9c.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/9/49686480496125_+0242a9229e.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/9/45875054406672_+78ce692daf.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="9bbc73d82bf3c5039bf5c96e49912449">пістолети</param>
+<param name="Матеріал" paramcode="2481" valuecode="9vmyh0rm">комбінований</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">50</param>
+<param name="Ширина упаковки" paramcode="width">190</param>
+<param name="Глибина упаковки" paramcode="length">290</param>
+<param name="Вага упаковки" paramcode="weight">232</param>
+<description lang="ua">Гумкостріл стане чудовим вибором для веселих і безпечних ігор удома або на вулиці. Незвичайний дизайн у стилі популярних ігрових скінів робить іграшку особливо привабливою для дітей, а стрільба гумками допомагає розвивати уважність, координацію рухів і швидкість реакції. Підійде дітям від 6 років, які люблять активні розваги, сюжетні ігри та цікаві колекційні моделі. Переваги: Яскравий сучасний дизайн. Простий механізм використання. Розвиває координацію та влучність. Підходить для активних ігор. Представлений у кількох стильних дизайнах. Бренд: Сувенир-Декор Упаковка: Шоубокс Колір: Різнобарвний Вага з упаковкою: 232 г Габарити в упаковці: 29 x 5 x 19 см Країна виробник: Україна Матеріал: Комбінований Комплектація: гумкостріл, набір гумок для стрільби.</description>
+</offer>
+<offer id="ts-175952" available="true">
+<price>379</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Сувенірний ніж "TANTO транзистор" Сувенір-Декор</name>
+<name lang="ru">Сувенірний ніж "TANTO транзистор" Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/2/24063291550373_+81e95be9ef.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/2/99250756190808_+03831a395a.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/2/99671274877018_+80ce9cce13.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/2/93862839965742_+5812d7027c.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/2/24901878015922_+23cb8004e2.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="2e20cc54dd8585c13317e29f2014ec73">ножі</param>
+<param name="Матеріал" paramcode="2481" valuecode="lj3phqox">дерево</param>
+<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+<param name="Висота упаковки" paramcode="height">20</param>
+<param name="Ширина упаковки" paramcode="width">75</param>
+<param name="Глибина упаковки" paramcode="length">280</param>
+<param name="Вага упаковки" paramcode="weight">100</param>
+<description lang="ua">Ніж сувенірний TANTO ТРАНЗИСТОР. Матеріал: фанера. Довжина ножа – 28 см, ширина ручки – 3 см. Чудовий подарунок-сувенір. Ніж деревʼяний, якісний та міцний. Не заточений, гострі частини закруглені та зашліфовані, безпечний. Лезо вкрите футуристичними візерунками. Для дітей віком від 6 років. Бренд: Сувенир-Декор Упаковка: Планшет Колір: Синій Вага з упаковкою: 100 г Габарити в упаковці: 28 x 7.5 x 2 см Габарити без упаковки: 26.5 x 1 x 3 см Країна виробник: Україна Матеріал: Дерево Комплектація: ніж</description>
+</offer>
+<offer id="ts-175954" available="true">
+<price>359</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Сувенірний ніж "TANTO Якудза GOLD" Сувенір-Декор</name>
+<name lang="ru">Сувенірний ніж "TANTO Якудза GOLD" Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/4/34309029549352_+310e9de394.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/4/88969756851503_+b87dd66b9c.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/4/36087660391551_+e6d781f5a1.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/4/55042135995977_+c96e1c0f7b.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/4/51093944828243_+ecb40dc26f.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="2e20cc54dd8585c13317e29f2014ec73">ножі</param>
+<param name="Матеріал" paramcode="2481" valuecode="lj3phqox">дерево</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">20</param>
+<param name="Ширина упаковки" paramcode="width">75</param>
+<param name="Глибина упаковки" paramcode="length">280</param>
+<param name="Вага упаковки" paramcode="weight">100</param>
+<description lang="ua">Ніж сувенірний "TANTO ЯКУДЗА GOLD". Матеріал: фанера. Довжина ножа – 28 см, ширина ручки – 3 см. Чудовий подарунок-сувенір. Ніж деревʼяний, якісний та міцний. Не заточений, гострі частини закруглені та зашліфовані, безпечний. Лезо вкрите золотою фарбою. Для дітей віком від 6 років. Бренд: Сувенир-Декор Упаковка: Планшет Колір: Різнокольоровий Вага з упаковкою: 100 г Габарити в упаковці: 7.5 x 2 x 28 см Габарити без упаковки: 1 x 3 x 26.5 см Країна виробник: Україна Матеріал: Дерево Комплектація: ніж</description>
+</offer>
+<offer id="ts-206692" available="true">
+<price>349</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Сувенірний ніж "SO-2 Стилет Tie Dye" Сувенір-Декор</name>
+<name lang="ru">Сувенірний ніж "SO-2 Стилет Tie Dye" Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/47/45285329626257_+1bc9a93208.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/47/45269833438087_+1ae5af7626.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/47/62989506419685_+37d5ab7061.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="2e20cc54dd8585c13317e29f2014ec73">ножі</param>
+<param name="Матеріал" paramcode="2481" valuecode="lj3phqox">дерево</param>
+<param name="Базовий колір" paramcode="12097" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
+<param name="Висота упаковки" paramcode="height">30</param>
+<param name="Ширина упаковки" paramcode="width">75</param>
+<param name="Глибина упаковки" paramcode="length">290</param>
+<param name="Вага упаковки" paramcode="weight">40</param>
+<description lang="ua">Ніж сувенірний "SO-2 Стилет". Матеріал: фанера. Довжина ножа – 26 см, ширина ручки – 3,5 см. Чудовий подарунок-сувенір. Ніж дерев'яний, якісний та міцний. Не заточений, гострі частини закруглені та зашліфовані, безпечний. Для дітей віком від 6 років. Бренд: Сувенир-Декор Упаковка: Пакет Колір: Блакитний Вага з упаковкою: 40 г Габарити в упаковці: 3 x 7.5 x 29 см Габарити без упаковки: 2 x 26 x 4 см Країна виробник: Україна Матеріал: Дерево Комплектація: Дерев'яний ніж</description>
+</offer>
+<offer id="ts-268787" available="true">
+<price>349</price>
+<category code="766">766</category>
+<attribute_set code="766">766</attribute_set>
+<name lang="ua">Іграшка ніж "Mantis NEST" (різнобарвний) 21 см Сувенір-Декор</name>
+<name lang="ru">Іграшка ніж "Mantis NEST" (різнобарвний) 21 см Сувенір-Декор</name>
+<picture>https://harbuz.in.ua/content/images/3/67969830580751_+4d78dcc9d9.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/3/61612707726721_+af362be1e9.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Вид" paramcode="11798" valuecode="2e20cc54dd8585c13317e29f2014ec73">ножі</param>
+<param name="Матеріал" paramcode="2481" valuecode="lj3phqox">дерево</param>
+<param name="Базовий колір" paramcode="12097" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param name="Висота упаковки" paramcode="height">15</param>
+<param name="Ширина упаковки" paramcode="width">90</param>
+<param name="Глибина упаковки" paramcode="length">290</param>
+<param name="Вага упаковки" paramcode="weight">49</param>
+<description lang="ua">Іграшка ніж "Mantis NEST" - ідеальний вибір як практичний аксесуар і чудовий подарунок! Цей ніж вирізняється стильним дизайном і високою якістю виготовлення. Він виготовлений з натуральних матеріалів - добре відполірованого дерева без сколів і подряпин. Довжина ножа - 21 см. Рекомендовано для дітей старше 6 років. Бренд: Сувенир-Декор Упаковка: Пакет Колір: Різнобарв'я Вага з упаковкою: 49 г Габарити в упаковці: 29 x 9 x 1.5 см Країна виробник: Україна Матеріал: Дерево Комплектація: Ніж</description>
+</offer>
+<offer id="ts-296475" available="true">
+<price>589</price>
+<category code="778">778</category>
+<attribute_set code="778">778</attribute_set>
+<name lang="ua">Комбайн на батарейках (світло, звук)</name>
+<name lang="ru">Комбайн на батарейках (світло, звук)</name>
+<picture>https://harbuz.in.ua/content/images/3/73273238364551_+59e5623367.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/3/33875453145520_+664accaec6.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/3/58280698652407_+aebef9d54d.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Матеріал" paramcode="2481" valuecode="9vmyh0rm">комбінований</param>
+<param name="Вид" paramcode="11923" valuecode="4e5c9ed22d83e72aa9466a9eb1bc2699">зернозбиральні машини</param>
+<param name="Колір виробника" paramcode="78" valuecode="274adddd6c88c9b701b34d115819d823">біло-зелений</param>
+<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
+<param name="Висота упаковки" paramcode="height">130</param>
+<param name="Ширина упаковки" paramcode="width">145</param>
+<param name="Глибина упаковки" paramcode="length">230</param>
+<param name="Вага упаковки" paramcode="weight">351</param>
+<description lang="ua">Іграшковий комбайн — це модель сільськогосподарської техніки зі світловими та звуковими ефектами, яка працює від батарейок. Виготовлений із пластику, має розмір коробки приблизно 23×13×14,5 см. Під час гри дитина може рухати комбайн, взаємодіяти з елементами та слухати звуки, що робить процес більш реалістичним і захоплюючим. Іграшка допомагає розвивати уяву, координацію та інтерес до техніки й фермерської тематики. Переваги: Світло та звук Реалістичний дизайн Рухомі деталі Для розвитку уяви Зручний розмір Легка у використанні Для дітей від 3 років Бренд: MIC Упаковка: Шоубокс Колір: Біло-зелений Тип ел-тів живлення: AG13 Кількість ел-тів живлення: 3 Ел-ти живлення в комплекті: Так Вага з упаковкою: 351 г Габарити в упаковці: 23 x 14.5 x 13 см Країна виробник: Китай Матеріал: Комбінований Комплектація: Комбайн іграшковий — 1 шт.</description>
+</offer>
+<offer id="ts-275600" available="true">
+<price>409</price>
+<category code="778">778</category>
+<attribute_set code="778">778</attribute_set>
+<name lang="ua">Військова техніка, металева кабіна (бежева з радаром)</name>
+<name lang="ru">Військова техніка, металева кабіна (бежева з радаром)</name>
+<picture>https://harbuz.in.ua/content/images/48/56691038993121_+2409363a7d.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/48/76953275506946_+61185bd01d.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Матеріал" paramcode="2481" valuecode="neho87ftuozguyq5">металопластик</param>
+<param name="Вид" paramcode="11923" valuecode="5b3e8e2af57e7d7f09cabb993ade7ecf">військова техніка</param>
+<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
+<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
+<param name="Висота упаковки" paramcode="height">66</param>
+<param name="Ширина упаковки" paramcode="width">120</param>
+<param name="Глибина упаковки" paramcode="length">280</param>
+<param name="Вага упаковки" paramcode="weight">244</param>
+<description lang="ua">Машинка дитяча у вигляді військового автомобіля — це модель з деталізованим інтерʼєром та екстерʼєром, що додає реалістичності. Інерційний механізм дозволяє автомобілю самостійно рухатися, коли його відтягують назад. Передні двері та задня конструкція рухаються, що додає реалістичності та функціональності. Виконана з якісних та міцних матеріалів. Рекомендовано для дітей старше 3 років. Бренд: MIC Упаковка: Коробка Колір: Різнобарв'я Вага з упаковкою: 244 г Габарити в упаковці: 28 x 6.6 x 12 см Габарити без упаковки: 21 x 5.5 x 7.5 см Країна виробник: Китай Матеріал: Металопластик Комплектація: машина</description>
 </offer>
 </offers>
 </yml_catalog>
